@@ -1,0 +1,103 @@
+{
+  "headline": "Claude can now do your bookkeeping",
+  "summary": "Claude plugs into QuickBooks, Google drops the Nano Banana 3 image editing tool, and the open-source Qwen 4 model is blowing up",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Claude connects to QuickBooks for bookkeeping",
+      "what": "Anthropic teamed up with Intuit so Claude can connect straight to QuickBooks (a popular bookkeeping app for small businesses). Claude can help sort your transactions, reconcile accounts (check that your books match up), and manage bills. You can also link your bank cards and import sales data from Shopify, PayPal, Stripe and Square. Nothing gets saved until you review and approve the changes.",
+      "meaning": "Boring, repetitive bookkeeping stuff can now be done by just chatting. You're probably not a small business owner, so you likely won't use it, but it's a good look at how Claude plugs into business software.",
+      "actions": [
+        "US only: available on all paid Claude plans, tutorial here: https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+        "You need a QuickBooks account. Follow the tutorial to connect your account, bank and sales platforms inside Claude"
+      ],
+      "deep_dive": [
+        "Changes get reviewed before they're saved, which is your safety net against the AI messing up the books. Since it's real money data, it's best to check each change before you approve it.",
+        "The official sources don't say whether it's available in mainland China or other regions, and they don't mention pricing either. Go by the official article."
+      ],
+      "signals": "Official Claude tweet 12,470 likes · 754 retweets · available on all paid Claude plans (US)",
+      "links": [
+        {
+          "label": "Official Claude tweet",
+          "url": "https://x.com/claudeai/status/2130290328305565878"
+        },
+        {
+          "label": "Setup instructions tweet",
+          "url": "https://x.com/claudeai/status/2130290330486337765"
+        }
+      ]
+    },
+    {
+      "tier": "look",
+      "title": "Nano Banana 3: AI image editing with fine control",
+      "what": "Google released its image model Nano Banana 3, which is all about \"precise editing.\" New stuff includes transparent backgrounds, object segmentation (cutting an object out on its own), control over font color and style, drag-to-move, and drawing on the image to show what you want changed. It's now in Google's creative tool Flow, and the web version has a new interactive image editor.",
+      "meaning": "You don't have to keep rewriting prompts to fix an image. Just click and drag right on the picture, so it feels more like a photo editor. Worth a try if you make slides or need images for them.",
+      "actions": [
+        "Go to flow.google.com and try it in Flow's Image Editor. Google says it starts rolling out today",
+        "Click an object in the image to move it, recolor it, or cut it out on its own"
+      ],
+      "deep_dive": [
+        "Compared with AI that only edits images from text descriptions, its edge is click and drag, so changing one spot doesn't mean regenerating the whole image.",
+        "The subscription tier, price and regions needed aren't stated in the sources. The Flow page says features may vary by subscription level, platform and region."
+      ],
+      "signals": "AINews 12/9 top story · DeepMind official blog · Josh Woodward posted a feature list",
+      "links": [
+        {
+          "label": "DeepMind blog",
+          "url": "https://deepmind.google/blog"
+        },
+        {
+          "label": "Josh Woodward's feature list",
+          "url": "https://x.com/joshwoodward/status/2130413153288876277"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Qwen 4: an open-source model that runs on a laptop",
+      "what": "Qwen 4 is Alibaba's open-source model family (the weights are public, so you can download and use them yourself). The 35B-A3B version has 35 billion total parameters, but only uses about 3 billion at a time (that's the A3B in the name), so it's lighter on resources. A Hugging Face post says it can run on a laptop with LiteRT-LM and supports a 1 million token long context.",
+      "meaning": "You can run a decent model on your own computer, with no internet and no API fees. For a vibe coding person like you, it mostly just means one more local backup option.",
+      "actions": [
+        "If you want to try it, search Qwen 4 on huggingface.co and download it. You'll need to be comfortable with the command line or a local runner like llama.cpp"
+      ],
+      "deep_dive": [
+        "Compared with the Claude Code and codex you use day to day, a local model is free and your data stays at home, but the quality and speed are probably worse than the top cloud models.",
+        "Simon Willison ran it locally with llama-server and had it describe a pelican photo, which shows it can see images. The license and the actual laptop specs you'd need aren't stated in the sources."
+      ],
+      "signals": "#1 on HF trending · model 7.51k likes · HF blog 366 likes · Simon Willison tested it locally",
+      "links": [
+        {
+          "label": "Hugging Face blog",
+          "url": "https://huggingface.co/blog"
+        },
+        {
+          "label": "Simon Willison",
+          "url": "https://simonwillison.net/tags/ai"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [],
+  "skipped": [
+    {
+      "name": "Garry Tan's \"skillify\" trick",
+      "reason": "Handy little tip: have your agent save how it did something as a skill file. But it's just one tweet, so not enough buzz"
+    },
+    {
+      "name": "Cohere Transcribe 2 / Earshot",
+      "reason": "Open-source speech-to-text under Apache 2.0, and Simon Willison got it running in the browser. Not that useful for you"
+    },
+    {
+      "name": "Kimi K3.1 Pro cyber attack and defense eval",
+      "reason": "Leans toward security research and doesn't affect everyday work much"
+    },
+    {
+      "name": "Anthropic/OpenAI joint statement on cryptography",
+      "reason": "It's a security and policy topic, so it doesn't fit what you follow"
+    },
+    {
+      "name": "Report on the lawsuit about Dario ordering pirated books to be downloaded",
+      "reason": "It's lawsuit news, so it's excluded"
+    }
+  ]
+}

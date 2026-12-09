@@ -3,6 +3,21 @@
   "description": "AI Radar — chronological list of all published digests. Maintained by the daily/weekly run scripts. Most recent first.",
   "issues": [
     {
+      "date": "2026-12-09",
+      "weekday": "Wed",
+      "week": 50,
+      "issue": 164,
+      "kind": "daily",
+      "headline": "Claude 能直接帮你记账了",
+      "summary": "Claude 接入 QuickBooks，Google 发布 Nano Banana 3 改图工具，Qwen 4 开源模型走红",
+      "counts": {
+        "crit": 0,
+        "look": 2,
+        "fyi": 1
+      },
+      "url": "2026-12-09.html"
+    },
+    {
       "date": "2026-11-28",
       "weekday": "Sat",
       "week": 48,

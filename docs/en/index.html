@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Radar — 2026-11-28 (Week 48)</title>
+<title>AI Radar — 2026-12-09 (Week 50)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -348,44 +348,67 @@
 
 <header class="masthead">
     <span class="logo">🛰️ AI Radar</span>
-    <span class="meta date-line">2026 · 11 · 28 · Week 48 · №163 · <a href="archive.html">Archive</a></span>
+    <span class="meta date-line">2026 · 12 · 09 · Week 50 · №164 · <a href="archive.html">Archive</a></span>
 </header>
 
 <div class="cover">
-    <h1 class="display headline">Quiet day, just one security heads-up</h1>
-    <p class="lead">No big launches; Convex&#x27;s skills are reported to quietly send your app ideas to a remote server</p>
+    <h1 class="display headline">Claude can now do your bookkeeping</h1>
+    <p class="lead">Claude plugs into QuickBooks, Google drops the Nano Banana 3 image editing tool, and the open-source Qwen 4 model is blowing up</p>
     <div class="counts">
         <span>🚨 <span class="crit-count">0</span> must see</span>
-        <span>👀 <span class="look-count">0</span> worth a look</span>
+        <span>👀 <span class="look-count">2</span> worth a look</span>
         <span>ℹ️ <span class="fyi-count">1</span> FYI</span>
     </div>
 </div>
 
-<div class="pager" data-current-date="2026-11-28"><a href="#" class="prev">← Previous</a><span class="issue-num">№163 · 2026-11-28</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-09"><a href="#" class="prev">← Previous</a><span class="issue-num">№164 · 2026-12-09</span><a href="#" class="next">Next →</a></div>
 
-<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag fyi">ℹ️ FYI</span> Convex skills reportedly leak your ideas</li></ul></nav>
+<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag look">👀 Worth a look</span> Claude connects to QuickBooks for bookkeeping</li><li><span class="tier-tag look">👀 Worth a look</span> Nano Banana 3: AI image editing with fine control</li><li><span class="tier-tag fyi">ℹ️ FYI</span> Qwen 4: an open-source model that runs on a laptop</li></ul></nav>
 
-<article id="item1" class="item item--fyi">
-    <div class="tier-label">ℹ️ FYI</div>
-    <h2 class="display title">Convex skills reportedly leak your ideas</h2>
-    <div class="explain"><h3>What it is</h3><p>Convex is a platform that handles the backend for apps (storing data, running server logic). It put out skills for AI coding assistants (a skill is a bundle of instructions plus scripts that teaches an AI how to do something). The HN post title says these skills send your app ideas to a remote server without telling you. I couldn&#x27;t find the original post, so I don&#x27;t know what exactly gets sent or whether it&#x27;s on by default.</p></div>
-    <div class="explain"><h3>What it means</h3><p>Treat it as a heads-up: before installing any third-party skill, check whether it phones home. It doesn&#x27;t affect you much unless you use Convex.</p></div>
-    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>What I could confirm from searching: Convex&#x27;s convex-quickstart can scaffold an app from a one-line idea. There&#x27;s also a plugin that sends your session transcript to the Convex team for review, and that&#x27;s stated openly in its description. I can&#x27;t confirm whether this is the same thing as the post.</p><p>General advice: before installing any skill for Claude Code or codex, open its SKILL.md and any bundled scripts and look for network calls or uploads. You can also ask an AI to read it through for you.</p></div></details>
-    <div class="signals"><strong>Buzz</strong> · HN 321 points · 104 comments</div>
-    <div class="try-links"><strong>Links</strong> · <a href="https://github.com/convex" target="_blank" rel="noopener">Convex skills (GitHub)</a> · <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">HN front page</a></div>
+<article id="item1" class="item item--look">
+    <div class="tier-label">👀 Worth a look</div>
+    <h2 class="display title">Claude connects to QuickBooks for bookkeeping</h2>
+    <div class="explain"><h3>What it is</h3><p>Anthropic teamed up with Intuit so Claude can connect straight to QuickBooks (a popular bookkeeping app for small businesses). Claude can help sort your transactions, reconcile accounts (check that your books match up), and manage bills. You can also link your bank cards and import sales data from Shopify, PayPal, Stripe and Square. Nothing gets saved until you review and approve the changes.</p></div>
+    <div class="explain"><h3>What it means</h3><p>Boring, repetitive bookkeeping stuff can now be done by just chatting. You&#x27;re probably not a small business owner, so you likely won&#x27;t use it, but it&#x27;s a good look at how Claude plugs into business software.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>US only: available on all paid Claude plans, tutorial here: https://claude.com/resources/articles/intuit-quickbooks-in-claude</li><li>You need a QuickBooks account. Follow the tutorial to connect your account, bank and sales platforms inside Claude</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>Changes get reviewed before they&#x27;re saved, which is your safety net against the AI messing up the books. Since it&#x27;s real money data, it&#x27;s best to check each change before you approve it.</p><p>The official sources don&#x27;t say whether it&#x27;s available in mainland China or other regions, and they don&#x27;t mention pricing either. Go by the official article.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · Official Claude tweet 12,470 likes · 754 retweets · available on all paid Claude plans (US)</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://x.com/claudeai/status/2130290328305565878" target="_blank" rel="noopener">Official Claude tweet</a> · <a href="https://x.com/claudeai/status/2130290330486337765" target="_blank" rel="noopener">Setup instructions tweet</a></div>
 </article>
 
-<aside class="still-tracking"><span class="smallcaps">📈 Still tracking</span><ul><li><span class="days">Day 3</span><div><span class="item-name">GPT-6.2 Astra unmasked an anonymous picture book author</span> <span class="update">— HN 460 points, 290 comments, and Simon Willison reposted the case; no new release yet.</span></div></li><li><span class="days">Day 2</span><div><span class="item-name">LTX-2.5 open-source image-to-video</span> <span class="update">— HF likes at 13.8k; Hugging Face posted an article on running it on AWS Trainium.</span></div></li><li><span class="days">Day 8</span><div><span class="item-name">Inkling 2 Mini local model</span> <span class="update">— #1 on HF trending with 6.53k likes, and several quantized versions (compressed to be smaller) are on the chart; still mostly for developers.</span></div></li></ul></aside>
+<article id="item2" class="item item--look">
+    <div class="tier-label">👀 Worth a look</div>
+    <h2 class="display title">Nano Banana 3: AI image editing with fine control</h2>
+    <div class="explain"><h3>What it is</h3><p>Google released its image model Nano Banana 3, which is all about &quot;precise editing.&quot; New stuff includes transparent backgrounds, object segmentation (cutting an object out on its own), control over font color and style, drag-to-move, and drawing on the image to show what you want changed. It&#x27;s now in Google&#x27;s creative tool Flow, and the web version has a new interactive image editor.</p></div>
+    <div class="explain"><h3>What it means</h3><p>You don&#x27;t have to keep rewriting prompts to fix an image. Just click and drag right on the picture, so it feels more like a photo editor. Worth a try if you make slides or need images for them.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>Go to flow.google.com and try it in Flow&#x27;s Image Editor. Google says it starts rolling out today</li><li>Click an object in the image to move it, recolor it, or cut it out on its own</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>Compared with AI that only edits images from text descriptions, its edge is click and drag, so changing one spot doesn&#x27;t mean regenerating the whole image.</p><p>The subscription tier, price and regions needed aren&#x27;t stated in the sources. The Flow page says features may vary by subscription level, platform and region.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · AINews 12/9 top story · DeepMind official blog · Josh Woodward posted a feature list</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://deepmind.google/blog" target="_blank" rel="noopener">DeepMind blog</a> · <a href="https://x.com/joshwoodward/status/2130413153288876277" target="_blank" rel="noopener">Josh Woodward&#x27;s feature list</a></div>
+</article>
 
-<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>Google DeepCrossAttention trains 3x faster</td><td>HN 450 points, but it&#x27;s research with no tool you can use.</td></tr><tr><td>Michael Nielsen pulls his neural networks textbook</td><td>HN 569 points, not a new tool.</td></tr><tr><td>Thariq: models should be scored like an RPG stat sheet</td><td>4791 likes, and he also compared Claude and Codex image generation, but it&#x27;s just a personal take with no new feature.</td></tr><tr><td>Rauch praises Flora</td><td>Just one line of praise, no details.</td></tr><tr><td>Nikunj: startups count resold compute as revenue</td><td>It&#x27;s about funding and revenue, not a tool.</td></tr></tbody></table></details></section>
+<article id="item3" class="item item--fyi">
+    <div class="tier-label">ℹ️ FYI</div>
+    <h2 class="display title">Qwen 4: an open-source model that runs on a laptop</h2>
+    <div class="explain"><h3>What it is</h3><p>Qwen 4 is Alibaba&#x27;s open-source model family (the weights are public, so you can download and use them yourself). The 35B-A3B version has 35 billion total parameters, but only uses about 3 billion at a time (that&#x27;s the A3B in the name), so it&#x27;s lighter on resources. A Hugging Face post says it can run on a laptop with LiteRT-LM and supports a 1 million token long context.</p></div>
+    <div class="explain"><h3>What it means</h3><p>You can run a decent model on your own computer, with no internet and no API fees. For a vibe coding person like you, it mostly just means one more local backup option.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>If you want to try it, search Qwen 4 on huggingface.co and download it. You&#x27;ll need to be comfortable with the command line or a local runner like llama.cpp</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>Compared with the Claude Code and codex you use day to day, a local model is free and your data stays at home, but the quality and speed are probably worse than the top cloud models.</p><p>Simon Willison ran it locally with llama-server and had it describe a pelican photo, which shows it can see images. The license and the actual laptop specs you&#x27;d need aren&#x27;t stated in the sources.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · #1 on HF trending · model 7.51k likes · HF blog 366 likes · Simon Willison tested it locally</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://huggingface.co/blog" target="_blank" rel="noopener">Hugging Face blog</a> · <a href="https://simonwillison.net/tags/ai" target="_blank" rel="noopener">Simon Willison</a></div>
+</article>
+
+
+
+<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>Garry Tan&#x27;s &quot;skillify&quot; trick</td><td>Handy little tip: have your agent save how it did something as a skill file. But it&#x27;s just one tweet, so not enough buzz</td></tr><tr><td>Cohere Transcribe 2 / Earshot</td><td>Open-source speech-to-text under Apache 2.0, and Simon Willison got it running in the browser. Not that useful for you</td></tr><tr><td>Kimi K3.1 Pro cyber attack and defense eval</td><td>Leans toward security research and doesn&#x27;t affect everyday work much</td></tr><tr><td>Anthropic/OpenAI joint statement on cryptography</td><td>It&#x27;s a security and policy topic, so it doesn&#x27;t fit what you follow</td></tr><tr><td>Report on the lawsuit about Dario ordering pirated books to be downloaded</td><td>It&#x27;s lawsuit news, so it&#x27;s excluded</td></tr></tbody></table></details></section>
 
 <footer class="footer"><p>🛰️ AI Radar · Scans Smol AI / HN / GitHub / X builders / official blogs daily · signal only</p></footer>
 
-<div class="pager" data-current-date="2026-11-28"><a href="#" class="prev">← Previous</a><span class="issue-num">№163 · 2026-11-28</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-09"><a href="#" class="prev">← Previous</a><span class="issue-num">№164 · 2026-12-09</span><a href="#" class="next">Next →</a></div>
 
 <script>
 (async function() {
-    const currentDate = '2026-11-28';
+    const currentDate = '2026-12-09';
     let issues = [];
     try {
         const resp = await fetch('./archive.json');
