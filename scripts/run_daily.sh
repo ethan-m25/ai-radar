@@ -6,6 +6,15 @@
 
 set -euo pipefail
 
+# Long-lived token for unattended `claude -p` (interactive OAuth logins expire and
+# can't renew headless — caused the 2026-12-09 outage). Stored in Keychain via:
+#   security add-generic-password -U -a "$USER" -s airadar-claude-oauth -w
+if [[ -z "${CLAUDE_CODE_OAUTH_TOKEN:-}" ]]; then
+  _tok=$(security find-generic-password -a "$USER" -s airadar-claude-oauth -w 2>/dev/null || true)
+  [[ -n "$_tok" ]] && export CLAUDE_CODE_OAUTH_TOKEN="$_tok"
+  unset _tok
+fi
+
 RADAR_DIR="$HOME/ai-radar"
 OUTPUT_DIR="$RADAR_DIR/output"
 LOG_DIR="$RADAR_DIR/logs"
