@@ -3,6 +3,21 @@
   "description": "AI Radar — chronological list of all published digests. Maintained by the daily/weekly run scripts. Most recent first.",
   "issues": [
     {
+      "date": "2026-12-10",
+      "weekday": "Thu",
+      "week": 50,
+      "issue": 164,
+      "kind": "daily",
+      "headline": "Claude adds an Explore page, and artifacts can now be shared",
+      "summary": "Claude launches an Explore page where you can browse, share and remix artifacts; Gemini subscriptions can now plug into Vercel's agent tool",
+      "counts": {
+        "crit": 0,
+        "look": 1,
+        "fyi": 1
+      },
+      "url": "2026-12-10.html"
+    },
+    {
       "date": "2026-12-09",
       "weekday": "Wed",
       "week": 50,

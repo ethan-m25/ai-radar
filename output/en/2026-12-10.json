@@ -1,0 +1,96 @@
+{
+  "headline": "Claude adds an Explore page, and artifacts can now be shared",
+  "summary": "Claude launches an Explore page where you can browse, share and remix artifacts; Gemini subscriptions can now plug into Vercel's agent tool",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Claude adds Explore: browse and remix artifacts",
+      "what": "Explore is a new page in Claude for browsing artifacts other people have shared (the little web pages, games and tools Claude makes). One click copies one so you can change it into your own version. Companies on Team and Enterprise plans get their own internal Explore page, and the public page is open to anyone. It's in beta on web and desktop for now.",
+      "meaning": "Even if you can't code, you can grab a ready-made little tool and tweak it, so it's easier to get started. For you, that means you can find a tool that's close to what you want and change it, instead of starting from scratch.",
+      "actions": [
+        "You can look at the public page without logging in: open https://claude.ai/explore. Heads up, the public page isn't available in the EU and UK",
+        "When you find an artifact you like, hit clone to make your own copy, then chat with Claude to change it"
+      ],
+      "deep_dive": [
+        "Peter Yang's takeaway: an artifact has to be cloned before it can save your own data, and before you can keep chatting with Claude inside it. So cloning is the main way to use it.",
+        "He also said Ultra subscribers can claim a username for a personal profile page to show off their stuff. The sources don't say whether other plans can do this.",
+        "The official examples include an e-card the whole team signs, and a garden that grows whenever a coworker gets praised in Slack. That's all we can confirm so far, and no other limits have been announced."
+      ],
+      "signals": "@claudeai launch post 19K likes · Peter Yang tried it and shared 5 creations · Boris Cherny and other Anthropic folks reposted and discussed it",
+      "links": [
+        {
+          "label": "Official Claude launch post",
+          "url": "https://x.com/claudeai/status/2130738235211129256"
+        },
+        {
+          "label": "Public page explainer",
+          "url": "https://x.com/claudeai/status/2130738238063354047"
+        },
+        {
+          "label": "Peter Yang's collection of creations",
+          "url": "https://x.com/petergyang/status/2130769744773132656"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Google AI Ultra subscription now works with Vercel's agent tool",
+      "what": "fx is Vercel's open-source coding assistant for the terminal. It's like Claude Code but really small (a single file of about 7.6MB), and it works with models from lots of different companies. Google has now opened a pilot: if you have a Google AI Ultra subscription, you can sign in with your Google account and use three Gemini 4 models in fx: Neon, Carbon and Hydrogen. No API key needed, and you don't have to set up a Google Cloud project.",
+      "meaning": "What matters here is that you can take your subscription allowance into a third-party tool, so you don't have to pay separately for API usage. If you don't have Google Ultra, it won't affect you much.",
+      "actions": [
+        "If you have Google AI Ultra: run curl -fsSL https://fx.sh/setup.sh | bash in your terminal to install, then type /provider, pick google and sign in",
+        "If you're not technical, I'd hold off. The fx site labels it experimental (v0.0.20), so use it at your own risk"
+      ],
+      "deep_dive": [
+        "What Steinberger actually liked was a different tool, OpenClaw: version 12.6 and up also supports using a Google AI Ultra subscription, and it says Google DeepMind officially supports that.",
+        "The source only calls it a \"pilot\". It doesn't say what Ultra costs, what the usage cap is, or which regions can use it. It also doesn't explain how Neon, Carbon and Hydrogen differ in what they're good at.",
+        "That install command downloads a script from the internet and runs it right away, so only run it if you trust the source."
+      ],
+      "signals": "Rauch 250 likes · Steinberger 1081 likes, praising Google for opening up subscriptions",
+      "links": [
+        {
+          "label": "Guillermo Rauch's post",
+          "url": "https://x.com/rauchg/status/2130797506183467454"
+        },
+        {
+          "label": "Peter Steinberger's post",
+          "url": "https://x.com/steipete/status/2130803316179484681"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Nano Banana 3",
+      "update": "Google DeepMind's site still lists it as the top story. No new usage signals today, so we're keeping an eye on it."
+    },
+    {
+      "day": 2,
+      "name": "Qwen 4 local run",
+      "update": "Simon Willison got Qwen 4 35B-A3B running in Datasette using llama-server. The top few spots on the HF trending list are still Qwen 4 models, but it doesn't affect you much yet."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Anthropic cryptography usage policy update",
+      "reason": "It's a security and policy topic, so it's outside what you follow"
+    },
+    {
+      "name": "Lawsuit over Dario approving pirated book downloads",
+      "reason": "Lawsuit news, so excluded. It got 1027 points on HN, but it has nothing to do with how you use these tools"
+    },
+    {
+      "name": "Notion custom views",
+      "reason": "Just one tweet from Ryo Lu, not enough buzz"
+    },
+    {
+      "name": "HN: Theta weight-space foundation model",
+      "reason": "561 points on HN, but it's research and there's no usable product yet"
+    },
+    {
+      "name": "Cohere Transcribe 2 browser version Earshot",
+      "reason": "Skipped yesterday, and there are no new signals today"
+    }
+  ]
+}

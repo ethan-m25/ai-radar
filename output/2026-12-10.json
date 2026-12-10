@@ -1,0 +1,96 @@
+{
+  "headline": "Claude 新增 Explore 页，artifact 能分享了",
+  "summary": "Claude 上线 Explore 页，可浏览、分享并复刻 artifact；Gemini 订阅可接入 Vercel 的 agent 工具",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Claude 新增 Explore：浏览和复刻 artifact",
+      "what": "Explore 是 Claude 里的新页面，专门浏览别人分享的 artifact（Claude 生成的小网页、小游戏、小工具），点一下就能复制一份改成自己的版本。Team 和 Enterprise 套餐的公司有自己的内部 Explore 页，公开页谁都能看。目前是网页版和桌面版的测试版。",
+      "meaning": "不会写代码的人也能先抄现成的小工具再改，门槛更低。对你来说，可以找现成的小工具来改，不用从零开始。",
+      "actions": [
+        "不登录也能看公开页：打开 https://claude.ai/explore，注意公开页在欧盟和英国不可用",
+        "看中某个 artifact 后点复制（clone）成自己的版本，再用对话让 Claude 改"
+      ],
+      "deep_dive": [
+        "Peter Yang 的经验：artifact 被复制后才能保存你自己的数据，也才能在里面继续和 Claude 对话。所以复制是核心用法。",
+        "他还提到 Ultra 订阅用户可以认领个人主页的用户名，用来展示作品。其他套餐是否可用，来源里没写。",
+        "官方示例有全队签名的电子贺卡，还有同事在 Slack 被夸就会长大的花园。目前只能确定这些，别的限制没有公布。"
+      ],
+      "signals": "@claudeai 发布帖 1.9 万赞 · Peter Yang 实测并发布 5 个作品 · Boris Cherny 等 Anthropic 人员转发讨论",
+      "links": [
+        {
+          "label": "Claude 官方发布帖",
+          "url": "https://x.com/claudeai/status/2130738235211129256"
+        },
+        {
+          "label": "公开页说明",
+          "url": "https://x.com/claudeai/status/2130738238063354047"
+        },
+        {
+          "label": "Peter Yang 的作品合集",
+          "url": "https://x.com/petergyang/status/2130769744773132656"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Google AI Ultra 订阅可接入 Vercel 的 agent 工具",
+      "what": "fx 是 Vercel 开源的终端编程助手，类似 Claude Code，但体积很小（单个文件约 7.6MB），可以接各家模型。现在 Google 开了试点：Google AI Ultra 订阅用户用 Google 账号登录，就能在 fx 里用 Gemini 4 的 Neon、Carbon、Hydrogen 三个模型。不需要 API key，也不用建 Google Cloud 项目。",
+      "meaning": "意义在于订阅额度可以带到第三方工具里用，不必另外付 API 费用。你没有 Google Ultra 的话，影响不大。",
+      "actions": [
+        "有 Google AI Ultra 的话：终端运行 curl -fsSL https://fx.sh/setup.sh | bash 安装，再输入 /provider，选 google 并登录",
+        "不是技术人员建议先别试，fx 官网标注为实验版（v0.0.20），使用风险自负"
+      ],
+      "deep_dive": [
+        "Steinberger 点赞的其实是另一个工具 OpenClaw：12.6 及以上版本也支持用 Google AI Ultra 订阅，并称是 Google DeepMind 官方支持的。",
+        "来源只说是「试点」，没写 Ultra 的价格，也没写额度上限、开放地区。Neon、Carbon、Hydrogen 各自的强弱区别，来源里也没有解释。",
+        "那条安装命令会直接下载并执行网上的脚本，只在你信任来源时运行。"
+      ],
+      "signals": "Rauch 250 赞 · Steinberger 1081 赞称赞 Google 开放订阅",
+      "links": [
+        {
+          "label": "Guillermo Rauch 的帖子",
+          "url": "https://x.com/rauchg/status/2130797506183467454"
+        },
+        {
+          "label": "Peter Steinberger 的帖子",
+          "url": "https://x.com/steipete/status/2130803316179484681"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Nano Banana 3",
+      "update": "Google DeepMind 官网仍列为头条，今天没有新增使用信号，继续观察。"
+    },
+    {
+      "day": 2,
+      "name": "Qwen 4 本地运行",
+      "update": "Simon Willison 用 llama-server 在 Datasette 里跑通 Qwen 4 35B-A3B，HF 趋势榜前几名仍是 Qwen 4 相关模型，但对你影响还不大。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Anthropic 密码学使用政策更新",
+      "reason": "属于安全与政策话题，不符合关注范围"
+    },
+    {
+      "name": "Dario 批准下载盗版书的诉讼",
+      "reason": "诉讼新闻，排除；HN 虽然 1027 分，但与你的使用无关"
+    },
+    {
+      "name": "Notion 自定义视图",
+      "reason": "只有 Ryo Lu 一条推文，热度不够"
+    },
+    {
+      "name": "HN：Theta 权重空间基础模型",
+      "reason": "HN 561 分，但属于研究类，暂无可用成品"
+    },
+    {
+      "name": "Cohere Transcribe 2 浏览器版 Earshot",
+      "reason": "昨天已跳过，今天没有新增信号"
+    }
+  ]
+}
