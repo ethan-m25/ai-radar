@@ -1,0 +1,80 @@
+{
+  "headline": "Claude Duet is open: an office assistant on your phone",
+  "summary": "Claude Duet is out of research preview, with no waitlist for Pro/Max/Team. Google also dropped a new transcription model.",
+  "items": [
+    {
+      "tier": "crit",
+      "title": "Claude Duet is open to everyone, no waitlist",
+      "what": "Claude Duet is a standalone app from Anthropic. It's an agent (an AI that can take actions on its own) that works proactively. It looks at the tools you've connected, like email and calendar, and picks up tasks without you asking. You can also start a Project or a Claude Code session from inside it, and you choose what it can read and what it can do. It works on iOS, Android, Mac and the web.",
+      "meaning": "It's one front door that ties together all the ways you work with Claude. If you use Claude Code, you can line up coding tasks while you're out walking.",
+      "actions": [
+        "Pro, Max, Ultra and Team plan users can use it right now with no waitlist, in 150+ countries: claude.com/product/claude-duet",
+        "Enterprise plans can only request a private beta through Anthropic's sales team for now. The European Economic Area, the UK and Switzerland aren't covered yet."
+      ],
+      "deep_dive": [
+        "Here's how Boris Cherny uses it: he talks through his to-do list on a walk, and by the time he's back, Claude has made a working PR (pull request) or the code is already merged.",
+        "It can also check how your Claude Code sessions running on your computer are going, so you don't have to sit at your desk.",
+        "Heads up: it reads your email and calendar. Think carefully about what you let it access, and for work accounts, check your company's rules first."
+      ],
+      "signals": "Boris Cherny 1870 likes · @claudeai official three-post thread 894/870/604 likes · multiple official tweets the same day",
+      "links": [
+        {
+          "label": "Boris Cherny on how he actually uses it",
+          "url": "https://x.com/bcherny/status/2131105499487887415"
+        },
+        {
+          "label": "Claude official: supported platforms and Enterprise",
+          "url": "https://x.com/claudeai/status/2131090980371575010"
+        },
+        {
+          "label": "Claude official: can coordinate Projects and Claude Code",
+          "url": "https://x.com/claudeai/status/2131090978971033981"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Google releases Gemini Transcribe 1",
+      "what": "Google DeepMind released a new speech-to-text model (it turns recordings into a written transcript). In the official material I found, the model is called Gemini 3.5 Transcribe, which doesn't match the title, but it's probably the same product. It supports 85+ languages, can add timestamps, tell apart up to three speakers, and also transcribe in real time.",
+      "meaning": "Tools for meeting notes and interview transcripts could get more accurate. You probably won't use it directly, so it mostly matters to developers.",
+      "actions": [
+        "Developers can find it in the Gemini API docs: ai.google.dev/gemini-api/docs/models/gemini-3.5-transcribe (currently in public preview)"
+      ],
+      "deep_dive": [
+        "Google's own benchmark (FLEURS) shows an error rate of around 5%. That's a number Google reported itself, and nobody else has verified it.",
+        "It's positioned as the successor to the older Chirp 3 model. A single recording can be up to 1 hour long.",
+        "I couldn't find pricing in the sources. Availability for regular consumers is also limited, with only some Google products, languages and countries getting it."
+      ],
+      "signals": "HN 531 points · 280 comments · DeepMind official blog",
+      "links": [
+        {
+          "label": "DeepMind blog",
+          "url": "https://deepmind.google/blog"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [],
+  "skipped": [
+    {
+      "name": "Google smart glasses go on sale",
+      "reason": "41g, 9-hour battery, real-time translation for 70+ languages, but it's just hardware and only Josh Woodward is posting about it"
+    },
+    {
+      "name": "GitLab pushing prompt injection to all instances",
+      "reason": "HN 670 points, more of a security incident, and it won't affect your daily work much"
+    },
+    {
+      "name": "Claude hides its thinking in a made-up language",
+      "reason": "HN 264 points, it's a research and safety topic with no usable product"
+    },
+    {
+      "name": "Will open-weight models get banned?",
+      "reason": "HN 667 points, it's a policy debate, so ruled out"
+    },
+    {
+      "name": "DeepSeek eyeing a $250 billion IPO",
+      "reason": "It's funding news with nothing new you can actually use"
+    }
+  ]
+}

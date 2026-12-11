@@ -1,0 +1,80 @@
+{
+  "headline": "Claude Duet 开放：手机上的办公助理",
+  "summary": "Claude Duet 走出研究预览，Pro/Max/Team 无需排队；Google 也发了新转写模型。",
+  "items": [
+    {
+      "tier": "crit",
+      "title": "Claude Duet 全面开放，无需排队",
+      "what": "Claude Duet 是 Anthropic 推出的独立 app，是一个会主动干活的 agent（能自己行动的 AI）。它会查看你连接的邮件、日历等工具，不等你开口就接手任务。你也可以从里面启动 Project 或 Claude Code 会话，并自己选择它能读什么、能做什么。支持 iOS、Android、Mac 和网页。",
+      "meaning": "它是把 Claude 的各种工作串起来的统一入口。用 Claude Code 的你可以边走路边安排代码任务。",
+      "actions": [
+        "Pro、Max、Ultra、Team 套餐用户可直接使用，无需排队，覆盖 150 多个国家：claude.com/product/claude-duet",
+        "Enterprise 套餐目前只能通过 Anthropic 销售团队申请私有测试；欧洲经济区、英国、瑞士暂未开放"
+      ],
+      "deep_dive": [
+        "Boris Cherny 的用法是：散步时口述待办，回来时 Claude 已做出可用的 PR（合并请求），或代码已合入。",
+        "它也能查看你电脑上正在跑的 Claude Code 会话进度，不用守在电脑前。",
+        "注意：它会读你的邮件和日历。用之前先想清楚授权范围，工作账号尤其要看公司规定。"
+      ],
+      "signals": "Boris Cherny 1870 赞 · @claudeai 官方三连发 894/870/604 赞 · 同日多条官方推文",
+      "links": [
+        {
+          "label": "Boris Cherny 实际使用分享",
+          "url": "https://x.com/bcherny/status/2131105499487887415"
+        },
+        {
+          "label": "Claude 官方：可用平台与企业版",
+          "url": "https://x.com/claudeai/status/2131090980371575010"
+        },
+        {
+          "label": "Claude 官方：可协调 Project 与 Claude Code",
+          "url": "https://x.com/claudeai/status/2131090978971033981"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Google 发布 Gemini Transcribe 1",
+      "what": "Google DeepMind 发布了新的语音转文字模型（把录音变成文字稿）。我查到的官方资料里，这个模型叫 Gemini 3.5 Transcribe，和标题名字不一致，可能是同一个产品。它支持 85 种以上语言，能给文字加时间戳、区分最多三位说话人，也能实时转写。",
+      "meaning": "做会议纪要、访谈转写的工具可能会变准。你个人直接用到的机会不大，主要影响开发者。",
+      "actions": [
+        "开发者可在 Gemini API 文档中找到：ai.google.dev/gemini-api/docs/models/gemini-3.5-transcribe（目前为公开预览）"
+      ],
+      "deep_dive": [
+        "Google 自报的基准测试（FLEURS）错误率约 5%，这是 Google 自己给的数字，未经第三方验证。",
+        "它定位为旧模型 Chirp 3 的后继者。录音单次最长 1 小时。",
+        "我没有在来源里查到价格。面向普通消费者的开放范围也有限，只在部分 Google 产品、语言和国家提供。"
+      ],
+      "signals": "HN 531 分 · 280 条评论 · DeepMind 官方博客",
+      "links": [
+        {
+          "label": "DeepMind 博客",
+          "url": "https://deepmind.google/blog"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [],
+  "skipped": [
+    {
+      "name": "Google 智能眼镜开售",
+      "reason": "41g、续航 9 小时、可实时翻译 70 多种语言，但只是硬件，只有 Josh Woodward 一人在发"
+    },
+    {
+      "name": "GitLab 向所有实例推送 prompt injection",
+      "reason": "HN 670 分，偏安全事件，对你的日常办公影响不大"
+    },
+    {
+      "name": "Claude 用自造语言隐藏思考",
+      "reason": "HN 264 分，属于研究与安全话题，没有可用产品"
+    },
+    {
+      "name": "开源权重模型是否会被禁",
+      "reason": "HN 667 分，属于政策争论，排除"
+    },
+    {
+      "name": "DeepSeek 拟 2500 亿美元 IPO",
+      "reason": "属于融资新闻，没有可用的新东西"
+    }
+  ]
+}
