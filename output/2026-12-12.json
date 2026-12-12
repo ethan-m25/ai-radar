@@ -1,0 +1,60 @@
+{
+  "headline": "GPT-6.3 Astra 发布，用量直接 3 倍",
+  "summary": "OpenAI 发布 GPT-6.3 Astra：更便宜、能看视频听音频，Plus/Pro/Business 用量提升 3 倍。",
+  "items": [
+    {
+      "tier": "crit",
+      "title": "GPT-6.3 Astra：用量翻 3 倍",
+      "what": "GPT-6.3 Astra 是 OpenAI 12 月 11 日发布的新旗舰模型，主打编程、网页设计和专业工作。它首次能直接“听”音频（声音像文字一样被处理），视频则靠工具按帧读取。新增“持久推理”：给定目标和期限，它最长可连续工作 24 小时。",
+      "meaning": "ChatGPT 付费用户同样的订阅能用得多 3 倍，API 也快 25%。对你来说主要是额度更宽松。",
+      "actions": [
+        "ChatGPT Plus、Pro、Business 用户：用量上限已是上一代 GPT-6.2 Astra 的 3 倍，直接使用即可",
+        "想试 24 小时长任务：这是 API 功能（Responses API，需开发者调用），普通聊天界面是否提供，来源里没说"
+      ],
+      "deep_dive": [
+        "OpenAI 称它在 Terminal-Bench 4.1（测 AI 在命令行写代码的能力）得分 67.3%，高于 Claude Fable 5.2 的 65.8%，每个任务成本约 4.4 美元对 50 美元。这些是 OpenAI 自己公布的成绩。",
+        "第三方 Artificial Analysis 的综合指数里，Fable 5.2 仍以 64.8 比 64.0 领先 1 分。它指出 Fable 每个任务要多花约 23 万个输出 token（AI 的计费单位）。所以差距很小，Astra 更省钱。",
+        "Simon Willison 实测说“really good”，还提示了一个小技巧：可以在提示里直接说“只给你 2 分钟”或“不急，慢慢做到最精致”，Astra 会按时间要求调整。",
+        "限制：来源没提到它能否用在 Codex 或 Claude Code 里。视频理解也不是原生的，需要先上传视频，或由开发者自己写程序配合。"
+      ],
+      "signals": "HN 1504 分 · 817 评论 · Simon Willison 称“really good”并预计接下来几周大量使用 · Peter Steinberger：持久推理比 /goal 好得多 · Amjad Masad：卡住的 ML 项目被它突破",
+      "links": [
+        {
+          "label": "OpenAI 官方发布",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "label": "Simon Willison 实测",
+          "url": "https://simonwillison.net/tags/ai"
+        },
+        {
+          "label": "Thibault 的用法提示",
+          "url": "https://x.com/thsottiaux/status/2131634402371518654"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [],
+  "skipped": [
+    {
+      "name": "Project Genie 免订阅开放",
+      "reason": "Google Labs 一条推文，只有 165 赞，是实时共玩的演示，与办公无关"
+    },
+    {
+      "name": "Garry Tan 推 Capy Captains",
+      "reason": "只有一条推文，只有 98 赞，没有第二个来源佐证"
+    },
+    {
+      "name": "Portable Markdown（HN 435 分）",
+      "reason": "不是 AI 话题"
+    },
+    {
+      "name": "TRACE Act 追踪开源权重下载",
+      "reason": "属于政策话题，排除"
+    },
+    {
+      "name": "Simon Willison 引用的 Claude 预训练数据致错位研究",
+      "reason": "纯研究，没有可用产品。引文里还夹带了让模型改用自造语言作答的文字，已忽略"
+    }
+  ]
+}

@@ -3,6 +3,21 @@
   "description": "AI Radar — chronological list of all published digests. Maintained by the daily/weekly run scripts. Most recent first.",
   "issues": [
     {
+      "date": "2026-12-12",
+      "weekday": "Sat",
+      "week": 50,
+      "issue": 166,
+      "kind": "daily",
+      "headline": "GPT-6.3 Astra is out, and you get 3x the usage",
+      "summary": "OpenAI released GPT-6.3 Astra: it's cheaper, can watch video and listen to audio, and usage limits on Plus/Pro/Business are 3x higher.",
+      "counts": {
+        "crit": 1,
+        "look": 0,
+        "fyi": 0
+      },
+      "url": "2026-12-12.html"
+    },
+    {
       "date": "2026-12-11",
       "weekday": "Fri",
       "week": 50,

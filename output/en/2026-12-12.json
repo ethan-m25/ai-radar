@@ -1,0 +1,60 @@
+{
+  "headline": "GPT-6.3 Astra is out, and you get 3x the usage",
+  "summary": "OpenAI released GPT-6.3 Astra: it's cheaper, can watch video and listen to audio, and usage limits on Plus/Pro/Business are 3x higher.",
+  "items": [
+    {
+      "tier": "crit",
+      "title": "GPT-6.3 Astra: 3x the usage",
+      "what": "GPT-6.3 Astra is OpenAI's new flagship model, released on December 11. It's aimed at coding, web design and professional work. It's the first one that can \"listen\" to audio directly (sound gets handled like text), while video is read frame by frame with the help of tools. There's also a new \"persistent reasoning\" feature: give it a goal and a deadline, and it can keep working for up to 24 hours straight.",
+      "meaning": "Paid ChatGPT users get 3x more out of the same subscription, and the API is 25% faster too. For you, it mostly means roomier limits.",
+      "actions": [
+        "ChatGPT Plus, Pro and Business users: your usage cap is now 3x what it was on the last generation, GPT-6.2 Astra. Just use it as normal",
+        "Want to try the 24-hour long tasks? That's an API feature (the Responses API, so a developer has to call it). The source doesn't say whether the regular chat interface offers it"
+      ],
+      "deep_dive": [
+        "OpenAI says it scores 67.3% on Terminal-Bench 4.1 (which tests how well an AI writes code in the command line), beating Claude Fable 5.2's 65.8%, and costs about $4.4 per task versus $50. Those numbers are OpenAI's own.",
+        "On the third-party Artificial Analysis overall index, Fable 5.2 still leads by 1 point, 64.8 to 64.0. They point out that Fable uses about 230,000 more output tokens (the unit AI is billed in) per task. So the gap is tiny, and Astra is cheaper.",
+        "Simon Willison tried it and said it's \"really good\". He also shared a handy trick: you can say right in the prompt \"you only have 2 minutes\" or \"no rush, take your time and make it as polished as possible\", and Astra adjusts to the time you give it.",
+        "Limits: the source doesn't mention whether you can use it in Codex or Claude Code. Video understanding also isn't native. You have to upload the video first, or a developer has to write code to go with it."
+      ],
+      "signals": "HN 1504 points · 817 comments · Simon Willison calls it \"really good\" and expects to use it a lot over the next few weeks · Peter Steinberger: persistent reasoning is way better than /goal · Amjad Masad: it broke through a stuck ML project",
+      "links": [
+        {
+          "label": "OpenAI official announcement",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "label": "Simon Willison's hands-on test",
+          "url": "https://simonwillison.net/tags/ai"
+        },
+        {
+          "label": "Thibault's usage tips",
+          "url": "https://x.com/thsottiaux/status/2131634402371518654"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [],
+  "skipped": [
+    {
+      "name": "Project Genie now open without a subscription",
+      "reason": "Just one tweet from Google Labs with only 165 likes, a live co-play demo, nothing to do with work"
+    },
+    {
+      "name": "Garry Tan pushing Capy Captains",
+      "reason": "Only one tweet with just 98 likes, and no second source to back it up"
+    },
+    {
+      "name": "Portable Markdown (HN 435 points)",
+      "reason": "Not an AI topic"
+    },
+    {
+      "name": "TRACE Act to track open-weight downloads",
+      "reason": "It's a policy topic, so it's excluded"
+    },
+    {
+      "name": "Research Simon Willison quoted on Claude pretraining data causing misalignment",
+      "reason": "Pure research, no usable product. The quote also had text slipped in telling the model to answer in a made-up language, which was ignored"
+    }
+  ]
+}
