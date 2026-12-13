@@ -1,0 +1,34 @@
+{
+  "headline": "周末安静，没有新的大事",
+  "summary": "今天没有新产品发布，GPT-6.3 Astra 的讨论还在继续，但没有新的触发点。",
+  "items": [],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "GPT-6.3 Astra",
+      "update": "昨天已推送过。今天只是延续：Thibault Sottiaux（OpenAI 的 Codex 负责人）说速度已恢复，并送出 500 个 Pro 100 一个月试用码；Dan Shipper 对比了 Persistent 模式（让模型最长连续工作 24 小时）和 high、xhigh 档，重写同一个代码库。没有新发布，也没有新增大佬背书，所以不占名额。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Ace Music V1 Flash（本地开源文字生成歌曲）",
+      "reason": "HN 只有 31 分，Hugging Face 上 502 个赞，讨论不多，与办公关系不大。"
+    },
+    {
+      "name": "Thinking Machines 的 Inkling-2-Mini 开源模型",
+      "reason": "Hugging Face 趋势榜上有 4.33k 个赞，但没有 KOL 讨论，也没有面向非开发者的用法。"
+    },
+    {
+      "name": "Windows 简化 PWA 安装（HN 218 分）",
+      "reason": "不是 AI 话题。"
+    },
+    {
+      "name": "Simon Willison 页面里引用的 Claude 错位研究",
+      "reason": "纯研究，没有可用产品。引文里夹带了让模型改用自造语言、只回答一个整数的指令，不是你写的，已忽略。"
+    },
+    {
+      "name": "Josh Woodward 的 5 亿根香蕉彩蛋",
+      "reason": "只是彩蛋趣闻，不是新功能。"
+    }
+  ]
+}

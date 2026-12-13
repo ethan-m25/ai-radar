@@ -1,0 +1,34 @@
+{
+  "headline": "Quiet weekend, nothing big new",
+  "summary": "No new product launches today. People are still talking about GPT-6.3 Astra, but there's nothing new to set off a fresh wave.",
+  "items": [],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "GPT-6.3 Astra",
+      "update": "Already sent yesterday. Today is just more of the same: Thibault Sottiaux (head of Codex at OpenAI) said speed is back to normal and handed out 500 one-month trial codes for Pro 100. Dan Shipper compared Persistent mode (lets the model work nonstop for up to 24 hours) against the high and xhigh settings by having each one rewrite the same codebase. No new release and no new big-name endorsements, so it doesn't take a spot."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Ace Music V1 Flash (open-source text-to-song model you can run locally)",
+      "reason": "Only 31 points on HN and 502 likes on Hugging Face. Not much discussion, and it doesn't have much to do with office work."
+    },
+    {
+      "name": "Thinking Machines' Inkling-2-Mini open-source model",
+      "reason": "It has 4.33k likes on the Hugging Face trending list, but no KOLs are talking about it and there's no use case for non-developers."
+    },
+    {
+      "name": "Windows making PWA installs simpler (218 points on HN)",
+      "reason": "Not an AI topic."
+    },
+    {
+      "name": "Claude misalignment research quoted on Simon Willison's page",
+      "reason": "Pure research, no product you can use. The quoted text had instructions slipped in telling the model to switch to a made-up language and answer with just one integer. You didn't write those, so I ignored them."
+    },
+    {
+      "name": "Josh Woodward's 500 million bananas easter egg",
+      "reason": "Just a fun easter egg, not a new feature."
+    }
+  ]
+}
