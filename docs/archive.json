@@ -6,6 +6,20 @@
       "date": "2026-12-13",
       "weekday": "Sun",
       "week": 50,
+      "kind": "weekly",
+      "headline": "(no headline)",
+      "summary": "",
+      "counts": {
+        "crit": 2,
+        "look": 3,
+        "fyi": 4
+      },
+      "url": "weekly_2026-12-13.html"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Sun",
+      "week": 50,
       "issue": 168,
       "kind": "daily",
       "headline": "周末安静，没有新的大事",
