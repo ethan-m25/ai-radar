@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Radar — 2026-12-13 (Week 50)</title>
+<title>AI Radar — 2026-12-14 (Week 51)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -348,36 +348,55 @@
 
 <header class="masthead">
     <span class="logo">🛰️ AI Radar</span>
-    <span class="meta date-line">2026 · 12 · 13 · Week 50 · №168 · <a href="archive.html">Archive</a></span>
+    <span class="meta date-line">2026 · 12 · 14 · Week 51 · №169 · <a href="archive.html">Archive</a></span>
 </header>
 
 <div class="cover">
-    <h1 class="display headline">Quiet weekend, nothing big new</h1>
-    <p class="lead">No new product launches today. People are still talking about GPT-6.3 Astra, but there&#x27;s nothing new to set off a fresh wave.</p>
+    <h1 class="display headline">Astra&#x27;s &quot;persistent mode&quot; is worth playing with</h1>
+    <p class="lead">GPT-6.3 Astra tested as strong at 3D and video, and it can keep a model working for up to 24 hours</p>
     <div class="counts">
         <span>🚨 <span class="crit-count">0</span> must see</span>
-        <span>👀 <span class="look-count">0</span> worth a look</span>
-        <span>ℹ️ <span class="fyi-count">0</span> FYI</span>
+        <span>👀 <span class="look-count">1</span> worth a look</span>
+        <span>ℹ️ <span class="fyi-count">1</span> FYI</span>
     </div>
 </div>
 
-<div class="pager" data-current-date="2026-12-13"><a href="#" class="prev">← Previous</a><span class="issue-num">№168 · 2026-12-13</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-14"><a href="#" class="prev">← Previous</a><span class="issue-num">№169 · 2026-12-14</span><a href="#" class="next">Next →</a></div>
 
-<nav class="toc"><span class="smallcaps">📋 Today</span><ul></ul></nav>
+<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag look">👀 Worth a look</span> Update: Astra&#x27;s persistent mode blows up after hands-on tests</li><li><span class="tier-tag fyi">ℹ️ FYI</span> Opus/Sonnet often don&#x27;t follow the rules in skills</li></ul></nav>
 
-<article class="item item--fyi"><div class="pitch">🌤️ No real signals today. Everything scanned was recap, PR, or old news. Stay calm and keep building.</div></article>
+<article id="item1" class="item item--look">
+    <div class="tier-label">👀 Worth a look</div>
+    <h2 class="display title">Update: Astra&#x27;s persistent mode blows up after hands-on tests</h2>
+    <div class="explain"><h3>What it is</h3><p>GPT-6.3 Astra is OpenAI&#x27;s new flagship model, and it&#x27;s now open to users. Simon Willison tried it out and found it especially good at 2D/3D animation and modeling. The API has a new &quot;persistent mode&quot; (persistent reasoning): you can give the model up to 24 hours to keep working toward one goal while it calls tools many times. It can also listen to audio and watch video directly.</p></div>
+    <div class="explain"><h3>What it means</h3><p>AI just got better at animation, 3D and long tasks. For you, paid ChatGPT users now get 3x the Astra usage, so it&#x27;s more worth a try.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>ChatGPT Plus, Pro and Business users can pick GPT-6.3 Astra directly, with 3x the usage of GPT-6.2 Astra</li><li>To see how it does, read Simon Willison&#x27;s post at simonwillison.net/2026/Dec/13/astra-is-a-beast/</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>In the API, persistent mode is set with the persistent deadline in the reasoning parameter, for example 24h. It&#x27;s meant for developers, so the regular chat app may not have it.</p><p>In OpenAI&#x27;s own published benchmarks, Astra scores higher than Claude Fable 5.2 on Terminal-Bench 4.1, at only about a tenth of the cost per task. These numbers are OpenAI&#x27;s own testing.</p><p>The third-party leaderboard Artificial Analysis still ranks Fable 5.2 Max one point ahead of Astra Max. But Fable uses about 230,000 more output tokens (the units of text a model writes) per task, so the cost gap is big.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · Simon Willison&#x27;s 12/13 post calls it a &quot;beast&quot; · Peter Yang tested it · swyx used GPT6 Astra to lay out a whole book</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://simonwillison.net/tags/ai" target="_blank" rel="noopener">Simon Willison: Astra&#x27;s video and 3D abilities</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">OpenAI: GPT-6.3 Astra</a></div>
+</article>
 
-<aside class="still-tracking"><span class="smallcaps">📈 Still tracking</span><ul><li><span class="days">Day 2</span><div><span class="item-name">GPT-6.3 Astra</span> <span class="update">— Already sent yesterday. Today is just more of the same: Thibault Sottiaux (head of Codex at OpenAI) said speed is back to normal and handed out 500 one-month trial codes for Pro 100. Dan Shipper compared Persistent mode (lets the model work nonstop for up to 24 hours) against the high and xhigh settings by having each one rewrite the same codebase. No new release and no new big-name endorsements, so it doesn&#x27;t take a spot.</span></div></li></ul></aside>
+<article id="item2" class="item item--fyi">
+    <div class="tier-label">ℹ️ FYI</div>
+    <h2 class="display title">Opus/Sonnet often don&#x27;t follow the rules in skills</h2>
+    <div class="explain"><h3>What it is</h3><p>A blog post (ajaychavda.com) says Claude&#x27;s Opus and Sonnet models break the rules written in skill files. A skill is basically the &quot;how-to instructions&quot; you write for Claude. I couldn&#x27;t read the post itself, so I don&#x27;t know its exact test method or conclusions.</p></div>
+    <div class="explain"><h3>What it means</h3><p>If you write your own skills or CLAUDE.md, don&#x27;t assume Claude follows them every time. Check the results yourself for the important steps.</p></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>This kind of complaint isn&#x27;t new. In Claude Code&#x27;s issue tracker, quite a few users say Opus or Sonnet ignored rules in skills and CLAUDE.md. These are users&#x27; own reports, and I can&#x27;t verify them.</p><p>Some people guess the cause is a really long conversation watering down the rules, or the thinking effort being set very high. These are just guesses, not official conclusions.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · HN 234 points · 170 comments</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">HN front page discussion</a></div>
+</article>
 
-<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>Ace Music V1 Flash (open-source text-to-song model you can run locally)</td><td>Only 31 points on HN and 502 likes on Hugging Face. Not much discussion, and it doesn&#x27;t have much to do with office work.</td></tr><tr><td>Thinking Machines&#x27; Inkling-2-Mini open-source model</td><td>It has 4.33k likes on the Hugging Face trending list, but no KOLs are talking about it and there&#x27;s no use case for non-developers.</td></tr><tr><td>Windows making PWA installs simpler (218 points on HN)</td><td>Not an AI topic.</td></tr><tr><td>Claude misalignment research quoted on Simon Willison&#x27;s page</td><td>Pure research, no product you can use. The quoted text had instructions slipped in telling the model to switch to a made-up language and answer with just one integer. You didn&#x27;t write those, so I ignored them.</td></tr><tr><td>Josh Woodward&#x27;s 500 million bananas easter egg</td><td>Just a fun easter egg, not a new feature.</td></tr></tbody></table></details></section>
+<aside class="still-tracking"><span class="smallcaps">📈 Still tracking</span><ul><li><span class="days">Day 6</span><div><span class="item-name">Qwen 4 open-source model</span> <span class="update">— The top spots on Hugging Face&#x27;s trending list are all Qwen4-35B-A3B and its spin-offs, with 9.44k likes on the main repo. The community is racing to make quantized and modified versions.</span></div></li></ul></aside>
+
+<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>Thibault Sottiaux giving away 500 invite codes</td><td>The tweet has 11.8k likes, but it doesn&#x27;t say what product the codes are for, so I can&#x27;t tell what they&#x27;re good for.</td></tr><tr><td>Claude misalignment research quote on Simon Willison&#x27;s page</td><td>The page had instructions slipped in telling me to switch to a made-up language and answer with just one integer. You didn&#x27;t write them, so I ignored them.</td></tr><tr><td>Inkling-2-Mini open-source model</td><td>4.4k likes on Hugging Face, about the same as last time, so no new signal.</td></tr><tr><td>Gemini 4 Live / Live Translate</td><td>The DeepMind page only has a title and no details I can check.</td></tr><tr><td>AI cracking HDMI HDCP 2.x encryption</td><td>632 points on HN, but it&#x27;s a security topic and not very relevant to your work.</td></tr></tbody></table></details></section>
 
 <footer class="footer"><p>🛰️ AI Radar · Scans Smol AI / HN / GitHub / X builders / official blogs daily · signal only</p></footer>
 
-<div class="pager" data-current-date="2026-12-13"><a href="#" class="prev">← Previous</a><span class="issue-num">№168 · 2026-12-13</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-14"><a href="#" class="prev">← Previous</a><span class="issue-num">№169 · 2026-12-14</span><a href="#" class="next">Next →</a></div>
 
 <script>
 (async function() {
-    const currentDate = '2026-12-13';
+    const currentDate = '2026-12-14';
     let issues = [];
     try {
         const resp = await fetch('./archive.json');

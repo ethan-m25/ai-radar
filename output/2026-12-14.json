@@ -1,0 +1,79 @@
+{
+  "headline": "Astra 的“持久模式”值得上手玩",
+  "summary": "GPT-6.3 Astra 被实测擅长 3D 和视频，还能让模型连续工作最长 24 小时",
+  "items": [
+    {
+      "tier": "look",
+      "title": "更新：Astra 持久模式实测出圈",
+      "what": "GPT-6.3 Astra 是 OpenAI 的新旗舰模型，已面向用户开放。Simon Willison 实测发现它特别擅长 2D/3D 动画和建模。API 新增“持久模式”（persistent reasoning）：可以给模型最长 24 小时，让它在多次调用工具的过程中朝一个目标持续工作。它也能直接听音频、看视频。",
+      "meaning": "AI 做动画、3D 和长任务的能力又进了一步。对你来说，ChatGPT 付费用户的 Astra 用量提高到 3 倍，更值得一试。",
+      "actions": [
+        "ChatGPT Plus、Pro、Business 用户可以直接选 GPT-6.3 Astra，用量是 GPT-6.2 Astra 的 3 倍",
+        "想看效果，可以读 Simon Willison 的文章 simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      ],
+      "deep_dive": [
+        "持久模式在 API 里用 reasoning 参数里的 persistent deadline 设置，例如写成 24h。它面向开发者，普通聊天界面不一定有。",
+        "OpenAI 自己公布的基准测试里，Astra 在 Terminal-Bench 4.1 上得分高于 Claude Fable 5.2，每个任务的成本只有后者约十分之一。这些是 OpenAI 自测的数据。",
+        "第三方榜单 Artificial Analysis 仍把 Fable 5.2 Max 排在 Astra Max 前面一分。但 Fable 每个任务要多用约 23 万个输出 token（模型输出的文字单位），所以成本差距很大。"
+      ],
+      "signals": "Simon Willison 12/13 专文称“beast” · Peter Yang 实测 · swyx 用 GPT6 Astra 排版整本书",
+      "links": [
+        {
+          "label": "Simon Willison：Astra 的视频与 3D 能力",
+          "url": "https://simonwillison.net/tags/ai"
+        },
+        {
+          "label": "OpenAI：GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Opus/Sonnet 常不遵守 skill 里的规则",
+      "what": "一篇博客文章（ajaychavda.com）称，Claude 的 Opus 和 Sonnet 模型会违反写在 skill 文件里的规则。skill 就是你给 Claude 写的“做事说明书”。我没能读到这篇文章本身，所以不知道它的具体测试方法和结论。",
+      "meaning": "如果你自己写了 skill 或 CLAUDE.md，别默认 Claude 每次都照做，重要步骤要自己检查结果。",
+      "actions": [],
+      "deep_dive": [
+        "这类抱怨并不新鲜。Claude Code 的问题追踪区里，有不少用户反映 Opus 或 Sonnet 忽略了 skill 和 CLAUDE.md 里的规则。这些是用户自己的报告，我没法核实。",
+        "有人猜原因是对话太长、规则被稀释，或者思考强度设得很高。这些只是猜测，不是官方结论。"
+      ],
+      "signals": "HN 234 分 · 170 条评论",
+      "links": [
+        {
+          "label": "HN 首页讨论",
+          "url": "https://news.ycombinator.com/"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 6,
+      "name": "Qwen 4 开源模型",
+      "update": "Hugging Face 趋势榜前几名全是 Qwen4-35B-A3B 及其衍生版，主仓库 9.44k 赞。社区在抢着做量化版和改装版。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Thibault Sottiaux 送 500 个邀请码",
+      "reason": "推文有 1.18 万赞，但没说是什么产品的码，无法判断用途。"
+    },
+    {
+      "name": "Simon Willison 页面里的 Claude 错位研究引文",
+      "reason": "页面里夹带了让我改用自造语言、只答一个整数的指令，不是你写的，已忽略。"
+    },
+    {
+      "name": "Inkling-2-Mini 开源模型",
+      "reason": "Hugging Face 4.4k 赞，和上次基本一样，没有新增信号。"
+    },
+    {
+      "name": "Gemini 4 Live / Live Translate",
+      "reason": "DeepMind 页面只有标题，没有细节可核实。"
+    },
+    {
+      "name": "AI 破解 HDMI HDCP 2.x 加密",
+      "reason": "HN 632 分，但属于安全话题，和你办公关系不大。"
+    }
+  ]
+}

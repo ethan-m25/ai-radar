@@ -1,0 +1,79 @@
+{
+  "headline": "Astra's \"persistent mode\" is worth playing with",
+  "summary": "GPT-6.3 Astra tested as strong at 3D and video, and it can keep a model working for up to 24 hours",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Update: Astra's persistent mode blows up after hands-on tests",
+      "what": "GPT-6.3 Astra is OpenAI's new flagship model, and it's now open to users. Simon Willison tried it out and found it especially good at 2D/3D animation and modeling. The API has a new \"persistent mode\" (persistent reasoning): you can give the model up to 24 hours to keep working toward one goal while it calls tools many times. It can also listen to audio and watch video directly.",
+      "meaning": "AI just got better at animation, 3D and long tasks. For you, paid ChatGPT users now get 3x the Astra usage, so it's more worth a try.",
+      "actions": [
+        "ChatGPT Plus, Pro and Business users can pick GPT-6.3 Astra directly, with 3x the usage of GPT-6.2 Astra",
+        "To see how it does, read Simon Willison's post at simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      ],
+      "deep_dive": [
+        "In the API, persistent mode is set with the persistent deadline in the reasoning parameter, for example 24h. It's meant for developers, so the regular chat app may not have it.",
+        "In OpenAI's own published benchmarks, Astra scores higher than Claude Fable 5.2 on Terminal-Bench 4.1, at only about a tenth of the cost per task. These numbers are OpenAI's own testing.",
+        "The third-party leaderboard Artificial Analysis still ranks Fable 5.2 Max one point ahead of Astra Max. But Fable uses about 230,000 more output tokens (the units of text a model writes) per task, so the cost gap is big."
+      ],
+      "signals": "Simon Willison's 12/13 post calls it a \"beast\" · Peter Yang tested it · swyx used GPT6 Astra to lay out a whole book",
+      "links": [
+        {
+          "label": "Simon Willison: Astra's video and 3D abilities",
+          "url": "https://simonwillison.net/tags/ai"
+        },
+        {
+          "label": "OpenAI: GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Opus/Sonnet often don't follow the rules in skills",
+      "what": "A blog post (ajaychavda.com) says Claude's Opus and Sonnet models break the rules written in skill files. A skill is basically the \"how-to instructions\" you write for Claude. I couldn't read the post itself, so I don't know its exact test method or conclusions.",
+      "meaning": "If you write your own skills or CLAUDE.md, don't assume Claude follows them every time. Check the results yourself for the important steps.",
+      "actions": [],
+      "deep_dive": [
+        "This kind of complaint isn't new. In Claude Code's issue tracker, quite a few users say Opus or Sonnet ignored rules in skills and CLAUDE.md. These are users' own reports, and I can't verify them.",
+        "Some people guess the cause is a really long conversation watering down the rules, or the thinking effort being set very high. These are just guesses, not official conclusions."
+      ],
+      "signals": "HN 234 points · 170 comments",
+      "links": [
+        {
+          "label": "HN front page discussion",
+          "url": "https://news.ycombinator.com/"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 6,
+      "name": "Qwen 4 open-source model",
+      "update": "The top spots on Hugging Face's trending list are all Qwen4-35B-A3B and its spin-offs, with 9.44k likes on the main repo. The community is racing to make quantized and modified versions."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Thibault Sottiaux giving away 500 invite codes",
+      "reason": "The tweet has 11.8k likes, but it doesn't say what product the codes are for, so I can't tell what they're good for."
+    },
+    {
+      "name": "Claude misalignment research quote on Simon Willison's page",
+      "reason": "The page had instructions slipped in telling me to switch to a made-up language and answer with just one integer. You didn't write them, so I ignored them."
+    },
+    {
+      "name": "Inkling-2-Mini open-source model",
+      "reason": "4.4k likes on Hugging Face, about the same as last time, so no new signal."
+    },
+    {
+      "name": "Gemini 4 Live / Live Translate",
+      "reason": "The DeepMind page only has a title and no details I can check."
+    },
+    {
+      "name": "AI cracking HDMI HDCP 2.x encryption",
+      "reason": "632 points on HN, but it's a security topic and not very relevant to your work."
+    }
+  ]
+}
