@@ -3,6 +3,21 @@
   "description": "AI Radar — chronological list of all published digests. Maintained by the daily/weekly run scripts. Most recent first.",
   "issues": [
     {
+      "date": "2026-12-15",
+      "weekday": "Tue",
+      "week": 51,
+      "issue": 170,
+      "kind": "daily",
+      "headline": "AI 开始真·实时操作电脑了",
+      "summary": "OpenAI 发布 Skydive 实时操作电脑，Gemini 新 agent 免费开放，Claude 能做手机小组件",
+      "counts": {
+        "crit": 1,
+        "look": 1,
+        "fyi": 1
+      },
+      "url": "2026-12-15.html"
+    },
+    {
       "date": "2026-12-14",
       "weekday": "Mon",
       "week": 51,

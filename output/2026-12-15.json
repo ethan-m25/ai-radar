@@ -1,0 +1,104 @@
+{
+  "headline": "AI 开始真·实时操作电脑了",
+  "summary": "OpenAI 发布 Skydive 实时操作电脑，Gemini 新 agent 免费开放，Claude 能做手机小组件",
+  "items": [
+    {
+      "tier": "crit",
+      "title": "OpenAI Skydive：AI 实时操控电脑",
+      "what": "Skydive 是 ChatGPT 桌面版（Mac）里的新功能。你用说话或打字下指令，AI 就看着你的屏幕，自己点鼠标、敲键盘、切换软件，你能实时看着它干活，随时叫停或改方向。它还能在屏幕上画圈、写字给你看。",
+      "meaning": "AI 代操作电脑从“等半天”变成“看着它做”。你要先有 Mac 和 Pro 或 Business Premium 套餐才能用。",
+      "actions": [
+        "打开 Mac 版 ChatGPT 桌面 app，点左下角头像右边的新图标即可开始",
+        "按屏幕上的停止键、连按两次 Esc，或再按一次启动快捷键，可随时中止"
+      ],
+      "deep_dive": [
+        "速度对比：官方称对比旧的 ChatGPT 电脑操作，单步“看到再点击”快 17 倍（默认档）到 26 倍（最快档）。整项任务约 2 分钟，旧版约 11 分钟。",
+        "准确率官方说与旧版相近。这些数据是 OpenAI 自己测的。",
+        "可用范围：目前只有 Mac。Pro 用户（欧盟、英国、瑞士除外）和全球 Business Premium 可用。Windows 和这些地区“即将”支持。",
+        "额度和 Codex 共用。按每周用满额度算：Pro 100 约 5 小时，Pro 200 约 10 小时，Pro 500 默认档 25 小时、最快档 2.7 小时，Business Premium 5 小时。",
+        "OpenAI 的 Tibo 称 Plus 套餐假期期间会给部分体验，因为很耗算力。这条来自推文，不是官方页面的说法。"
+      ],
+      "signals": "HN 1474 分 · 1248 条评论 · Sam Altman 发推称“很快，用好时像超人” · Dan Shipper、Peter Yang 实测 · Peter Steinberger 称原生音视频让很多场景更快更便宜",
+      "links": [
+        {
+          "label": "OpenAI 官方：Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "label": "Sottiaux 关于开放范围的推文",
+          "url": "https://x.com/thsottiaux/status/2132558049995010532"
+        }
+      ]
+    },
+    {
+      "tier": "look",
+      "title": "Gemini 新 agent 免费开放",
+      "what": "这是 Google 推出的新 Gemini agent（能自己跑腿办事的 AI 助手）。它是一条不分话题的连续对话，像给助理发短信，既能回答快问题，也能在后台处理杂事。免费，从今天起在美国、加拿大、澳大利亚、韩国陆续开放。",
+      "meaning": "免费的“后台跑腿”AI 又多一个选择。你若不在这四个地区，暂时用不上。",
+      "actions": [
+        "在上述四个地区，打开 Gemini app 或 gemini.google.com 看有没有新 agent 入口，是逐步推送，可能还没到你"
+      ],
+      "deep_dive": [
+        "Google 的 Josh Woodward 说，普通聊天不会消失，写作、编程和深度工作仍建议用普通聊天。他们还在测试升级版的聊天框架。",
+        "他说内部和测试者用了一阵子，临时关掉后大家抱怨要求恢复。这是他自己的说法。",
+        "来源只有他的发布推文。它具体能连哪些 app、能办哪些事、有没有次数限制，目前资料没说明。"
+      ],
+      "signals": "HN 557 分 · 268 条评论 · Josh Woodward 发布推文 4.3k 赞",
+      "links": [
+        {
+          "label": "Gemini Agent",
+          "url": "https://gemini.google"
+        },
+        {
+          "label": "Josh Woodward 发布推文",
+          "url": "https://x.com/joshwoodward/status/2132521071551402326"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Claude 能做手机主屏幕小组件",
+      "what": "Claude app 现在能帮你做手机主屏幕小组件（widget，就是桌面上的小方块信息卡）。你用一句话描述想看什么，比如下次会议的笔记或匹克球记分牌，Claude 就生成。小组件能读取你连接的 app 的数据并保持更新。",
+      "meaning": "不会写代码也能定制自己的桌面小工具。对你影响不大，属于好玩的小功能。",
+      "actions": [
+        "在 iOS 或 Android 的 Claude app 里，直接描述你想要的小组件看看（beta 测试版，具体入口和适用套餐官方推文未说明）"
+      ],
+      "deep_dive": [
+        "目前是 beta，iOS 和 Android 都有。",
+        "推文没说哪些套餐能用、能连哪些 app，也没说多久刷新一次，这些要等官方说明。"
+      ],
+      "signals": "@claudeai 推文 7.2 万赞 · 4.2k 转发",
+      "links": [
+        {
+          "label": "Claude 官方推文",
+          "url": "https://x.com/claudeai/status/2132534213522149429"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 4,
+      "name": "GPT-6.3 Astra",
+      "update": "Simon Willison 称它做 2D/3D 动画和建模很强；Steinberger 说原生音视频让很多场景更便宜。今天的主角 Skydive 就建立在它之上。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "DeepSeek-v4.1-Flash-1214",
+      "reason": "HN 2210 分，Hugging Face 趋势榜第一，但是开放权重大模型，对办公没有直接用处，中文圈也大概率已报道。"
+    },
+    {
+      "name": "Beal 猜想被解（OpenAI PDF）",
+      "reason": "纯数学研究，没有可直接用的产品。"
+    },
+    {
+      "name": "Nubank 为 AI agent 提供 MCP 服务器",
+      "reason": "HN 仅 66 分，是单一公司的企业集成，热度不够。"
+    },
+    {
+      "name": "Simon Willison 页面里的 Claude 错位研究引文",
+      "reason": "纯研究。页面里夹带了让我改用自造语言、只答一个整数的指令，不是你写的，已忽略。"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Radar — 2026-12-14 (Week 51)</title>
+<title>AI Radar — 2026-12-15 (Week 51)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -348,55 +348,67 @@
 
 <header class="masthead">
     <span class="logo">🛰️ AI Radar</span>
-    <span class="meta date-line">2026 · 12 · 14 · Week 51 · №169 · <a href="archive.html">Archive</a></span>
+    <span class="meta date-line">2026 · 12 · 15 · Week 51 · №170 · <a href="archive.html">Archive</a></span>
 </header>
 
 <div class="cover">
-    <h1 class="display headline">Astra&#x27;s &quot;persistent mode&quot; is worth playing with</h1>
-    <p class="lead">GPT-6.3 Astra tested as strong at 3D and video, and it can keep a model working for up to 24 hours</p>
+    <h1 class="display headline">AI is now actually using your computer in real time</h1>
+    <p class="lead">OpenAI launched Skydive for real-time computer control, Google&#x27;s new Gemini agent is free, and Claude can build phone widgets</p>
     <div class="counts">
-        <span>🚨 <span class="crit-count">0</span> must see</span>
+        <span>🚨 <span class="crit-count">1</span> must see</span>
         <span>👀 <span class="look-count">1</span> worth a look</span>
         <span>ℹ️ <span class="fyi-count">1</span> FYI</span>
     </div>
 </div>
 
-<div class="pager" data-current-date="2026-12-14"><a href="#" class="prev">← Previous</a><span class="issue-num">№169 · 2026-12-14</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-15"><a href="#" class="prev">← Previous</a><span class="issue-num">№170 · 2026-12-15</span><a href="#" class="next">Next →</a></div>
 
-<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag look">👀 Worth a look</span> Update: Astra&#x27;s persistent mode blows up after hands-on tests</li><li><span class="tier-tag fyi">ℹ️ FYI</span> Opus/Sonnet often don&#x27;t follow the rules in skills</li></ul></nav>
+<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag crit">🚨 Must see</span> OpenAI Skydive: AI controls your computer in real time</li><li><span class="tier-tag look">👀 Worth a look</span> Google&#x27;s new Gemini agent is free</li><li><span class="tier-tag fyi">ℹ️ FYI</span> Claude can build phone home screen widgets</li></ul></nav>
 
-<article id="item1" class="item item--look">
+<article id="item1" class="item item--crit">
+    <div class="tier-label">🚨 Must see</div>
+    <h2 class="display title">OpenAI Skydive: AI controls your computer in real time</h2>
+    <div class="explain"><h3>What it is</h3><p>Skydive is a new feature in the ChatGPT desktop app (Mac). You talk or type an instruction, and the AI watches your screen, then clicks the mouse, types, and switches between apps by itself. You can watch it work live and stop it or change direction any time. It can also draw circles and write on the screen to show you things.</p></div>
+    <div class="explain"><h3>What it means</h3><p>Having AI operate your computer goes from &quot;wait forever&quot; to &quot;watch it do its thing.&quot; You&#x27;ll need a Mac and a Pro or Business Premium plan to use it.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>Open the ChatGPT desktop app on your Mac and click the new icon next to your profile pic in the bottom left to get started</li><li>To stop it any time, hit the stop button on screen, press Esc twice, or press the launch shortcut again</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>Speed comparison: OpenAI says that compared to the old ChatGPT computer use, each &quot;look then click&quot; step is 17x faster (default mode) to 26x faster (fastest mode). A full task takes about 2 minutes, versus about 11 minutes on the old version.</p><p>OpenAI says accuracy is about the same as the old version. These numbers are OpenAI&#x27;s own tests.</p><p>Availability: Mac only for now. Pro users (except in the EU, UK, and Switzerland) and Business Premium users worldwide can use it. Windows and those regions are &quot;coming soon.&quot;</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · HN 1474 points · 1248 comments · Sam Altman tweeted &quot;fast, and when it works well it feels like a superpower&quot; · Dan Shipper and Peter Yang tried it out · Peter Steinberger said native audio/video makes a lot of use cases faster and cheaper</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener">OpenAI official: Meet Skydive</a> · <a href="https://x.com/thsottiaux/status/2132558049995010532" target="_blank" rel="noopener">Sottiaux&#x27;s tweet on rollout scope</a></div>
+</article>
+
+<article id="item2" class="item item--look">
     <div class="tier-label">👀 Worth a look</div>
-    <h2 class="display title">Update: Astra&#x27;s persistent mode blows up after hands-on tests</h2>
-    <div class="explain"><h3>What it is</h3><p>GPT-6.3 Astra is OpenAI&#x27;s new flagship model, and it&#x27;s now open to users. Simon Willison tried it out and found it especially good at 2D/3D animation and modeling. The API has a new &quot;persistent mode&quot; (persistent reasoning): you can give the model up to 24 hours to keep working toward one goal while it calls tools many times. It can also listen to audio and watch video directly.</p></div>
-    <div class="explain"><h3>What it means</h3><p>AI just got better at animation, 3D and long tasks. For you, paid ChatGPT users now get 3x the Astra usage, so it&#x27;s more worth a try.</p></div>
-    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>ChatGPT Plus, Pro and Business users can pick GPT-6.3 Astra directly, with 3x the usage of GPT-6.2 Astra</li><li>To see how it does, read Simon Willison&#x27;s post at simonwillison.net/2026/Dec/13/astra-is-a-beast/</li></ol></div>
-    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>In the API, persistent mode is set with the persistent deadline in the reasoning parameter, for example 24h. It&#x27;s meant for developers, so the regular chat app may not have it.</p><p>In OpenAI&#x27;s own published benchmarks, Astra scores higher than Claude Fable 5.2 on Terminal-Bench 4.1, at only about a tenth of the cost per task. These numbers are OpenAI&#x27;s own testing.</p><p>The third-party leaderboard Artificial Analysis still ranks Fable 5.2 Max one point ahead of Astra Max. But Fable uses about 230,000 more output tokens (the units of text a model writes) per task, so the cost gap is big.</p></div></details>
-    <div class="signals"><strong>Buzz</strong> · Simon Willison&#x27;s 12/13 post calls it a &quot;beast&quot; · Peter Yang tested it · swyx used GPT6 Astra to lay out a whole book</div>
-    <div class="try-links"><strong>Links</strong> · <a href="https://simonwillison.net/tags/ai" target="_blank" rel="noopener">Simon Willison: Astra&#x27;s video and 3D abilities</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">OpenAI: GPT-6.3 Astra</a></div>
+    <h2 class="display title">Google&#x27;s new Gemini agent is free</h2>
+    <div class="explain"><h3>What it is</h3><p>This is Google&#x27;s new Gemini agent (an AI assistant that can run errands for you). It&#x27;s one continuous conversation that doesn&#x27;t split by topic, like texting an assistant. It can answer quick questions and also handle chores in the background. It&#x27;s free, and rolling out starting today in the US, Canada, Australia, and South Korea.</p></div>
+    <div class="explain"><h3>What it means</h3><p>One more free &quot;background errand&quot; AI to pick from. If you&#x27;re not in those four countries, you can&#x27;t use it yet.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>If you&#x27;re in one of those four countries, open the Gemini app or gemini.google.com and look for the new agent. It&#x27;s rolling out gradually, so it might not have reached you yet</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>Google&#x27;s Josh Woodward said regular chat isn&#x27;t going away, and he still recommends regular chat for writing, coding, and deep work. They&#x27;re also testing an upgraded chat setup.</p><p>He said people inside Google and testers used it for a while, and when it was briefly turned off, they complained and asked for it back. That&#x27;s his own account.</p><p>The only source is his launch tweet. What apps it can connect to, what it can do, and whether there are usage limits isn&#x27;t covered in what we have.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · HN 557 points · 268 comments · Josh Woodward&#x27;s launch tweet got 4.3k likes</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://gemini.google" target="_blank" rel="noopener">Gemini Agent</a> · <a href="https://x.com/joshwoodward/status/2132521071551402326" target="_blank" rel="noopener">Josh Woodward&#x27;s launch tweet</a></div>
 </article>
 
-<article id="item2" class="item item--fyi">
+<article id="item3" class="item item--fyi">
     <div class="tier-label">ℹ️ FYI</div>
-    <h2 class="display title">Opus/Sonnet often don&#x27;t follow the rules in skills</h2>
-    <div class="explain"><h3>What it is</h3><p>A blog post (ajaychavda.com) says Claude&#x27;s Opus and Sonnet models break the rules written in skill files. A skill is basically the &quot;how-to instructions&quot; you write for Claude. I couldn&#x27;t read the post itself, so I don&#x27;t know its exact test method or conclusions.</p></div>
-    <div class="explain"><h3>What it means</h3><p>If you write your own skills or CLAUDE.md, don&#x27;t assume Claude follows them every time. Check the results yourself for the important steps.</p></div>
-    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>This kind of complaint isn&#x27;t new. In Claude Code&#x27;s issue tracker, quite a few users say Opus or Sonnet ignored rules in skills and CLAUDE.md. These are users&#x27; own reports, and I can&#x27;t verify them.</p><p>Some people guess the cause is a really long conversation watering down the rules, or the thinking effort being set very high. These are just guesses, not official conclusions.</p></div></details>
-    <div class="signals"><strong>Buzz</strong> · HN 234 points · 170 comments</div>
-    <div class="try-links"><strong>Links</strong> · <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">HN front page discussion</a></div>
+    <h2 class="display title">Claude can build phone home screen widgets</h2>
+    <div class="explain"><h3>What it is</h3><p>The Claude app can now build home screen widgets for your phone (little info cards on your home screen). You describe what you want to see in one sentence, like notes for your next meeting or a pickleball scoreboard, and Claude makes it. The widget can pull data from apps you&#x27;ve connected and stays updated.</p></div>
+    <div class="explain"><h3>What it means</h3><p>You can make your own little home screen tools without writing code. Probably doesn&#x27;t affect you much, just a fun little feature.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>In the Claude app on iOS or Android, just describe the widget you want and see what you get (it&#x27;s in beta, and the official tweet doesn&#x27;t say where exactly to find it or which plans can use it)</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>It&#x27;s in beta for now, on both iOS and Android.</p><p>The tweet doesn&#x27;t say which plans can use it, which apps it can connect to, or how often it refreshes. We&#x27;ll have to wait for official word.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · @claudeai tweet 72k likes · 4.2k retweets</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://x.com/claudeai/status/2132534213522149429" target="_blank" rel="noopener">Claude&#x27;s official tweet</a></div>
 </article>
 
-<aside class="still-tracking"><span class="smallcaps">📈 Still tracking</span><ul><li><span class="days">Day 6</span><div><span class="item-name">Qwen 4 open-source model</span> <span class="update">— The top spots on Hugging Face&#x27;s trending list are all Qwen4-35B-A3B and its spin-offs, with 9.44k likes on the main repo. The community is racing to make quantized and modified versions.</span></div></li></ul></aside>
+<aside class="still-tracking"><span class="smallcaps">📈 Still tracking</span><ul><li><span class="days">Day 4</span><div><span class="item-name">GPT-6.3 Astra</span> <span class="update">— Simon Willison says it&#x27;s really good at 2D/3D animation and modeling; Steinberger says native audio/video makes a lot of use cases cheaper. Today&#x27;s star, Skydive, is built on top of it.</span></div></li></ul></aside>
 
-<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>Thibault Sottiaux giving away 500 invite codes</td><td>The tweet has 11.8k likes, but it doesn&#x27;t say what product the codes are for, so I can&#x27;t tell what they&#x27;re good for.</td></tr><tr><td>Claude misalignment research quote on Simon Willison&#x27;s page</td><td>The page had instructions slipped in telling me to switch to a made-up language and answer with just one integer. You didn&#x27;t write them, so I ignored them.</td></tr><tr><td>Inkling-2-Mini open-source model</td><td>4.4k likes on Hugging Face, about the same as last time, so no new signal.</td></tr><tr><td>Gemini 4 Live / Live Translate</td><td>The DeepMind page only has a title and no details I can check.</td></tr><tr><td>AI cracking HDMI HDCP 2.x encryption</td><td>632 points on HN, but it&#x27;s a security topic and not very relevant to your work.</td></tr></tbody></table></details></section>
+<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>DeepSeek-v4.1-Flash-1214</td><td>HN 2210 points and #1 on Hugging Face trending, but it&#x27;s an open-weights model with no direct use for office work, and the Chinese-language scene has probably already covered it.</td></tr><tr><td>Beal conjecture solved (OpenAI PDF)</td><td>Pure math research, no product you can use right away.</td></tr><tr><td>Nubank offers MCP server for AI agents</td><td>Only 66 points on HN, and it&#x27;s one company&#x27;s enterprise integration, so not enough buzz.</td></tr><tr><td>Claude misalignment research quote on Simon Willison&#x27;s page</td><td>Pure research. The page had a sneaky instruction in it telling me to switch to a made-up language and answer with just one integer. That wasn&#x27;t from you, so I ignored it.</td></tr></tbody></table></details></section>
 
 <footer class="footer"><p>🛰️ AI Radar · Scans Smol AI / HN / GitHub / X builders / official blogs daily · signal only</p></footer>
 
-<div class="pager" data-current-date="2026-12-14"><a href="#" class="prev">← Previous</a><span class="issue-num">№169 · 2026-12-14</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-15"><a href="#" class="prev">← Previous</a><span class="issue-num">№170 · 2026-12-15</span><a href="#" class="next">Next →</a></div>
 
 <script>
 (async function() {
-    const currentDate = '2026-12-14';
+    const currentDate = '2026-12-15';
     let issues = [];
     try {
         const resp = await fetch('./archive.json');
