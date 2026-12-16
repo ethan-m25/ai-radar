@@ -1,0 +1,89 @@
+{
+  "headline": "今天安静：Claude 进了 Salesforce",
+  "summary": "Claude 的 Salesforce 集成正式开放，Google 发布一次性批量判断文本、音频、PDF 的 Gemini Decision 2。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Claude 里直接用 Salesforce",
+      "what": "Salesforce in Claude 是 Salesforce 官方做的 Claude 插件，把 Salesforce MCP 服务器（让 AI 连接外部软件的标准接口）和一套现成的「技能」打包在一起。现在正式上线（不再是测试版），在 Claude 对话里就能查客户、商机和销售管道，并直接操作。除原有的销售技能外，新增营销、收入云（Revenue Cloud，管报价和订单）、B2B 电商技能，总共 76 个技能。",
+      "meaning": "销售、营销团队不用再来回切换 Salesforce 页面。对你这种薪酬岗位影响不大，除非你们公司用 Salesforce。",
+      "actions": [
+        "在 claude.ai 的插件目录（Customize → Plugins）搜索 Salesforce 并安装",
+        "仅限 Team 和 Enterprise 套餐；需要你公司管理员授权连接 Salesforce 账号"
+      ],
+      "deep_dive": [
+        "数据权限沿用 Salesforce 自己的安全和权限设置，Claude 看不到你本来就无权查看的内容。",
+        "测试版时有 37 个销售技能，现在插件页写的是 76 个，覆盖范围明显扩大。",
+        "官方来源没有说明价格是否额外收费，也没说是否限地区。"
+      ],
+      "signals": "Claude 官方推文 2232 赞 · 官方正式发布（GA）",
+      "links": [
+        {
+          "label": "Claude 官方推文",
+          "url": "https://x.com/claudeai/status/2132962348159676551"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Gemini Decision 2：一次判断文本音频 PDF",
+      "what": "Gemini Decision 2 是 Google 的「判断型」模型，不写文章，只给输入打分。你给它一份文本、音频、图片或 PDF，再附上一组固定问题（是非题、选择题、按评分标准打分），它一次直接返回每题的概率或分数。上下文最长 256K token，API 名称是 gemini-decision-2。",
+      "meaning": "给大量文档做合规检查、分类、排序会更快更便宜。对你日常聊天和写代码没有直接影响。",
+      "actions": [
+        "开发者可在 Google AI Studio 试用，那里有免费额度，API 里找 gemini-decision-2",
+        "Google Cloud 的 Gemini for business 目前是公开预览"
+      ],
+      "deep_dive": [
+        "和 Gemini 这类聊天模型不同：它不逐字生成文字，所以没有输出费用，也没有「思考」token 的额外账单。",
+        "价格是每百万输入 token $0.10，输出 $0。同一份输入问再多问题，输入只计费一次。",
+        "官方称延迟约 120-170 毫秒，在 Artificial Analysis 的 Decision Index（第三方榜单）上并列第一，得分 79。这是 Google 自己的说法。",
+        "页面没有写每次请求最多能问几个问题、单个文件最大多大，也没有写调用次数上限。"
+      ],
+      "signals": "HN 457 分 · 138 条评论 · Josh Woodward 官方发布",
+      "links": [
+        {
+          "label": "Josh Woodward 推文",
+          "url": "https://x.com/joshwoodward/status/2132967719947633087"
+        },
+        {
+          "label": "Hacker News 首页",
+          "url": "https://news.ycombinator.com/"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "OpenAI Skydive + GPT-6.3 Astra 持久模式",
+      "update": "Thibault Sottiaux 推文 8305 赞，Dan Shipper 上播客聊 Skydive。仍在发酵，没有新的发布。"
+    },
+    {
+      "day": 5,
+      "name": "Claude 用户名与个人主页",
+      "update": "Max 用户可认领用户名和主页，分享自己做的 artifact（4946 赞）。是 Explore 功能的延伸，暂不单列。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Lyria 4 音乐生成",
+      "reason": "可以换风格、改歌词、翻译人声，但和办公关系不大。"
+    },
+    {
+      "name": "Claude Science 并入 Claude",
+      "reason": "面向科研用户，对你影响不大。"
+    },
+    {
+      "name": "HN：同事做的 vibe coding 工具你用吗",
+      "reason": "HN 366 分、292 条评论，是讨论帖，没有可用产品。"
+    },
+    {
+      "name": "Replit Missions 优化计费系统",
+      "reason": "只有 Amjad 一条推文，且偏开发者。"
+    },
+    {
+      "name": "HN：放射科 AI 完整 CT 报告失败率 81-93%",
+      "reason": "是基准研究，没有可用产品。"
+    }
+  ]
+}

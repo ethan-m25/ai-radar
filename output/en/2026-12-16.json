@@ -1,0 +1,89 @@
+{
+  "headline": "Quiet day: Claude got Salesforce",
+  "summary": "Claude's Salesforce integration is now officially open, and Google released Gemini Decision 2, which judges text, audio and PDFs in one batch.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Use Salesforce right inside Claude",
+      "what": "Salesforce in Claude is an official Claude plugin built by Salesforce. It bundles the Salesforce MCP server (a standard way for AI to connect to outside software) with a set of ready-made \"skills\". It's now out of beta, so in a Claude chat you can look up customers, deals and your sales pipeline, and take actions on them directly. On top of the existing sales skills, it adds marketing, Revenue Cloud (handles quotes and orders) and B2B commerce skills, for 76 skills in total.",
+      "meaning": "Sales and marketing teams don't have to keep flipping back and forth to Salesforce pages. It doesn't matter much for someone in a pay/compensation role like you, unless your company uses Salesforce.",
+      "actions": [
+        "Search for Salesforce in the plugin directory on claude.ai (Customize → Plugins) and install it",
+        "Only for Team and Enterprise plans; your company admin has to authorize the connection to your Salesforce account"
+      ],
+      "deep_dive": [
+        "Data access follows Salesforce's own security and permission settings, so Claude can't see anything you weren't already allowed to see.",
+        "The beta had 37 sales skills, and the plugin page now says 76, so the coverage got a lot bigger.",
+        "The official sources don't say whether it costs extra or whether it's limited to certain regions."
+      ],
+      "signals": "Claude's official tweet got 2,232 likes · Official general availability (GA) launch",
+      "links": [
+        {
+          "label": "Claude official tweet",
+          "url": "https://x.com/claudeai/status/2132962348159676551"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Gemini Decision 2: judge text, audio and PDFs in one go",
+      "what": "Gemini Decision 2 is a \"judging\" model from Google. It doesn't write anything, it just scores inputs. You give it a piece of text, audio, an image or a PDF, plus a fixed set of questions (yes/no, multiple choice, or scoring against a rubric), and it returns a probability or score for each question in one shot. Context goes up to 256K tokens, and the API name is gemini-decision-2.",
+      "meaning": "It should make compliance checks, sorting into categories and ranking on lots of documents faster and cheaper. It has no direct effect on your everyday chatting and coding.",
+      "actions": [
+        "Developers can try it in Google AI Studio, which has a free tier. Look for gemini-decision-2 in the API",
+        "Gemini for business on Google Cloud is in public preview right now"
+      ],
+      "deep_dive": [
+        "Unlike chat models such as Gemini, it doesn't generate text word by word, so there's no output cost and no extra bill for \"thinking\" tokens.",
+        "Pricing is $0.10 per million input tokens and $0 for output. However many questions you ask about the same input, the input is only billed once.",
+        "Google says latency is around 120-170 milliseconds, and it's tied for first on the Decision Index from Artificial Analysis (a third-party leaderboard) with a score of 79. That's Google's own claim.",
+        "The page doesn't say how many questions you can ask per request, how big a single file can be, or what the call limits are."
+      ],
+      "signals": "HN 457 points · 138 comments · Officially announced by Josh Woodward",
+      "links": [
+        {
+          "label": "Josh Woodward's tweet",
+          "url": "https://x.com/joshwoodward/status/2132967719947633087"
+        },
+        {
+          "label": "Hacker News front page",
+          "url": "https://news.ycombinator.com/"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "OpenAI Skydive + GPT-6.3 Astra persistent mode",
+      "update": "Thibault Sottiaux's tweet got 8,305 likes, and Dan Shipper went on a podcast to talk about Skydive. Still brewing, no new release."
+    },
+    {
+      "day": 5,
+      "name": "Claude usernames and profile pages",
+      "update": "Max users can claim a username and a profile page to share the artifacts they've made (4,946 likes). It's an extension of the Explore feature, so it's not getting its own entry for now."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Lyria 4 music generation",
+      "reason": "You can change the style, rewrite lyrics and translate vocals, but it doesn't have much to do with office work."
+    },
+    {
+      "name": "Claude Science merged into Claude",
+      "reason": "It's aimed at research users, so it doesn't affect you much."
+    },
+    {
+      "name": "HN: Do you use the vibe coding tool your coworker built?",
+      "reason": "HN 366 points, 292 comments. It's a discussion thread, with no usable product."
+    },
+    {
+      "name": "Replit Missions billing system optimization",
+      "reason": "Only one tweet from Amjad, and it leans toward developers."
+    },
+    {
+      "name": "HN: Radiology AI fails 81-93% of the time on full CT reports",
+      "reason": "It's a benchmark study, with no usable product."
+    }
+  ]
+}
