@@ -1,0 +1,88 @@
+{
+  "headline": "Claude's Office lineup now has Outlook too",
+  "summary": "Claude for Outlook is officially out, Word can now edit with tracked changes, and PowerPoint makes decks faster.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Claude for Outlook is officially out",
+      "what": "Claude for Outlook is a Claude add-in that lives inside your Microsoft Outlook inbox. It moved from beta to the full release today. It joins the existing Claude add-ins for Excel, PowerPoint, and Word to make a full Microsoft 365 office assistant set. Also new: the Word version gets redlining (track changes mode, which shows additions, deletions, and edits with markup), and the PowerPoint version builds slides faster.",
+      "meaning": "Claude can now work right inside your email, spreadsheets, docs, and slides, so no more copy-pasting. If you use Outlook and Word at work, this one's pretty useful for you.",
+      "actions": [
+        "It's available on all paid Claude plans; check the official page at claude.com/resources/articles/claude-for-microsoft-365-enterprise for how to install it",
+        "Installing add-ins on a work computer may need IT approval, so check your company's policy before you try"
+      ],
+      "deep_dive": [
+        "Redlining is the \"Track Changes\" you've probably seen in Word: when Claude edits a contract or policy text, it leaves marks you can accept or reject one by one, instead of quietly changing things.",
+        "All we know so far comes from the official tweet and announcement page. There aren't any details on specific features, regional limits, or whether the enterprise version is different, so check the official page before using it.",
+        "Emails and documents may contain sensitive stuff like salary data. Before handing them to an AI, make sure you know your company's data compliance rules."
+      ],
+      "signals": "Official Claude tweet: 8.4k likes · 478 retweets · only one source so far (the official one)",
+      "links": [
+        {
+          "label": "Official Claude tweet",
+          "url": "https://x.com/claudeai/status/2133249367868092649"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "NotebookLM podcasts can add music and up to 10 hosts",
+      "what": "Google's NotebookLM (Notebook) has a feature called Audio Overviews that turns the material you upload into podcast-style conversation audio. This update makes it Immersive Audio Overviews: you can add music and sound effects, have up to 10 hosts, and even pick roles, like two hosts, or a host plus a guest.",
+      "meaning": "AI-made podcasts now feel more like real shows, and they're handy for turning a long report into something you can listen to on your commute. For you it's a fun optional extra, not a must-have.",
+      "actions": [
+        "Pro and Ultra users can use it now on mobile and web; free users get it over the next few weeks",
+        "Open Notebook, upload your material, and pick the new options when you generate an Audio Overview"
+      ],
+      "deep_dive": [
+        "Before, Audio Overviews were usually two AI hosts chatting. Now you can set how many hosts there are and what roles they play, and add background music and sound effects too.",
+        "The only source so far is a tweet from one Google lead, and it doesn't cover the actual interface or limits (like length or languages), so go by what you see in the real interface for anything unclear."
+      ],
+      "signals": "Josh Woodward tweet: 464 likes · only one source",
+      "links": [
+        {
+          "label": "Josh Woodward tweet",
+          "url": "https://x.com/joshwoodward/status/2133262953063534669"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 5,
+      "name": "GPT-6.3 Astra persistent mode",
+      "update": "Dan Shipper says nobody on their team had switched over before, but persistent mode is now getting people to move, since it can keep running for 6 hours straight."
+    },
+    {
+      "day": 3,
+      "name": "Gemini agent as default",
+      "update": "Josh Woodward says users asked for this less than 24 hours after launch, and it can now be set as the default. It's just a small update."
+    },
+    {
+      "day": 1,
+      "name": "Opensky: an open-source alternative to OpenAI Skydive",
+      "update": "534 points and 139 comments on HN. It's a third-party project, and whether it's actually usable hasn't been checked yet."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Gemini Titanium",
+      "reason": "713 points on HN, but it's about cybersecurity red and blue teams, so not very relevant to office work."
+    },
+    {
+      "name": "Gemini Live 1 / Live Duplex 1",
+      "reason": "325 points on HN, but the source only has titles, with no details that can be verified."
+    },
+    {
+      "name": "Replit acquires Cline",
+      "reason": "It's an acquisition and more developer-focused, with only one tweet from Amjad."
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "reason": "196 points on HN, and the source has no more details."
+    },
+    {
+      "name": "Claude misalignment research quote on Simon Willison's page",
+      "reason": "Pure research. The quote had text in it telling me to switch to a made-up language and answer with just one integer. You didn't write that, so I ignored it."
+    }
+  ]
+}

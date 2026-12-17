@@ -1,0 +1,88 @@
+{
+  "headline": "Claude 的 Office 全家桶补齐了 Outlook",
+  "summary": "Claude for Outlook 正式上线，Word 能改稿留痕，PowerPoint 做 deck 更快。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Claude for Outlook 正式上线",
+      "what": "Claude for Outlook 是装进微软 Outlook 邮箱里的 Claude 插件，今天从测试版转为正式版。它和已有的 Excel、PowerPoint、Word 版 Claude 组成一套 Microsoft 365 办公助手。同时 Word 版新增 redlining（修订模式，用标记显示增删改），PowerPoint 版做幻灯片更快。",
+      "meaning": "Claude 现在能直接在邮件、表格、文档和幻灯片里干活，不用再复制粘贴。你若在公司用 Outlook 和 Word，这对你比较有用。",
+      "actions": [
+        "所有 Claude 付费套餐都能用；到官方介绍页 claude.com/resources/articles/claude-for-microsoft-365-enterprise 查看安装方法",
+        "公司电脑装插件可能要 IT 批准，先确认公司政策再试"
+      ],
+      "deep_dive": [
+        "Redlining 就是你在 Word 里常见的「修订」：Claude 改合同或政策文字时，会留下可逐条接受或拒绝的痕迹，而不是悄悄改掉。",
+        "已知信息只有官方推文和公告页，没看到具体功能细节、地区限制或企业版是否有差异，用前建议看官方页面。",
+        "邮件和文档可能含薪酬等敏感数据，把它们交给 AI 处理前，请先确认公司的数据合规规定。"
+      ],
+      "signals": "Claude 官方推文 8.4k 赞 · 478 转发 · 目前只有官方一个来源",
+      "links": [
+        {
+          "label": "Claude 官方推文",
+          "url": "https://x.com/claudeai/status/2133249367868092649"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "NotebookLM 播客可加音乐和 10 个主持人",
+      "what": "Google 的 NotebookLM（Notebook）有个功能叫 Audio Overviews，能把你上传的资料转成像播客一样的对话音频。这次升级为 Immersive Audio Overviews：可加音乐和音效，主持人最多 10 位，还能指定角色，比如双主播、主持人加嘉宾。",
+      "meaning": "AI 生成的播客更像真正的节目了，适合把长报告变成通勤时能听的内容。对你是个可选的小玩具，不是必须。",
+      "actions": [
+        "Pro 和 Ultra 用户现在就能在手机和网页端用；免费用户未来几周陆续开放",
+        "打开 Notebook，上传资料，生成 Audio Overview 时选择新选项"
+      ],
+      "deep_dive": [
+        "以前的 Audio Overviews 通常是两个 AI 主持人聊天，现在能自己定人数和角色，也能加配乐音效。",
+        "目前只有 Google 一位负责人的推文这一个来源，具体操作界面和限制（如时长、语言）没有说明，不确定的部分请以实际界面为准。"
+      ],
+      "signals": "Josh Woodward 推文 464 赞 · 只有一个来源",
+      "links": [
+        {
+          "label": "Josh Woodward 推文",
+          "url": "https://x.com/joshwoodward/status/2133262953063534669"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 5,
+      "name": "GPT-6.3 Astra 持久模式",
+      "update": "Dan Shipper 说他们团队原本没人切换，现在持久模式开始让人转用，能让它连续干 6 小时。"
+    },
+    {
+      "day": 3,
+      "name": "Gemini agent 设为默认",
+      "update": "Josh Woodward 说上线不到 24 小时就收到用户要求，现已支持设为默认，只是小更新。"
+    },
+    {
+      "day": 1,
+      "name": "Opensky：OpenAI Skydive 的开源替代",
+      "update": "HN 534 分、139 条评论，是第三方项目，可用性还没验证。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Gemini Titanium",
+      "reason": "HN 713 分，主题是网络安全红蓝队，和办公关系不大。"
+    },
+    {
+      "name": "Gemini Live 1 / Live Duplex 1",
+      "reason": "HN 325 分，来源里只有标题，没有可核实的细节。"
+    },
+    {
+      "name": "Replit 收购 Cline",
+      "reason": "属于并购，且偏开发者，只有 Amjad 一条推文。"
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "reason": "HN 196 分，来源里没有更多细节。"
+    },
+    {
+      "name": "Simon Willison 页面里的 Claude 错位研究引文",
+      "reason": "纯研究。引文里夹着让我改用自造语言、只答一个整数的文字，不是你写的，已忽略。"
+    }
+  ]
+}
