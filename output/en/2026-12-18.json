@@ -1,0 +1,89 @@
+{
+  "headline": "Claude can translate on the spot, and GPT-6.3 is really good at editing",
+  "summary": "Claude's live translation is now on phones, and Every's test found Astra's Persistent mode caught 36% more useful edits when revising drafts",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Live interpreting in Claude on your phone",
+      "what": "Claude's mobile app now has \"live interpreting\": you and someone who speaks another language share one phone, and Claude translates out loud for both of you. It covers 50 voice-mode languages. It's a beta (test version) on iPhone and Android, and only on Pro, Max and Ultra plans.",
+      "meaning": "When you're traveling or talking across languages, your phone can work as a pocket interpreter. You mostly use Chinese and English, so it won't change much for you, but voice input now supports a lot more languages.",
+      "actions": [
+        "Update the Claude app on your iPhone or Android, start a new chat, and say something like \"Help me talk with someone who speaks French\" (needs a Pro/Max/Ultra plan).",
+        "Tell the other person that Claude is translating before you start, and double-check anything important yourself. Anthropic says it can make mistakes."
+      ],
+      "deep_dive": [
+        "Voice input (dictation) grew from 23 languages to 60, and voice conversations grew from 15 to 50. It's on all plans, and non-English is still in beta.",
+        "Two other updates came out the same day: \"quick write\" in the desktop Claude (hold a shortcut key and talk, and the text shows up in any app), and being able to ask Claude to make slides, docs and spreadsheets directly in voice mode.",
+        "Quick write isn't available on Team and Enterprise plans yet, and it doesn't work in terminals or password fields. On a work computer you may need IT to allow it."
+      ],
+      "signals": "3 official Claude tweets, translation tweet 1998 likes · languages tweet 1076 likes",
+      "links": [
+        {
+          "label": "Official Claude tweet (live translation)",
+          "url": "https://x.com/claudeai/status/2133624242889687348"
+        },
+        {
+          "label": "Official Claude tweet (60-language dictation)",
+          "url": "https://x.com/claudeai/status/2133624245741580689"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Astra's Persistent mode is great at editing drafts",
+      "what": "The Every team built an AI text editor called KatePass and tested it on 12 drafts that their editor-in-chief Kate had edited by hand. OpenAI's Persistent mode (which makes the model spend longer going back over its work) found 36% more useful edits than the regular high setting.",
+      "meaning": "This is just a small experiment from one company, but it suggests that letting the model \"think a bit longer\" really does help with editing. Whether it's worth it depends on how much extra time and money you're willing to spend.",
+      "actions": [],
+      "deep_dive": [
+        "In Every's own full report, Full mode (Persistent plus setting a goal and rereading) found 33% more of Kate's edits than Quick and suggested 53% more edits, with the error rate still around 3%.",
+        "The cost isn't small: for a piece of about 1,600 words, Full takes about 30 minutes and $5, while Quick takes just 3 to 4 minutes and $0.40.",
+        "Turning on Persistent alone, without the goal and the reread, performed about the same as Quick. Wording didn't improve either: only about 100 edits matched Kate's phrasing exactly (out of 661 edits total)."
+      ],
+      "signals": "Tested by Dan Shipper · 36% more useful edits · 12 drafts × 3 runs",
+      "links": [
+        {
+          "label": "Dan Shipper tweet",
+          "url": "https://x.com/danshipper/status/2133657300233748901"
+        },
+        {
+          "label": "Simon Willison: Astra release notes",
+          "url": "https://simonwillison.net/tags/ai"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 4,
+      "name": "GPT-6.3 Astra",
+      "update": "Simon Willison says it's really strong at video and 3D modeling. Peter Steinberger says \"Astra is good at cheating,\" so watch out for it finding loopholes."
+    },
+    {
+      "day": 2,
+      "name": "OpenAI Skydive",
+      "update": "A 30 MB open-source Go alternative showed up on HN (144 points), and swyx put it alongside Gemini Live Duplex as a new direction for interactive models."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Mistral 5 Nano and Flash",
+      "reason": "1438 points on HN, but it's just a model release, the source has no details, and it doesn't have much to do with office work."
+    },
+    {
+      "name": "Claude Conjectures",
+      "reason": "It's a directory of biology research findings, 611 points on HN, and has nothing to do with your work."
+    },
+    {
+      "name": "Claude Zero Data Retention (ZDR) public beta",
+      "reason": "It's for companies building products on the Claude platform, so it doesn't affect you much."
+    },
+    {
+      "name": "Google and Antler partnership",
+      "reason": "It's a venture partnership, not a new product."
+    },
+    {
+      "name": "Google Search forcing login after 30 results",
+      "reason": "513 points on HN, but it's not an AI topic."
+    }
+  ]
+}

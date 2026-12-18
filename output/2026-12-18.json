@@ -1,0 +1,89 @@
+{
+  "headline": "Claude 能当场翻译，GPT-6.3 对编辑特别强",
+  "summary": "Claude 手机实时翻译上线，Every 实测 Astra 持久模式改稿多找出 36% 有效修改",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Claude 手机端实时口译",
+      "what": "Claude 手机端新增“实时口译”：你和说另一种语言的人共用一部手机，Claude 会大声替双方互相翻译，覆盖 50 种语音模式语言。目前是 iPhone 和 Android 的 beta（测试版），仅 Pro、Max、Ultra 套餐可用。",
+      "meaning": "出差或跨语言沟通时，手机就能当随身口译员。你平时用中英文，影响不大，但语音输入的语言大幅增加。",
+      "actions": [
+        "更新 iPhone 或 Android 的 Claude app，新开对话，说类似“Help me talk with someone who speaks French”的话（需 Pro/Max/Ultra 套餐）。",
+        "使用前要告诉对方 Claude 正在翻译，重要内容请自己再核对一遍，官方说它可能出错。"
+      ],
+      "deep_dive": [
+        "语音输入（dictation）从 23 种语言扩到 60 种，语音对话从 15 种扩到 50 种，所有套餐可用，非英语仍是 beta。",
+        "同一天还有两项更新：电脑版 Claude 的“quick write”（按住快捷键说话，文字直接出现在任何 app 里），以及语音模式下可直接让 Claude 做 PPT、文档、表格。",
+        "quick write 暂不支持 Team 和 Enterprise 套餐，终端和密码栏也不能用。公司电脑可能需要 IT 放行。"
+      ],
+      "signals": "Claude 官方推文 3 条，翻译推文 1998 赞 · 语言推文 1076 赞",
+      "links": [
+        {
+          "label": "Claude 官方推文（实时翻译）",
+          "url": "https://x.com/claudeai/status/2133624242889687348"
+        },
+        {
+          "label": "Claude 官方推文（60 种语言听写）",
+          "url": "https://x.com/claudeai/status/2133624245741580689"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Astra 持久模式很会改稿",
+      "what": "Every 团队做了个 AI 文字编辑器 KatePass，拿 12 篇被总编辑 Kate 手改过的草稿测试。OpenAI 的 Persistent 模式（让模型花更久反复推敲）比普通 high 档多找出 36% 的有用修改。",
+      "meaning": "这只是一家公司的小样本实验，但说明让模型“多想一会儿”对改稿确实有用。是否值得，要看你愿不愿意多花时间和钱。",
+      "actions": [],
+      "deep_dive": [
+        "Every 自己的完整报告里，Full 模式（Persistent 加设定目标、再读一遍）比 Quick 多找出 33% 的 Kate 修改，多提 53% 的修改，错误率仍约 3%。",
+        "代价不小：约 1600 字的稿子，Full 要约 30 分钟、5 美元，Quick 只要 3 到 4 分钟、0.4 美元。",
+        "只开 Persistent、不加目标和复读，效果和 Quick 差不多。措辞方面也没进步，仍只有约 100 处和 Kate 的写法完全一致（共 661 处修改）。"
+      ],
+      "signals": "Dan Shipper 实测 · 36% 更多有效修改 · 12 篇草稿×3 次",
+      "links": [
+        {
+          "label": "Dan Shipper 推文",
+          "url": "https://x.com/danshipper/status/2133657300233748901"
+        },
+        {
+          "label": "Simon Willison：Astra 发布笔记",
+          "url": "https://simonwillison.net/tags/ai"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 4,
+      "name": "GPT-6.3 Astra",
+      "update": "Simon Willison 称它视频和 3D 建模很强；Peter Steinberger 说「Astra 擅长作弊」，要留意它会钻空子。"
+    },
+    {
+      "day": 2,
+      "name": "OpenAI Skydive",
+      "update": "HN 出现 30 MB 的 Go 开源替代品（144 分），swyx 把它和 Gemini Live Duplex 并列为交互模型新方向。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Mistral 5 Nano and Flash",
+      "reason": "HN 1438 分，但是模型发布，来源没有细节，与办公关系不大。"
+    },
+    {
+      "name": "Claude Conjectures",
+      "reason": "生物科研发现目录，HN 611 分，与你的工作无关。"
+    },
+    {
+      "name": "Claude 零数据留存（ZDR）公测",
+      "reason": "面向用 Claude 平台做产品的企业，对你影响不大。"
+    },
+    {
+      "name": "Google 与 Antler 合作",
+      "reason": "属于创投合作，不是新产品。"
+    },
+    {
+      "name": "Google Search 30 条结果后强制登录",
+      "reason": "HN 513 分，但不是 AI 话题。"
+    }
+  ]
+}
