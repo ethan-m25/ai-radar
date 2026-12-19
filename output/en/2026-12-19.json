@@ -1,0 +1,109 @@
+{
+  "headline": "ChatGPT can now chat with you while watching your video in real time",
+  "summary": "OpenAI added live video conversations to ChatGPT, and on the same day Google dropped a faster Gemini Helium.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "ChatGPT can look and talk at the same time: GPT-Live-1.2",
+      "what": "GPT-Live-1.2 is OpenAI's new voice model. It lets ChatGPT listen, talk and see all at once. During a voice chat, tap the video icon in the top right and it watches your camera live. You can also share your phone screen and it'll walk you through what you're doing as it watches. It can jump in while you're talking, and you can cut it off too.",
+      "meaning": "ChatGPT goes from \"just listening to you\" to \"watching and working alongside you,\" which is handy for fixing stuff, reading a menu, or learning a new app. It won't help much with your day-to-day coding.",
+      "actions": [
+        "Update the ChatGPT phone app, start a voice chat, and tap the video icon in the top right to turn on live video. Tap the + menu and pick \"Share screen\" to share your screen.",
+        "Plus, Pro, Business and Enterprise users get GPT-Live-1.2 by default. Free and Go users get a lighter version called Quip."
+      ],
+      "deep_dive": [
+        "\"Full-duplex\" is like a phone call: both sides can talk at the same time, instead of taking turns like a walkie-talkie.",
+        "OpenAI says that when something needs heavy reasoning, it hands the task off to a stronger model and just handles the live conversation itself.",
+        "OpenAI says it did at least as well as other models on 4 of 5 video tests and came out on top in 4 of 5 voice tests. That's OpenAI testing its own model, with no third-party check.",
+        "OpenAI says it also powers voice in Codex, and developers can use it through the API. The camera only runs when you turn video on yourself."
+      ],
+      "signals": "HN 445 points · Official OpenAI announcement · Thibault Sottiaux: rolled out to all paid plans",
+      "links": [
+        {
+          "label": "OpenAI's announcement",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "label": "Thibault's tweet",
+          "url": "https://x.com/thsottiaux/status/2134009075126161575"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Gemini Helium: a new, faster model",
+      "what": "Gemini Helium is a new model inside Google's Gemini. Josh Woodward, who runs Gemini, only said one thing: it's fast and accurate on multi-step, multi-turn tasks. Beyond that, Google hasn't said where it fits, what it costs, or how it compares to other Gemini models.",
+      "meaning": "All we know so far is that it's \"fast.\" Google hasn't said if it's a cheap small model or a flagship, so don't rush to switch.",
+      "actions": [
+        "Open Gemini and check whether Helium shows up in the model picker. Google hasn't said if it's open to you or if it needs a paid plan."
+      ],
+      "deep_dive": [
+        "Third-party outlets (TestingCatalog and others) leaked earlier that it might be a cheaper Flash-Lite-tier model in the Gemini 4 lineup. That's just a guess, and Google hasn't confirmed it.",
+        "\"Multi-step, multi-turn tasks\" means jobs that take several actions in a row and a lot of back-and-forth, like asking the AI to get a piece of work done step by step.",
+        "There's no detailed benchmark data or pricing yet, so wait for the official docs before judging it."
+      ],
+      "signals": "HN 725 points · 591 comments · Josh Woodward's tweet 1488 likes",
+      "links": [
+        {
+          "label": "Josh Woodward's tweet",
+          "url": "https://x.com/joshwoodward/status/2133966794465632637"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "ChatGPT gets a marketing plugin",
+      "what": "OpenAI launched ChatGPT for Marketing, built around a Marketing plugin. You tell ChatGPT where your company's brand guidelines, templates and customer research live, and it connects to tools like Slack, Notion, Canva, Figma and HubSpot to help with research, campaign briefs, emails, ads and videos.",
+      "meaning": "Marketers can have ChatGPT pull straight from company materials to get work done. If you're not in marketing, this won't affect you much.",
+      "actions": [
+        "In ChatGPT, open the \"Install the Marketing plugin\" link on OpenAI's official page to install it. Which apps you can connect depends on your account settings and permissions. The page doesn't say whether it's limited to paid plans."
+      ],
+      "deep_dive": [
+        "A \"plugin\" lets ChatGPT plug into software you already use, so it can read your stuff and generate content directly.",
+        "Partner tools in OpenAI's examples include Runway, Suno, Adobe, Canva and HubSpot, and a lot of them are video, design and email tools.",
+        "The cases on the page are all labeled \"examples,\" and nobody outside OpenAI has tested the real results or costs yet."
+      ],
+      "signals": "Official OpenAI post on Dec 18 · No hands-on reports from influencers yet",
+      "links": [
+        {
+          "label": "OpenAI's announcement",
+          "url": "https://openai.com/index/market-beyond-your-means"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 8,
+      "name": "GPT-6.3 Astra",
+      "update": "Thibault said Codex usage limits will reset by 4 PM Pacific tomorrow, signing off with \"Merry GPT-6.3 Astra\". The tweet has 5505 likes."
+    },
+    {
+      "day": 5,
+      "name": "OpenAI Skydive",
+      "update": "Nothing new today."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Anthropic's Rattle language",
+      "reason": "HN 690 points, but the source is just a title, so it's unclear what it is or whether it matters for office work."
+    },
+    {
+      "name": "Muse Glimmer 1.5 (Meta)",
+      "reason": "HN 582 points. It's a 30B open-weight model with no direct use for office work."
+    },
+    {
+      "name": "Mistral NemoChonk preview",
+      "reason": "Another open-weight model release, with nothing aimed at non-developers."
+    },
+    {
+      "name": "Anthropic expands AI research safeguards",
+      "reason": "It's a safety and policy topic, so it's excluded by the rules."
+    },
+    {
+      "name": "Gemini speed control 0.75x–2x",
+      "reason": "Just a small feature update, not worth a spot."
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Radar — 2026-12-19 (Week 51)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+        :root {
+            --bg: oklch(0.97 0.01 90);
+            --surface: oklch(0.99 0.005 90);
+            --text: oklch(0.15 0.02 90);
+            --text-secondary: oklch(0.4 0.02 90);
+            --border: oklch(0.85 0.02 90);
+            --accent: oklch(0.55 0.15 45);
+            --accent-soft: oklch(0.65 0.12 45 / 0.15);
+            --crit: oklch(0.6 0.2 30);
+            --crit-bg: oklch(0.6 0.2 30 / 0.08);
+            --look: oklch(0.55 0.15 80);
+            --look-bg: oklch(0.55 0.15 80 / 0.08);
+            --fyi: oklch(0.5 0.05 240);
+            --fyi-bg: oklch(0.5 0.05 240 / 0.08);
+            --chart-bar: oklch(0.6 0.12 45);
+            --chart-bar-alt: oklch(0.5 0.1 200);
+            --font-serif: 'Fraunces', Georgia, serif;
+            --font-sans: 'Geist', system-ui, -apple-system, sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: var(--font-sans);
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .masthead {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 0.5rem;
+        }
+        .masthead .logo {
+            font-family: var(--font-serif);
+            font-weight: 700;
+            font-size: 1.6rem;
+            letter-spacing: -0.02em;
+        }
+        .masthead .meta {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+        .cover {
+            margin: 1.5rem 0 2rem;
+        }
+        .cover .headline {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.75rem;
+        }
+        .cover .counts {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        .cover .counts span { font-weight: 600; }
+        .cover .counts .crit-count { color: var(--crit); }
+        .cover .counts .look-count { color: var(--look); }
+        .cover .counts .fyi-count { color: var(--fyi); }
+        .toc {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1rem 1.25rem;
+            margin-bottom: 2rem;
+        }
+        .toc .smallcaps {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+        .toc ul {
+            list-style: none;
+            margin-top: 0.5rem;
+        }
+        .toc li {
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            padding: 0.25rem 0;
+            font-size: 0.95rem;
+        }
+        .toc .tier-tag {
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 0.1rem 0.4rem;
+            border-radius: 4px;
+            white-space: nowrap;
+        }
+        .tier-tag.crit { background: var(--crit-bg); color: var(--crit); }
+        .tier-tag.look { background: var(--look-bg); color: var(--look); }
+        .tier-tag.fyi { background: var(--fyi-bg); color: var(--fyi); }
+        .item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .item--crit { border-left: 4px solid var(--crit); }
+        .item--look { border-left: 4px solid var(--look); }
+        .item--fyi { border-left: 4px solid var(--fyi); }
+        .item .tier-label {
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.25rem;
+        }
+        .item--crit .tier-label { color: var(--crit); }
+        .item--look .tier-label { color: var(--look); }
+        .item--fyi .tier-label { color: var(--fyi); }
+        .item .display-title {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 0.5rem;
+        }
+        .item .pitch {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 1rem;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+        .context-box {
+            background: oklch(0.95 0.01 90);
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            border-left: 3px solid var(--accent);
+        }
+        .context-box strong { font-weight: 600; }
+        .chart {
+            margin: 1rem 0;
+            padding: 0.75rem;
+            background: oklch(0.96 0.01 90);
+            border-radius: 8px;
+        }
+        .chart .bar-row {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.4rem;
+            font-size: 0.85rem;
+        }
+        .chart .bar-row .label { width: 6rem; flex-shrink: 0; text-align: right; font-weight: 500; }
+        .chart .bar-row .bar {
+            height: 1.2rem;
+            border-radius: 4px;
+            background: var(--chart-bar);
+            min-width: 2px;
+        }
+        .chart .bar-row .bar.alt { background: var(--chart-bar-alt); }
+        .chart .bar-row .value { font-size: 0.8rem; color: var(--text-secondary); }
+        .lang { margin: 1rem 0; }
+        .lang h3 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-secondary);
+            margin-bottom: 0.4rem;
+            font-weight: 600;
+        }
+        .lang ul { padding-left: 1.2rem; }
+        .lang li { margin-bottom: 0.4rem; font-size: 0.95rem; }
+        .action-block {
+            background: var(--accent-soft);
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+            margin: 1rem 0;
+        }
+        .action-block h3 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.4rem;
+            font-weight: 600;
+        }
+        .action-block ol { padding-left: 1.2rem; }
+        .action-block li { margin-bottom: 0.3rem; font-size: 0.9rem; }
+        .action-block code {
+            background: oklch(0.9 0.02 90);
+            padding: 0.1rem 0.3rem;
+            border-radius: 3px;
+            font-size: 0.85em;
+        }
+        details.deep-dive {
+            margin: 1rem 0;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 0.5rem 1rem;
+        }
+        details.deep-dive summary {
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 0.25rem 0;
+        }
+        details.deep-dive .dd-content { padding-top: 0.5rem; font-size: 0.9rem; }
+        details.deep-dive table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0.5rem 0;
+            font-size: 0.85rem;
+        }
+        details.deep-dive th, details.deep-dive td {
+            border: 1px solid var(--border);
+            padding: 0.4rem 0.6rem;
+            text-align: left;
+        }
+        details.deep-dive th { background: oklch(0.95 0.01 90); font-weight: 600; }
+        .watch-block {
+            margin: 1rem 0 0.5rem;
+            padding: 0.5rem 0.75rem;
+            border-left: 3px solid var(--accent);
+            font-size: 0.9rem;
+            background: oklch(0.96 0.01 90);
+            border-radius: 0 6px 6px 0;
+        }
+        .jargon {
+            margin: 0.75rem 0;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+        .jargon strong { font-weight: 600; }
+        .who-talking {
+            margin: 0.75rem 0;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+        .who-talking a { color: var(--accent); }
+        .try-links {
+            margin: 0.75rem 0;
+            font-size: 0.9rem;
+        }
+        .try-links a { color: var(--accent); }
+        .still-tracking {
+            background: var(--surface);
+            border: 1px dashed var(--border);
+            border-radius: 12px;
+            padding: 1rem 1.25rem;
+            margin: 1.5rem 0;
+        }
+        .still-tracking .smallcaps {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+        .still-tracking ul { list-style: none; margin-top: 0.5rem; }
+        .still-tracking li {
+            display: grid;
+            grid-template-columns: 3.5rem 1fr;
+            gap: 0.5rem;
+            padding: 0.3rem 0;
+            font-size: 0.9rem;
+            border-bottom: 1px solid oklch(0.9 0.02 90);
+        }
+        .still-tracking li:last-child { border-bottom: none; }
+        .still-tracking .days {
+            font-weight: 600;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+        .still-tracking .item-name { font-weight: 600; }
+        .still-tracking .update { color: var(--text-secondary); }
+        .killed {
+            margin: 1.5rem 0;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+        .killed table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+        .killed th, .killed td {
+            border: 1px solid var(--border);
+            padding: 0.3rem 0.5rem;
+            text-align: left;
+            font-size: 0.8rem;
+        }
+        .killed th { background: oklch(0.95 0.01 90); font-weight: 600; }
+        .pager {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 2rem 0 1rem;
+            font-size: 0.9rem;
+        }
+        .pager a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .pager a:hover { text-decoration: underline; }
+        .pager .prev, .pager .next { padding: 0.3rem 0.8rem; border: 1px solid var(--border); border-radius: 6px; }
+        .pager .issue-num { color: var(--text-secondary); font-size: 0.8rem; }
+        .footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: 2rem;
+            border-top: 1px solid var(--border);
+            padding-top: 1rem;
+        }
+        @media (max-width: 600px) {
+            body { padding: 1rem 0.75rem; }
+            .cover .headline { font-size: 1.5rem; }
+            .item { padding: 1rem; }
+            .chart .bar-row .label { width: 4.5rem; }
+        }
+
+
+        details.skipped summary { cursor: pointer; }
+        .signals { font-size: 0.8rem; opacity: 0.65; margin-top: 0.75rem; }
+        .explain { margin-top: 0.9rem; }
+        .explain h3 { font-size: 0.8rem; letter-spacing: 0.04em; opacity: 0.7; margin: 0 0 0.25rem; }
+        .explain p { margin: 0; line-height: 1.7; }
+
+</style>
+</head>
+<body>
+
+<header class="masthead">
+    <span class="logo">🛰️ AI Radar</span>
+    <span class="meta date-line">2026 · 12 · 19 · Week 51 · №174 · <a href="archive.html">Archive</a></span>
+</header>
+
+<div class="cover">
+    <h1 class="display headline">ChatGPT can now chat with you while watching your video in real time</h1>
+    <p class="lead">OpenAI added live video conversations to ChatGPT, and on the same day Google dropped a faster Gemini Helium.</p>
+    <div class="counts">
+        <span>🚨 <span class="crit-count">0</span> must see</span>
+        <span>👀 <span class="look-count">1</span> worth a look</span>
+        <span>ℹ️ <span class="fyi-count">2</span> FYI</span>
+    </div>
+</div>
+
+<div class="pager" data-current-date="2026-12-19"><a href="#" class="prev">← Previous</a><span class="issue-num">№174 · 2026-12-19</span><a href="#" class="next">Next →</a></div>
+
+<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag look">👀 Worth a look</span> ChatGPT can look and talk at the same time: GPT-Live-1.2</li><li><span class="tier-tag fyi">ℹ️ FYI</span> Gemini Helium: a new, faster model</li><li><span class="tier-tag fyi">ℹ️ FYI</span> ChatGPT gets a marketing plugin</li></ul></nav>
+
+<article id="item1" class="item item--look">
+    <div class="tier-label">👀 Worth a look</div>
+    <h2 class="display title">ChatGPT can look and talk at the same time: GPT-Live-1.2</h2>
+    <div class="explain"><h3>What it is</h3><p>GPT-Live-1.2 is OpenAI&#x27;s new voice model. It lets ChatGPT listen, talk and see all at once. During a voice chat, tap the video icon in the top right and it watches your camera live. You can also share your phone screen and it&#x27;ll walk you through what you&#x27;re doing as it watches. It can jump in while you&#x27;re talking, and you can cut it off too.</p></div>
+    <div class="explain"><h3>What it means</h3><p>ChatGPT goes from &quot;just listening to you&quot; to &quot;watching and working alongside you,&quot; which is handy for fixing stuff, reading a menu, or learning a new app. It won&#x27;t help much with your day-to-day coding.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>Update the ChatGPT phone app, start a voice chat, and tap the video icon in the top right to turn on live video. Tap the + menu and pick &quot;Share screen&quot; to share your screen.</li><li>Plus, Pro, Business and Enterprise users get GPT-Live-1.2 by default. Free and Go users get a lighter version called Quip.</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>&quot;Full-duplex&quot; is like a phone call: both sides can talk at the same time, instead of taking turns like a walkie-talkie.</p><p>OpenAI says that when something needs heavy reasoning, it hands the task off to a stronger model and just handles the live conversation itself.</p><p>OpenAI says it did at least as well as other models on 4 of 5 video tests and came out on top in 4 of 5 voice tests. That&#x27;s OpenAI testing its own model, with no third-party check.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · HN 445 points · Official OpenAI announcement · Thibault Sottiaux: rolled out to all paid plans</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener">OpenAI&#x27;s announcement</a> · <a href="https://x.com/thsottiaux/status/2134009075126161575" target="_blank" rel="noopener">Thibault&#x27;s tweet</a></div>
+</article>
+
+<article id="item2" class="item item--fyi">
+    <div class="tier-label">ℹ️ FYI</div>
+    <h2 class="display title">Gemini Helium: a new, faster model</h2>
+    <div class="explain"><h3>What it is</h3><p>Gemini Helium is a new model inside Google&#x27;s Gemini. Josh Woodward, who runs Gemini, only said one thing: it&#x27;s fast and accurate on multi-step, multi-turn tasks. Beyond that, Google hasn&#x27;t said where it fits, what it costs, or how it compares to other Gemini models.</p></div>
+    <div class="explain"><h3>What it means</h3><p>All we know so far is that it&#x27;s &quot;fast.&quot; Google hasn&#x27;t said if it&#x27;s a cheap small model or a flagship, so don&#x27;t rush to switch.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>Open Gemini and check whether Helium shows up in the model picker. Google hasn&#x27;t said if it&#x27;s open to you or if it needs a paid plan.</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>Third-party outlets (TestingCatalog and others) leaked earlier that it might be a cheaper Flash-Lite-tier model in the Gemini 4 lineup. That&#x27;s just a guess, and Google hasn&#x27;t confirmed it.</p><p>&quot;Multi-step, multi-turn tasks&quot; means jobs that take several actions in a row and a lot of back-and-forth, like asking the AI to get a piece of work done step by step.</p><p>There&#x27;s no detailed benchmark data or pricing yet, so wait for the official docs before judging it.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · HN 725 points · 591 comments · Josh Woodward&#x27;s tweet 1488 likes</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://x.com/joshwoodward/status/2133966794465632637" target="_blank" rel="noopener">Josh Woodward&#x27;s tweet</a></div>
+</article>
+
+<article id="item3" class="item item--fyi">
+    <div class="tier-label">ℹ️ FYI</div>
+    <h2 class="display title">ChatGPT gets a marketing plugin</h2>
+    <div class="explain"><h3>What it is</h3><p>OpenAI launched ChatGPT for Marketing, built around a Marketing plugin. You tell ChatGPT where your company&#x27;s brand guidelines, templates and customer research live, and it connects to tools like Slack, Notion, Canva, Figma and HubSpot to help with research, campaign briefs, emails, ads and videos.</p></div>
+    <div class="explain"><h3>What it means</h3><p>Marketers can have ChatGPT pull straight from company materials to get work done. If you&#x27;re not in marketing, this won&#x27;t affect you much.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>In ChatGPT, open the &quot;Install the Marketing plugin&quot; link on OpenAI&#x27;s official page to install it. Which apps you can connect depends on your account settings and permissions. The page doesn&#x27;t say whether it&#x27;s limited to paid plans.</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>A &quot;plugin&quot; lets ChatGPT plug into software you already use, so it can read your stuff and generate content directly.</p><p>Partner tools in OpenAI&#x27;s examples include Runway, Suno, Adobe, Canva and HubSpot, and a lot of them are video, design and email tools.</p><p>The cases on the page are all labeled &quot;examples,&quot; and nobody outside OpenAI has tested the real results or costs yet.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · Official OpenAI post on Dec 18 · No hands-on reports from influencers yet</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://openai.com/index/market-beyond-your-means" target="_blank" rel="noopener">OpenAI&#x27;s announcement</a></div>
+</article>
+
+<aside class="still-tracking"><span class="smallcaps">📈 Still tracking</span><ul><li><span class="days">Day 8</span><div><span class="item-name">GPT-6.3 Astra</span> <span class="update">— Thibault said Codex usage limits will reset by 4 PM Pacific tomorrow, signing off with &quot;Merry GPT-6.3 Astra&quot;. The tweet has 5505 likes.</span></div></li><li><span class="days">Day 5</span><div><span class="item-name">OpenAI Skydive</span> <span class="update">— Nothing new today.</span></div></li></ul></aside>
+
+<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>Anthropic&#x27;s Rattle language</td><td>HN 690 points, but the source is just a title, so it&#x27;s unclear what it is or whether it matters for office work.</td></tr><tr><td>Muse Glimmer 1.5 (Meta)</td><td>HN 582 points. It&#x27;s a 30B open-weight model with no direct use for office work.</td></tr><tr><td>Mistral NemoChonk preview</td><td>Another open-weight model release, with nothing aimed at non-developers.</td></tr><tr><td>Anthropic expands AI research safeguards</td><td>It&#x27;s a safety and policy topic, so it&#x27;s excluded by the rules.</td></tr><tr><td>Gemini speed control 0.75x–2x</td><td>Just a small feature update, not worth a spot.</td></tr></tbody></table></details></section>
+
+<footer class="footer"><p>🛰️ AI Radar · Scans Smol AI / HN / GitHub / X builders / official blogs daily · signal only</p></footer>
+
+<div class="pager" data-current-date="2026-12-19"><a href="#" class="prev">← Previous</a><span class="issue-num">№174 · 2026-12-19</span><a href="#" class="next">Next →</a></div>
+
+<script>
+(async function() {
+    const currentDate = '2026-12-19';
+    let issues = [];
+    try {
+        const resp = await fetch('./archive.json');
+        issues = (await resp.json()).issues || [];
+    } catch (e) { return; }
+    const idx = issues.findIndex(i => i.date === currentDate && i.kind === 'daily');
+    if (idx === -1) return;
+    const prev = issues.slice(idx + 1).find(i => i.kind === 'daily');
+    const next = issues.slice(0, idx).reverse().find(i => i.kind === 'daily');
+    document.querySelectorAll('.pager').forEach(p => {
+        const prevLink = p.querySelector('.prev');
+        const nextLink = p.querySelector('.next');
+        if (prev) { prevLink.href = prev.url; prevLink.textContent = '← ' + prev.date; }
+        else { prevLink.style.opacity = '0.3'; prevLink.style.pointerEvents = 'none'; }
+        if (next) { nextLink.href = next.url; nextLink.textContent = next.date + ' →'; }
+        else { nextLink.style.opacity = '0.3'; nextLink.style.pointerEvents = 'none'; }
+    });
+})();
+</script>
+</body>
+</html>
