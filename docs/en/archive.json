@@ -6,6 +6,20 @@
       "date": "2026-12-20",
       "weekday": "Sun",
       "week": 51,
+      "kind": "weekly",
+      "headline": "AI learned to watch your screen and work for you.",
+      "summary": "15 signals, 1 of them 🚨. OpenAI's Skydive spread from Mac to Windows and to Plus users within a week. Real reports from office users haven't shown up yet.",
+      "counts": {
+        "crit": 1,
+        "look": 7,
+        "fyi": 7
+      },
+      "url": "weekly_2026-12-20.html"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "Sun",
+      "week": 51,
       "issue": 174,
       "kind": "daily",
       "headline": "Skydive is now on Windows",

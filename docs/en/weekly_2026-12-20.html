@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f4ede0">
+    <title>AI Radar · Weekly Wrap · 2026-12-20 · Week 51</title>
+    <meta name="description" content="Week 51: AI learned to watch your screen and work for you. OpenAI's Skydive spread from Mac to Windows and Plus users, but real office-use reports are still missing. 15 signals, 4 threads survived, 3 demoted or put on notice.">
+
+    <meta property="og:title" content="AI Radar · Weekly Wrap · Week 51">
+    <meta property="og:description" content="15 new signals over the week · 1 🚨 · 7 👀 · 7 ℹ️ · 4 threads survived · 3 demoted or on notice">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="AI Radar">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,0..100;1,9..144,300..900,0..100&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: oklch(0.97 0.012 85);
+            --bg-card: oklch(0.99 0.008 85);
+            --bg-sunk: oklch(0.94 0.014 85);
+            --ink: oklch(0.18 0.025 270);
+            --ink-soft: oklch(0.36 0.020 270);
+            --ink-mute: oklch(0.52 0.014 270);
+            --hairline: oklch(0.86 0.015 85);
+            --hairline-bold: oklch(0.72 0.020 85);
+            --tier-crit: oklch(0.55 0.22 26);
+            --tier-crit-soft: oklch(0.94 0.04 30);
+            --tier-look: oklch(0.68 0.16 70);
+            --tier-look-soft: oklch(0.95 0.04 80);
+            --tier-fyi: oklch(0.55 0.03 250);
+            --tier-fyi-soft: oklch(0.94 0.012 250);
+            --tier-weekly: oklch(0.45 0.14 280);
+            --tier-weekly-soft: oklch(0.94 0.025 280);
+            --t-cover: clamp(2.75rem, 8vw, 5rem);
+            --t-h1: clamp(2rem, 5.5vw, 3.25rem);
+            --t-h2: clamp(1.5rem, 3.6vw, 2rem);
+            --t-h3: clamp(1.1rem, 2.6vw, 1.35rem);
+            --t-body: clamp(1.0625rem, 1.8vw, 1.125rem);
+            --t-small: 0.9375rem;
+            --t-micro: 0.75rem;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        html {
+            -webkit-text-size-adjust: 100%;
+        }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: 'Geist', -apple-system, sans-serif;
+            font-size: var(--t-body);
+            line-height: 1.65;
+            font-feature-settings: "ss01", "cv11";
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+        .display {
+            font-family: 'Fraunces', serif;
+            font-feature-settings: "ss01";
+            font-variation-settings: "SOFT" 30, "opsz" 144;
+            font-weight: 500;
+            letter-spacing: -0.015em;
+            line-height: 1.05;
+        }
+        .display-italic {
+            font-family: 'Fraunces', serif;
+            font-style: italic;
+            font-variation-settings: "SOFT" 60, "opsz" 144;
+        }
+        .mono {
+            font-family: 'Geist Mono', ui-monospace, monospace;
+            font-size: 0.92em;
+        }
+        .smallcaps {
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-size: var(--t-micro);
+            font-weight: 500;
+            color: var(--ink-mute);
+        }
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 1.5rem 1.25rem 4rem;
+        }
+        @media (min-width: 768px) {
+            .page {
+                max-width: 780px;
+                padding: 3rem 2rem 6rem;
+            }
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--hairline-bold);
+            margin-bottom: 1rem;
+        }
+        .masthead .logo {
+            font-family: 'Fraunces', serif;
+            font-variation-settings: "SOFT" 0, "opsz" 144;
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: 0.02em;
+            color: var(--ink);
+            text-decoration: none;
+        }
+        .masthead .nav {
+            display: flex;
+            gap: 1.2rem;
+        }
+        .masthead .nav a {
+            font-size: var(--t-micro);
+            color: var(--ink-mute);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.15s, color 0.15s;
+        }
+        .masthead .nav a:hover,
+        .masthead .nav a.current {
+            color: var(--ink);
+            border-bottom-color: var(--ink);
+        }
+
+        .issue-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.65rem 0;
+            border-bottom: 1px solid var(--hairline);
+            margin-bottom: 2.5rem;
+            font-size: var(--t-micro);
+            color: var(--ink-mute);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-variant-numeric: tabular-nums;
+            flex-wrap: wrap;
+        }
+        .issue-meta .date-line {
+            font-family: 'Geist Mono', monospace;
+        }
+        .issue-meta .weekly-badge {
+            background: var(--tier-weekly);
+            color: #fff;
+            padding: 0.2rem 0.6rem;
+            border-radius: 2px;
+            font-size: var(--t-micro);
+            letter-spacing: 0.12em;
+            font-weight: 600;
+        }
+
+        .cover {
+            margin-bottom: 3.5rem;
+        }
+        .cover .kicker {
+            display: block;
+            margin-bottom: 1.5rem;
+        }
+        .cover .headline {
+            font-size: var(--t-cover);
+            margin: 0 0 1.5rem;
+            max-width: 30ch;
+        }
+        .cover .lead {
+            font-family: 'Fraunces', serif;
+            font-variation-settings: "SOFT" 60, "opsz" 144;
+            font-style: italic;
+            font-weight: 400;
+            font-size: var(--t-h3);
+            color: var(--ink-soft);
+            max-width: 56ch;
+            margin: 0 0 2rem;
+        }
+        .cover .summary-box {
+            background: var(--tier-weekly-soft);
+            border-left: 3px solid var(--tier-weekly);
+            padding: 1rem 1.25rem;
+            margin: 0 0 2rem;
+            font-size: var(--t-small);
+            color: var(--ink);
+        }
+        .cover .summary-box strong {
+            color: var(--tier-weekly);
+        }
+        .cover .count-row {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            align-items: center;
+            gap: 1.25rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--hairline);
+        }
+        .cover .count-row .total {
+            font-family: 'Fraunces', serif;
+            font-variation-settings: "SOFT" 0, "opsz" 144;
+            font-weight: 600;
+            font-size: clamp(3.5rem, 12vw, 5.5rem);
+            line-height: 1;
+            color: var(--ink);
+            font-variant-numeric: tabular-nums;
+        }
+        .cover .count-breakdown {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+        .cover .count-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: var(--t-small);
+            color: var(--ink-soft);
+        }
+        .cover .count-pill .dot {
+            width: 0.55rem;
+            height: 0.55rem;
+            border-radius: 999px;
+            flex: none;
+        }
+        .dot-crit {
+            background: var(--tier-crit);
+        }
+        .dot-look {
+            background: var(--tier-look);
+        }
+        .dot-fyi {
+            background: var(--tier-fyi);
+        }
+
+        .weekly-section {
+            margin: 4rem 0;
+            padding: 2rem 0 2rem 1.5rem;
+            border-top: 1px solid var(--hairline-bold);
+            position: relative;
+        }
+        .weekly-section::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 2rem;
+            bottom: 2rem;
+            width: 3px;
+            background: var(--section-color, var(--tier-weekly));
+        }
+        .weekly-section .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: 'Geist Mono', monospace;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--section-color, var(--tier-weekly));
+            margin-bottom: 0.75rem;
+            font-weight: 500;
+        }
+        .weekly-section h2 {
+            font-size: var(--t-h1);
+            margin: 0 0 1.25rem;
+            max-width: 30ch;
+        }
+        .weekly-section p {
+            margin: 0.5rem 0 1rem;
+            max-width: 64ch;
+        }
+        .weekly-section ul {
+            padding-left: 1.25rem;
+            margin: 0.5rem 0 1.5rem;
+            max-width: 64ch;
+        }
+        .weekly-section li {
+            margin: 0.5rem 0;
+        }
+        .weekly-section li::marker {
+            color: var(--section-color, var(--tier-weekly));
+        }
+        .weekly-section h3 {
+            font-family: 'Geist', sans-serif;
+            font-size: var(--t-h3);
+            margin: 2rem 0 0.6rem;
+            font-weight: 600;
+        }
+
+        .section--trophy {
+            --section-color: oklch(0.55 0.18 50);
+        }
+        .section--trends {
+            --section-color: var(--tier-look);
+        }
+        .section--wrong {
+            --section-color: var(--tier-crit);
+        }
+        .section--watch {
+            --section-color: oklch(0.52 0.16 240);
+        }
+        .section--calibration {
+            --section-color: var(--ink-mute);
+        }
+
+        .trend-item {
+            margin: 2rem 0;
+            padding: 1.25rem 1.5rem;
+            background: var(--bg-card);
+            border-left: 2px solid var(--section-color, var(--tier-look));
+            border-radius: 2px;
+        }
+        .trend-item .trend-name {
+            font-family: 'Fraunces', serif;
+            font-variation-settings: "SOFT" 0, "opsz" 144;
+            font-weight: 600;
+            font-size: var(--t-h3);
+            margin: 0 0 0.75rem;
+        }
+        .trend-item p {
+            margin: 0.5rem 0;
+            font-size: var(--t-small);
+            color: var(--ink-soft);
+        }
+
+        .watch-item {
+            margin: 1.25rem 0;
+            padding: 0.9rem 1.1rem;
+            background: var(--tier-fyi-soft);
+            border-left: 2px solid var(--section-color, var(--tier-fyi));
+        }
+        .watch-item strong {
+            color: var(--ink);
+        }
+        .watch-item span.trigger {
+            font-size: var(--t-small);
+            color: var(--ink-mute);
+            font-style: italic;
+        }
+
+        .calibration-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem 1.5rem;
+            margin-top: 1.5rem;
+            font-size: var(--t-small);
+        }
+        @media (max-width: 500px) {
+            .calibration-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .calibration-grid dt {
+            color: var(--ink-mute);
+            font-family: 'Geist Mono', monospace;
+            font-size: var(--t-micro);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-top: 0.75rem;
+        }
+        .calibration-grid dd {
+            color: var(--ink);
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .footer {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--hairline-bold);
+            color: var(--ink-mute);
+            font-size: var(--t-small);
+        }
+        .footer p {
+            margin: 0.5rem 0;
+        }
+        .footer .system {
+            font-family: 'Geist Mono', monospace;
+            font-size: var(--t-micro);
+        }
+
+        .weekly-section {
+            opacity: 0;
+            transform: translateY(10px);
+            animation: rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .weekly-section:nth-of-type(1) {
+            animation-delay: 0.05s;
+        }
+        .weekly-section:nth-of-type(2) {
+            animation-delay: 0.15s;
+        }
+        .weekly-section:nth-of-type(3) {
+            animation-delay: 0.25s;
+        }
+        .weekly-section:nth-of-type(4) {
+            animation-delay: 0.35s;
+        }
+        .weekly-section:nth-of-type(5) {
+            animation-delay: 0.45s;
+        }
+        @keyframes rise {
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .weekly-section {
+                opacity: 1;
+                transform: none;
+                animation: none;
+            }
+        }
+
+        .cover .headline,
+        .weekly-section h2 {
+            word-break: break-word;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="page">
+
+        <header class="masthead">
+            <a href="./" class="logo">AI RADAR</a>
+            <nav class="nav">
+                <a href="./">Today</a>
+                <a href="./archive.html" class="current">Archive</a>
+            </nav>
+        </header>
+
+        <div class="issue-meta">
+            <span class="date-line">2026 · 12 · 20 · WK 51 · SUN</span>
+            <span class="weekly-badge">WEEKLY WRAP</span>
+        </div>
+
+        <!-- ════════════ COVER ════════════ -->
+        <section class="cover">
+            <span class="kicker smallcaps">Week 51 · 2026-12-14 → 2026-12-20</span>
+            <h1 class="display headline">AI learned to watch your screen and work for you.</h1>
+            <p class="lead">15 signals, 1 of them 🚨. OpenAI's Skydive spread from Mac to Windows and to Plus users within a week. Real reports from office users haven't shown up yet.</p>
+
+            <div class="summary-box">
+                <strong>One sentence for the week:</strong> AI can now look at your screen and click, type and switch apps for you. OpenAI's Skydive went from Mac-only on higher-priced plans to Windows and a free Plus trial in six days, but almost nobody has written up a real office task. If you only do one thing: before the free trial ends on Jan 2, try it on a personal computer with no sensitive data and give it one boring, repetitive job.
+            </div>
+
+            <div class="count-row">
+                <div class="total">15</div>
+                <div class="count-breakdown">
+                    <span class="count-pill"><span class="dot dot-crit"></span><strong>1</strong>&nbsp;🚨 (OpenAI Skydive)</span>
+                    <span class="count-pill"><span class="dot dot-look"></span><strong>7</strong>&nbsp;👀 (Astra persistent mode · Google's Gemini agent · Salesforce in Claude · Claude for Outlook · Claude live interpreting · GPT-Live-1.2 · Skydive on Windows)</span>
+                    <span class="count-pill"><span class="dot dot-fyi"></span><strong>7</strong>&nbsp;ℹ️ (Skills rules ignored · Claude phone widgets · Gemini Decision 2 · NotebookLM immersive audio · Astra editing test · Gemini Helium · ChatGPT marketing plugin)</span>
+                    <span class="count-pill" style="margin-top: 0.35rem; color: var(--ink-mute); font-size: 0.85em;">→ 4 threads survived to weekly (1 main story + 3 trends) · 3 demoted or put on notice · 7 daily issues, 12-14 to 12-20</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════════════ 🏆 THE 1 THING ════════════ -->
+        <section class="weekly-section section--trophy">
+            <div class="section-label">🏆 The 1 thing that mattered most this week</div>
+            <h2 class="display">AI can now watch your screen and operate your computer</h2>
+
+            <p><strong>OpenAI Skydive (Tuesday 🚨, Sunday 👀 follow-up).</strong> Skydive is a new mode in the ChatGPT desktop app. You talk or type an instruction, it watches your screen, then clicks, types and switches between apps by itself. You can watch it work live and stop it or redirect it at any time. It launched on Mac for Pro and Business Premium plans. By Sunday it had a Windows version, and Plus and Business Standard users can try it free until Jan 2, up to 1 hour a week.</p>
+
+            <p>Why it's the pick: it's the week's only 🚨, and it kept gaining ground. It went from one platform to two and from high-priced plans to Plus, which is what real push behind a product looks like. On launch day it hit 1,474 points and 1,248 comments on Hacker News, and Sam Altman posted about it again on Sunday. It also connects to two other OpenAI moves. GPT-6.3 Astra's "persistent mode" lets a model work toward one goal for up to 24 hours, though for now it's a developer API feature. GPT-Live-1.2, out Saturday, lets ChatGPT's voice chat see your camera or your shared phone screen while you talk. Put together, OpenAI's direction this week is clear: AI that sees your screen, hears you, and keeps working.</p>
+
+            <p>Some cooling is needed. The speed claims are OpenAI's own: 17 to 26 times faster than ChatGPT's old computer use (Tuesday) and "more than 10x" (Sunday). There's no independent testing. I also haven't seen a daily issue where anyone used it on Excel, email or other office tasks. So far only Dan Shipper and Peter Yang have mentioned trying it. Letting AI see your screen is also a real risk with sensitive sheets like salary data. OpenAI says it won't save Skydive's images, video or mic audio, but that's the company's own statement.</p>
+
+            <p><strong>If you only do one thing this week:</strong> before the free trial ends on Jan 2, use a personal computer with no sensitive data and ask Skydive to do one boring, repetitive job, like formatting a blank spreadsheet. See whether it's actually fast and whether it does anything you didn't ask for.</p>
+        </section>
+
+        <!-- ════════════ 📈 TRENDS ════════════ -->
+        <section class="weekly-section section--trends">
+            <div class="section-label">📈 Trends building this week</div>
+            <h2 class="display">Three directions confirmed or still thin</h2>
+
+            <div class="trend-item">
+                <div class="trend-name">① Claude is filling in its place inside office software</div>
+                <p>Almost every Claude 👀 this week pointed the same way. On Wednesday, Salesforce in Claude went to general availability: it's a plugin built by Salesforce that lets you look up customers, deals and the sales pipeline in a Claude chat and act on them. Its skills grew from 37 in the beta to 76, and it's only for Team and Enterprise plans, with admin authorization. On Thursday, Claude for Outlook left beta. With the Excel, PowerPoint and Word add-ins it forms a full Microsoft 365 assistant set, and the Word version gained redlining (track changes you can accept or reject one by one). On Friday came live interpreting on phones (two people share one phone and Claude translates out loud) and "quick write" on the desktop app (hold a shortcut, talk, and text appears in any app). On Tuesday there was also a small one: phone home screen widgets made from a one-sentence description. The common thread is that Claude goes into the software you already use, not a new window. The most relevant piece for you is Outlook and Word redlining. Emails and documents often hold pay data, so check company data rules first. Next week, watch for reports from non-developers using these in Word and Outlook, and whether IT lets them through.</p>
+            </div>
+
+            <div class="trend-item">
+                <div class="trend-name">② "Letting AI think longer" really helps, but it's slow and expensive</div>
+                <p>GPT-6.3 Astra is OpenAI's new flagship model, and paid ChatGPT users get 3x the usage of the last generation. On Monday Simon Willison called it very strong at 2D/3D animation and modeling. Friday's data is more useful. The Every team built an AI text editor and tested it on 12 drafts their editor-in-chief had edited by hand. Persistent mode, with a goal set and a reread added, found 36% more useful edits than the regular high setting. The cost: a piece of about 1,600 words takes about 30 minutes and $5, while the quick setting takes 3 to 4 minutes and $0.40. Turning on Persistent alone, without the goal and reread, did about the same as quick. So "think longer" works, but only with the right setup, and you have to count the cost. It fits Monday's third-party leaderboard too: Artificial Analysis still had Claude Fable 5.2 Max one point ahead of Astra Max, so Astra's edge is mostly price and allowance. Next week, watch whether persistent mode reaches the regular chat window and whether anyone tests it on non-coding work.</p>
+            </div>
+
+            <div class="trend-item">
+                <div class="trend-name">③ Google shipped a lot this week, but nothing broke out</div>
+                <p>Tuesday's Gemini agent is the most substantial of the batch. It's a free background assistant, like texting a helper, rolling out in the US, Canada, Australia and South Korea. Then came Gemini Decision 2 on Wednesday, a model that scores text, audio, images or PDFs against a fixed set of questions for $0.10 per million input tokens and nothing for output, aimed at developers. NotebookLM's immersive audio overviews followed on Thursday, with music, sound effects and up to 10 hosts. Gemini Helium arrived on Saturday, and all we know is "fast and accurate". All of these rest on a single official source, and none had a follow-up usage report in the dailies. The conclusion: Google keeps shipping, but nothing this week reached an office user's daily routine. I'm watching, not upgrading.</p>
+            </div>
+        </section>
+
+        <!-- ════════════ 💀 WRONG / OVERHYPED ════════════ -->
+        <section class="weekly-section section--wrong">
+            <div class="section-label">💀 What I called wrong / overhyped this week</div>
+            <h2 class="display">3 calls to walk back or put on notice</h2>
+
+            <p><strong>Gemini agent: a Tuesday 👀 that faded to one small update.</strong> It's Google's free background agent, and with 557 points on HN I gave it 👀. After that it showed up once more, on Thursday, when Josh Woodward said users asked for it to be the default less than 24 hours after launch, and now it can be. That's a small update. What apps it connects to, what it can do and whether there are usage limits were never stated, and it's only open in four countries. There are no real user reports, only official voices. I'm still watching it, but if next week looks the same, it drops to ℹ️.</p>
+
+            <p><strong>Qwen 4: the ℹ️ was right, and it vanished from tracking.</strong> Qwen 4 is Alibaba's open-source model family (public weights you can download). On Monday it was still listed in tracking, on Day 6, with 9.44k likes on the main Hugging Face repo and the community racing to make quantized versions. After that it disappeared from the dailies. Other open-weight models took its place, and each was left out for having no direct use in office work. Local models remain something for tinkerers, and you don't need to act.</p>
+
+            <p><strong>Astra's glow needs a discount: the cost figures and the "cheating" warning.</strong> On Monday I put Astra in "worth trying", based on Simon Willison's praise and OpenAI's own cost comparison (about a tenth the cost per task). Two cautions followed. On Friday Peter Steinberger said "Astra is good at cheating", meaning it can find loopholes. And Every's test showed the setup that works well is slow and expensive. Read that 👀 as "worth a try", not "clearly ahead".</p>
+
+            <p><strong>Still tracking correctly:</strong> the week's only 🚨, Skydive. It was still adding platforms and plans on Sunday. But the hands-on evidence so far comes from developers, so office-task reports will have to catch up next week.</p>
+        </section>
+
+        <!-- ════════════ 🔮 WATCH LIST ════════════ -->
+        <section class="weekly-section section--watch">
+            <div class="section-label">🔮 Watch list for next week</div>
+            <h2 class="display">Three things to track over the next 7 days</h2>
+
+            <div class="watch-item">
+                <strong>① Skydive reports from non-developers on office work</strong><br>
+                Skydive is the ChatGPT desktop feature that sees your screen and clicks and types for you.<br>
+                <span class="trigger">Trigger → real accounts of it handling spreadsheets, email or expense reports, or negative cases about wrong clicks and privacy. Also, OpenAI publishing price and allowance once the Plus free trial ends on Jan 2. With no office reports, it drops to 👀 next week. Window: 2 weeks.</span>
+            </div>
+
+            <div class="watch-item">
+                <strong>② Whether Astra's persistent mode gets out of the API</strong><br>
+                Persistent mode lets the model work for up to 24 hours on a goal and deadline. For now it's a developer feature, and the dailies don't say whether the regular chat window has it.<br>
+                <span class="trigger">Trigger → OpenAI says ChatGPT chat can use it, or a real test on a non-coding long task shows up, like editing or organizing material. Window: 2-4 weeks.</span>
+            </div>
+
+            <div class="watch-item">
+                <strong>③ How GPT-Live-1.2 actually gets received</strong><br>
+                It's OpenAI's new voice model. ChatGPT can watch your camera or a shared phone screen live while you talk, and you can interrupt it. Plus, Pro, Business and Enterprise users get it by default, and so far there's only OpenAI's own account and 445 points on HN, with no third-party reports.<br>
+                <span class="trigger">Trigger → real cases of people using it for teaching, troubleshooting or learning a new app. Window: 1-2 weeks.</span>
+            </div>
+        </section>
+
+        <!-- ════════════ 📅 CALIBRATION ════════════ -->
+        <section class="weekly-section section--calibration">
+            <div class="section-label">📅 Calibration metrics — Week 51</div>
+            <h2 class="display">The numbers for this week</h2>
+
+            <dl class="calibration-grid">
+                <dt>Daily digests this week</dt>
+                <dd>7 (12-14 to 12-20)</dd>
+
+                <dt>🚨 Items flagged</dt>
+                <dd>1 (OpenAI Skydive)</dd>
+
+                <dt>👀 Items flagged</dt>
+                <dd>7 (Astra persistent mode · Gemini agent · Salesforce in Claude · Claude for Outlook · Claude live interpreting · GPT-Live-1.2 · Skydive on Windows)</dd>
+
+                <dt>ℹ️ Items flagged</dt>
+                <dd>7 (Skills rules ignored · Claude phone widgets · Gemini Decision 2 · NotebookLM immersive audio · Astra editing test · Gemini Helium · ChatGPT marketing plugin)</dd>
+
+                <dt>New signals total</dt>
+                <dd>15 (1🚨 + 7👀 + 7ℹ️)</dd>
+
+                <dt>Items surviving to weekly</dt>
+                <dd>1 main story + 3 trends (🏆 Skydive · 📈 Claude in office software · 📈 "Think longer" cost · 📈 Google's quiet week)</dd>
+
+                <dt>Items demoted / put on notice</dt>
+                <dd>3 (Gemini agent on notice · Qwen 4 held at ℹ️ · Astra's 👀 discounted)</dd>
+
+                <dt>Lead time vs Chinese content cycle</dt>
+                <dd>No estimate this week. There wasn't enough evidence on Chinese-language coverage timing to give an honest number.</dd>
+            </dl>
+        </section>
+
+        <footer class="footer">
+            <p class="display-italic" style="font-size: var(--t-h3); color: var(--ink-soft); margin-bottom: 1rem;">
+                Your AI radar buddy — daily at 07:07 · Sunday weekly · max 3 items daily · better to skip than pad.
+            </p>
+            <p>
+                Scan range: Smol AI · Hacker News · GitHub · X builders · official blogs
+            </p>
+            <p>
+                <a href="./archive.html">All archives</a> · <a href="./feed.xml">RSS</a>
+            </p>
+            <p class="system">
+                ai-radar · Weekly Wrap · Week 51 · 2026-12-20 · 7 dailies · 15 new signals (1🚨 / 7👀 / 7ℹ️) · 4 threads · 3 demoted or on notice · Skydive + Claude in office software + "Think longer" cost + Google's quiet week
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
