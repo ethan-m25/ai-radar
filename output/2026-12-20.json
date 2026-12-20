@@ -1,0 +1,61 @@
+{
+  "headline": "Skydive 来了 Windows 版",
+  "summary": "OpenAI 的 Skydive 新增 Windows 版，Plus 用户假期可以试用。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "更新：Skydive 支持 Windows，Plus 可试用",
+      "what": "Skydive 是 ChatGPT 桌面 App 里的一个模式：它能看到你的屏幕并替你操作电脑，你用打字或语音下指令，它干活时你可以随时打断、纠正。12 月 14 日先在 Mac 上推出，今天加了 Windows 版。",
+      "meaning": "能让 AI 直接替你点软件、做重复操作；但现在只是限时试用，对你日常影响有限。",
+      "actions": [
+        "已有 Plus 或 Business Standard 的话，更新 ChatGPT 桌面 App（Windows 或 Mac），到 1 月 2 日前可免费试用，每周最多 1 小时",
+        "Mac 需要在系统设置里授予“屏幕录制”权限，它才能看到屏幕"
+      ],
+      "deep_dive": [
+        "此前 Skydive 主要面向 Pro 和 Business Premium 用户；这次假期活动是给 Plus 的限时体验，1 月 2 日后是否保留未说明。",
+        "OpenAI 称它比 ChatGPT 原有的电脑操作功能快 10 倍以上，但这是官方说法，尚无独立评测。",
+        "OpenAI 说不会保存 Skydive 的图像、视频和麦克风音频。让 AI 看屏幕，处理薪酬等敏感表格时仍需小心。"
+      ],
+      "signals": "Sam Altman 推文 4797 赞 · OpenAI 官方页面（12/14 首发）· Windows 版为今日新增",
+      "links": [
+        {
+          "label": "Sam Altman 推文",
+          "url": "https://x.com/sama/status/2134404866571399541"
+        },
+        {
+          "label": "OpenAI：Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 1,
+      "name": "GPT-6.3 Astra 3D/视频创作",
+      "update": "Ryo Lu 用它做出了可联机的开放世界小游戏，实测还在增加，但此前已报过。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Birch–Swinnerton-Dyer 秩猜想（sama 发布）",
+      "reason": "纯数学成果，推文 1 万赞，但没有可用产品。"
+    },
+    {
+      "name": "Opus 5.5 拒绝处理生物相关代码（HN 1529 分）",
+      "reason": "只影响生物领域的代码工作，和你的办公无关。"
+    },
+    {
+      "name": "Anthropic 与科学自由 / MIT + NO CLAUDE 许可证",
+      "reason": "属于争议和政策讨论，按规则排除。"
+    },
+    {
+      "name": "Claude streamer mode（Thariq）",
+      "reason": "来源没说清是哪个产品，功能也只是隐藏敏感信息。"
+    },
+    {
+      "name": "Don't pay Claude API rates（HN 813 分）",
+      "reason": "来源只有标题，看不出内容，也偏开发者。"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "headline": "Skydive is now on Windows",
+  "summary": "OpenAI's Skydive just got a Windows version, and Plus users can try it over the holidays.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Update: Skydive supports Windows, Plus users can try it",
+      "what": "Skydive is a mode in the ChatGPT desktop app. It can see your screen and operate your computer for you. You give it instructions by typing or talking, and while it's working you can interrupt and correct it anytime. It launched on Mac on Dec 14, and today it added a Windows version.",
+      "meaning": "It lets AI click through software and do repetitive tasks for you. But it's only a limited-time trial right now, so it won't change much about your day-to-day.",
+      "actions": [
+        "If you already have Plus or Business Standard, update the ChatGPT desktop app (Windows or Mac). You can try it for free until Jan 2, up to 1 hour per week",
+        "On Mac, you need to give it \"Screen Recording\" permission in System Settings so it can see your screen"
+      ],
+      "deep_dive": [
+        "Before this, Skydive was mainly for Pro and Business Premium users. This holiday promo is a limited-time taste for Plus, and it's not said whether it stays after Jan 2.",
+        "OpenAI says it's more than 10x faster than ChatGPT's existing computer-use feature, but that's their own claim, and there's no independent testing yet.",
+        "OpenAI says it won't save Skydive's images, video or mic audio. Still, letting AI look at your screen means you should be careful with sensitive sheets like salary info."
+      ],
+      "signals": "Sam Altman tweet 4797 likes · OpenAI official page (12/14 launch) · Windows version added today",
+      "links": [
+        {
+          "label": "Sam Altman tweet",
+          "url": "https://x.com/sama/status/2134404866571399541"
+        },
+        {
+          "label": "OpenAI: Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 1,
+      "name": "GPT-6.3 Astra 3D/video creation",
+      "update": "Ryo Lu used it to make an open-world mini game you can play online with others. Hands-on tests are still growing, but this was already reported before."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Birch–Swinnerton-Dyer rank conjecture (posted by sama)",
+      "reason": "Pure math result. The tweet got 10K likes, but there's no product you can actually use."
+    },
+    {
+      "name": "Opus 5.5 refuses to handle bio-related code (HN 1529 points)",
+      "reason": "It only affects code work in biology, so it's not relevant to your office work."
+    },
+    {
+      "name": "Anthropic and scientific freedom / MIT + NO CLAUDE license",
+      "reason": "It's controversy and policy discussion, so it's excluded per the rules."
+    },
+    {
+      "name": "Claude streamer mode (Thariq)",
+      "reason": "The source doesn't say which product it's for, and the feature is just hiding sensitive info."
+    },
+    {
+      "name": "Don't pay Claude API rates (HN 813 points)",
+      "reason": "The source is only a title, so there's no way to tell what it's about, and it's pretty developer-focused too."
+    }
+  ]
+}
