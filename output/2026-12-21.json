@@ -1,0 +1,81 @@
+{
+  "headline": "安静的一天，两个办公小工具",
+  "summary": "没有大发布；Zara Zhang 做了个美化文档的 Pomelo，Claude Duet 被小企业主用来管生意。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Pomelo：一键把丑文档变好看",
+      "what": "Pomelo 是 Zara Zhang 团队做的 AI 设计工具。官网展示的成品包括公司网站、个人作品集、幻灯片、活动邀请函、贺卡等。据她的推文，你把觉得难看或有“AI 味”的落地页、PDF、客户材料、海报丢给它，它会重做得好看。具体怎么重做，官方没说清。",
+      "meaning": "做演示和材料时多了一个“美化”选项，但目前只有演示视频，效果没有第三方验证。",
+      "actions": [
+        "打开 https://www.pomelo.app，先看首页的示例作品（Boards）判断风格合不合你的口味",
+        "用一份不重要的旧 PPT 或 PDF 免费试一次，再决定要不要用在正式材料上"
+      ],
+      "deep_dive": [
+        "和你常用的 Claude Code、codex 不同：它重点在“视觉美化”，不是写代码或写内容。",
+        "一篇中文报道称它的网页生成流程是：选至少两张参考图，勾选要借鉴的颜色、版式、字体，再生成。这只是单一来源，且来自较早的描述，当前版本可能不同。",
+        "免费额度、是否支持中文排版、能否导入现有 PPT，目前都没查到，使用前请自己确认。"
+      ],
+      "signals": "Zara Zhang 演示推文 80 赞 · 暂无第三方实测",
+      "links": [
+        {
+          "label": "Pomelo 演示推文",
+          "url": "https://x.com/zarazhangrui/status/2134708132962283929"
+        },
+        {
+          "label": "免费试用说明推文",
+          "url": "https://x.com/zarazhangrui/status/2134708342622961925"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Claude Duet：小企业主拿它当管理助手",
+      "what": "Claude Duet 是 Anthropic 的个人 AI 助手（agent，能自己干活的 AI），以研究预览（早期试用）形式在 2026 年 10 月公布。它会每天早上给你一份简报，主动盯着各个应用里的事，只挑出最重要的几件。负责人说，他每天 400 条通知，Duet 只告诉他最要紧的 4-5 件。",
+      "meaning": "AI 从“你问它答”变成“它主动提醒你”。你个人要用，得先排上等候名单。",
+      "actions": [
+        "在 claude.ai 或 Claude 的 iOS/Android 应用里找 Duet 的等候名单；据报道目前仅限美国的 Pro 和 Max 订阅用户",
+        "先看 Peter Yang 的访谈了解真实用法：https://youtu.be/0mBU9pch-SI"
+      ],
+      "deep_dive": [
+        "访谈里的例子：一位开 12 家餐厅的老板，按市场、财务、会计等部门建频道，用 Duet 管整个生意。另一位摄影师让它自动找生日、婚礼客户并安排预约。",
+        "难点是“主动但不烦人”。团队做了一套测试：给 50 到 100 个任务，看 Duet 能不能挑出最重要的 5 到 10 个。下一步是让简报里的事项已经帮你做完八成。",
+        "据报道，Duet 发消息、付款、签文件、删资料前会先问你。Anthropic 自己也提醒，它可能漏掉事情或误判紧急程度。目前没有公布正式上线时间和价格。"
+      ],
+      "signals": "Peter Yang 两条采访推文，互动不高（34 赞、17 赞）",
+      "links": [
+        {
+          "label": "采访：如何做到主动不烦人",
+          "url": "https://x.com/petergyang/status/2134774625234206851"
+        },
+        {
+          "label": "采访：小企业主怎么用",
+          "url": "https://x.com/petergyang/status/2134816154845904897"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [],
+  "skipped": [
+    {
+      "name": "Goodbye, Anthropic（HN 1465 分）",
+      "reason": "是个人离开 Anthropic 的争议和吐槽，不是产品。"
+    },
+    {
+      "name": "Gemini 聊天标题实时泄露（HN 795 分）",
+      "reason": "是隐私漏洞讨论，没有可用的新东西。"
+    },
+    {
+      "name": "EY：AI 价值丢在工作没重新设计的地方（HN 289 分）",
+      "reason": "属于研究报告和观点，没有可上手的产品。"
+    },
+    {
+      "name": "OpenAI 内部模型目标漂移（HN 376 分）",
+      "reason": "属于安全话题，按规则排除。"
+    },
+    {
+      "name": "xlwings 做了 13 年的 Excel VBA 替代品（HN 146 分）",
+      "reason": "和 Excel 相关，但来源看不出和 AI 的关系。"
+    }
+  ]
+}

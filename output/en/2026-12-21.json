@@ -1,0 +1,81 @@
+{
+  "headline": "A quiet day, two office tools",
+  "summary": "No big launches. Zara Zhang built Pomelo, which makes your docs look nicer, and small business owners are using Claude Duet to run their shops.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Pomelo: turn ugly docs into nice ones in one click",
+      "what": "Pomelo is an AI design tool from Zara Zhang's team. The examples on its site include company websites, personal portfolios, slide decks, event invites, greeting cards and more. According to her tweet, you throw in a landing page, PDF, client deck or poster that looks ugly or has that \"AI feel,\" and it redoes it so it looks good. How exactly it does the redo isn't clearly explained officially.",
+      "meaning": "It gives you one more \"make it pretty\" option when you're putting together presentations and materials. But right now there's only a demo video, and nobody outside the team has verified how well it works.",
+      "actions": [
+        "Open https://www.pomelo.app and check out the sample work on the homepage (Boards) to see if the style fits your taste",
+        "Try it for free on an old, unimportant PPT or PDF first, then decide whether to use it on anything real"
+      ],
+      "deep_dive": [
+        "Unlike Claude Code or codex that you probably use a lot, this one is all about \"visual polish,\" not writing code or content.",
+        "One Chinese-language article says its website generation flow goes like this: pick at least two reference images, tick which colors, layouts and fonts you want to borrow, then generate. That's just one source, and it's from an earlier description, so the current version may be different.",
+        "I couldn't find anything on the free quota, whether it handles Chinese typesetting, or whether you can import an existing PPT. Check those yourself before you use it."
+      ],
+      "signals": "Zara Zhang's demo tweet: 80 likes · no third-party tests yet",
+      "links": [
+        {
+          "label": "Pomelo demo tweet",
+          "url": "https://x.com/zarazhangrui/status/2134708132962283929"
+        },
+        {
+          "label": "Tweet about the free trial",
+          "url": "https://x.com/zarazhangrui/status/2134708342622961925"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Claude Duet: small business owners use it as a management assistant",
+      "what": "Claude Duet is Anthropic's personal AI assistant (an agent, meaning an AI that can do things on its own). It was announced in October 2026 as a research preview (early trial). Every morning it gives you a briefing, keeps an eye on what's happening across your apps, and only picks out the few things that matter most. The lead on the project says he gets 400 notifications a day, and Duet only tells him the 4-5 that are most urgent.",
+      "meaning": "AI is going from \"you ask, it answers\" to \"it nudges you on its own.\" If you want it for yourself, you'll need to get on the waitlist first.",
+      "actions": [
+        "Look for the Duet waitlist on claude.ai or in the Claude iOS/Android app. Reportedly it's only for Pro and Max subscribers in the US right now",
+        "Watch Peter Yang's interview first to see how people really use it: https://youtu.be/0mBU9pch-SI"
+      ],
+      "deep_dive": [
+        "Examples from the interview: an owner of 12 restaurants set up channels by department like market, finance and accounting, and uses Duet to run the whole business. A photographer has it automatically find birthday and wedding clients and book appointments.",
+        "The hard part is being \"proactive without being annoying.\" The team built a test: give it 50 to 100 tasks and see if Duet can pick out the 5 to 10 most important ones. The next step is to have the items in the briefing already 80% done for you.",
+        "Reportedly, Duet asks you first before sending messages, making payments, signing documents or deleting data. Anthropic itself also warns that it may miss things or misjudge how urgent something is. There's no official launch date or pricing yet."
+      ],
+      "signals": "Two interview tweets from Peter Yang, not much engagement (34 likes, 17 likes)",
+      "links": [
+        {
+          "label": "Interview: how to be proactive without being annoying",
+          "url": "https://x.com/petergyang/status/2134774625234206851"
+        },
+        {
+          "label": "Interview: how small business owners use it",
+          "url": "https://x.com/petergyang/status/2134816154845904897"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [],
+  "skipped": [
+    {
+      "name": "Goodbye, Anthropic (HN 1465 points)",
+      "reason": "It's one person's drama and rant about leaving Anthropic, not a product."
+    },
+    {
+      "name": "Gemini chat titles leaking in real time (HN 795 points)",
+      "reason": "It's a privacy bug discussion, nothing new you can actually use."
+    },
+    {
+      "name": "EY: AI value gets lost where work wasn't redesigned (HN 289 points)",
+      "reason": "It's a research report and opinion piece, no product to try."
+    },
+    {
+      "name": "OpenAI internal model goal drift (HN 376 points)",
+      "reason": "It's a safety topic, so it's excluded by the rules."
+    },
+    {
+      "name": "xlwings, a 13-year-old Excel VBA replacement (HN 146 points)",
+      "reason": "It's Excel-related, but the source doesn't show any link to AI."
+    }
+  ]
+}
