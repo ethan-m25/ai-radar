@@ -1,0 +1,65 @@
+{
+  "headline": "Claude 5.6 上线：更强，但更爱说不",
+  "summary": "Anthropic 发布 Opus 5.6 和 Sonnet 5.6，价格不变，假期用量加码。",
+  "items": [
+    {
+      "tier": "crit",
+      "title": "Claude Opus 5.6 和 Sonnet 5.6 发布",
+      "what": "Anthropic 给 Claude 出的两个新版模型。Opus 5.6 是能力更强的一款，主攻复杂编程、深度分析、看图表和做可交互页面；Sonnet 5.6 是更省钱的日常款，用于写报告、审文件、修 bug。按量付费单价与上一代相同。",
+      "meaning": "做长报告、核对材料、vibe coding 都值得换新版试试。对你这种订阅用户，眼下还赶上限时加量。",
+      "actions": [
+        "在 Claude Code 里输入 /model，选 Opus 5.6 做难活，日常小修用 Sonnet 5.6。claude.ai 付费版两款都能用，免费版默认是 Sonnet 5.6。",
+        "限时最多 2 倍用量，到北京时间 1月4日早8点。Pro、Max、Ultra、Team 等合资格套餐自动生效，账号须在发布当天的截止时间前注册。"
+      ],
+      "deep_dive": [
+        "官方例子：Sonnet 5.6 审 540 页公司文件，找出 94% 的预埋错误，上一代是 65%。这是厂商自测，重要数字仍要复核。",
+        "Sonnet 单价是 Opus 的一半。但官方提示：新 Sonnet 在 Claude Code 里默认档会多调用工具，花费约高 10%，想省就调低 effort（思考力度）。",
+        "安全限制偏严：网络安全、生物、密码学等话题可能被拦，通常转给旧模型回答。官方承认起初会误伤一些无关请求。"
+      ],
+      "signals": "HN 发布帖 1201 分、1299 条评论 · Artificial Analysis 智能指数第一（65 分）· Simon Willison 称像是大升级",
+      "links": [
+        {
+          "label": "Anthropic 官方新闻",
+          "url": "https://www.anthropic.com/news"
+        },
+        {
+          "label": "红笔改幻灯片演示",
+          "url": "https://x.com/claudeai/status/2135145212263690320"
+        },
+        {
+          "label": "Claude Code 用量翻倍",
+          "url": "https://x.com/bcherny/status/2135104183485501802"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Pomelo 文档美化",
+      "update": "作者 Zara Zhang 发了使用技巧：别贴 AI 写的长提示词。还提出免费帮留言者改网站。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "OpenAI Voyager",
+      "reason": "让企业和研究者提前用下一代能力的项目，你现在用不上。"
+    },
+    {
+      "name": "Google Antigravity 手机版",
+      "reason": "HN 496 分，但来源只有标题，而且偏开发者。"
+    },
+    {
+      "name": "Pi Roam",
+      "reason": "HN 850 分，但来源只有标题，说不清它是干什么的。"
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "reason": "HN 674 分，又一个模型发布，来源没有细节。"
+    },
+    {
+      "name": "GPT-6.2 Cyber",
+      "reason": "专做网络安全的模型，和办公无关。"
+    }
+  ]
+}

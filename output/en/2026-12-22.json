@@ -1,0 +1,65 @@
+{
+  "headline": "Claude 5.6 is here: stronger, but says no more often",
+  "summary": "Anthropic dropped Opus 5.6 and Sonnet 5.6. Same price, plus extra usage over the holidays.",
+  "items": [
+    {
+      "tier": "crit",
+      "title": "Claude Opus 5.6 and Sonnet 5.6 are out",
+      "what": "Two new versions of Claude from Anthropic. Opus 5.6 is the more powerful one, built mainly for tough coding, deep analysis, reading charts and making interactive pages. Sonnet 5.6 is the cheaper everyday one, for writing reports, reviewing files and fixing bugs. Pay-as-you-go prices are the same as the last generation.",
+      "meaning": "If you're doing long reports, checking materials or vibe coding, the new versions are worth a try. And as a subscriber, you also get extra usage for a limited time right now.",
+      "actions": [
+        "In Claude Code, type /model and pick Opus 5.6 for the hard stuff, and use Sonnet 5.6 for small everyday fixes. Paid claude.ai plans get both, and the free plan defaults to Sonnet 5.6.",
+        "For a limited time you get up to 2x usage, until 8am Beijing time on January 4. It kicks in automatically on eligible plans like Pro, Max, Ultra and Team, as long as your account was signed up before the cutoff on launch day."
+      ],
+      "deep_dive": [
+        "Official example: Sonnet 5.6 reviewed 540 pages of company files and caught 94% of the errors planted in them, while the last generation caught 65%. That's the company's own test, so still double-check important numbers.",
+        "Sonnet costs half as much per unit as Opus. But Anthropic warns that on the default setting in Claude Code, the new Sonnet makes more tool calls and costs about 10% more. To save money, turn down the effort (how hard it thinks).",
+        "The safety limits are pretty strict: topics like cybersecurity, biology and cryptography might get blocked, and usually an older model answers instead. Anthropic admits it'll wrongly catch some harmless requests at first."
+      ],
+      "signals": "HN launch post: 1201 points, 1299 comments · #1 on the Artificial Analysis Intelligence Index (65) · Simon Willison says it looks like a big upgrade",
+      "links": [
+        {
+          "label": "Anthropic official news",
+          "url": "https://www.anthropic.com/news"
+        },
+        {
+          "label": "Demo: red-pen slide edits",
+          "url": "https://x.com/claudeai/status/2135145212263690320"
+        },
+        {
+          "label": "Double usage in Claude Code",
+          "url": "https://x.com/bcherny/status/2135104183485501802"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Pomelo doc beautifier",
+      "update": "The maker, Zara Zhang, shared a usage tip: don't paste in long AI-written prompts. They also offered to redo websites for free for people who leave a comment."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "OpenAI Voyager",
+      "reason": "A program that lets companies and researchers use next-gen abilities early. Not something you need right now."
+    },
+    {
+      "name": "Google Antigravity mobile app",
+      "reason": "496 points on HN, but the source is just a headline, and it's more for developers."
+    },
+    {
+      "name": "Pi Roam",
+      "reason": "850 points on HN, but the source is just a headline, so it's unclear what it even does."
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "reason": "674 points on HN. Yet another model launch, and the source has no details."
+    },
+    {
+      "name": "GPT-6.2 Cyber",
+      "reason": "A model just for cybersecurity, nothing to do with office work."
+    }
+  ]
+}
