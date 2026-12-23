@@ -1,0 +1,61 @@
+{
+  "headline": "淡日子：先把假期额度用起来",
+  "summary": "Claude 推出 3D Builds 测试版，能做可查看的 3D 实物设计；大新闻不多。",
+  "items": [
+    {
+      "tier": "fyi",
+      "title": "Claude 能做 3D 实物设计了",
+      "what": "Claude 的新功能 3D Builds（beta 测试版）：你用文字、照片、草图或 CAD（工程制图）文件描述想做的东西，它生成 3D 模型，再靠聊天修改。能导出 3D 打印文件，还给零件清单和组装步骤。官方例子有挂墙 LED 展示盒、带齿轮的飞马玩具。",
+      "meaning": "不会建模软件，也能试着设计实物了。你如果想做桌面摆件、收纳架或小礼物，可以一试；工作上基本用不到。",
+      "actions": [
+        "用 Pro、Max 或 Ultra 账号，在网页、桌面版或手机 App 的聊天里说：“用 3D Builds 帮我设计一个手机支架，桌上用”。",
+        "也可以在侧边栏打开 Your library 或 Artifacts，点 +，选 3D Builds。"
+      ],
+      "deep_dive": [
+        "没有 3D 打印机也能玩：它可以出打印模板，用别的材料手工做。有打印机就导出 STL 或 3MF 文件。",
+        "它自带受力测试，估计哪里容易弯或断，但只是粗略估计。要承重或关系安全的东西，必须实物再测。",
+        "会占用套餐的用量额度，官方称每个设计比普通聊天耗得多，具体多多少没看到数字。"
+      ],
+      "signals": "@claudeai 官宣 220 赞 · 14 转发（热度一般）",
+      "links": [
+        {
+          "label": "3D Builds 入口",
+          "url": "https://t.co/Wk4ItJgoO3"
+        },
+        {
+          "label": "官方发布推文",
+          "url": "https://x.com/claudeai/status/2135497814029594905"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Claude Opus 5.6 和 Sonnet 5.6",
+      "update": "Simon Willison 提到，订阅用户假期有 2 倍用量和一次免费重置，记得用。另有 HN 帖抱怨 Claude 总让事情停下（410 分），来源只有标题，原因不明。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "ChatGPT 金融服务版更新",
+      "reason": "加了财务数据和公司筛选工具，面向金融行业，和薪酬工作关系不大。"
+    },
+    {
+      "name": "Mistral Discovery（HN 1514 分）",
+      "reason": "很热，但是给科学家做研究用的。"
+    },
+    {
+      "name": "Google：Gemini 重回第一梯队（HN 442 分）",
+      "reason": "来源只有标题，看不出你能用上什么新东西。"
+    },
+    {
+      "name": "Cloudflare 页面删掉不拿你数据训练的说法（HN 585 分）",
+      "reason": "属于数据政策争议，按规则排除。"
+    },
+    {
+      "name": "Google Labs Tabletop 升级",
+      "reason": "群聊做计划的小工具，新增重复任务等小功能，还要排队等候。"
+    }
+  ]
+}

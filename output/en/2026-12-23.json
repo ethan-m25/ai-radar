@@ -1,0 +1,61 @@
+{
+  "headline": "Slow day: go use your holiday quota first",
+  "summary": "Claude launched 3D Builds in beta, which makes 3D designs of physical objects you can look at. Not much big news otherwise.",
+  "items": [
+    {
+      "tier": "fyi",
+      "title": "Claude can now design 3D physical stuff",
+      "what": "Claude's new feature, 3D Builds (beta): you describe what you want to make with text, photos, sketches or CAD (engineering drawing) files, it builds a 3D model, and you tweak it by chatting. It can export files for 3D printing, and gives you a parts list and assembly steps. Official examples include a wall-mounted LED display case and a Pegasus toy with gears.",
+      "meaning": "You can try designing real objects even if you don't know any modeling software. If you want to make a desk ornament, a storage rack or a small gift, give it a go. You basically won't need it for work.",
+      "actions": [
+        "With a Pro, Max or Ultra account, say this in a chat on the web, desktop or phone app: \"Use 3D Builds to help me design a phone stand for my desk.\"",
+        "Or open Your library or Artifacts in the sidebar, hit +, and pick 3D Builds."
+      ],
+      "deep_dive": [
+        "You can play with it even without a 3D printer: it can make printable templates so you can build it by hand from other materials. If you do have a printer, export an STL or 3MF file.",
+        "It has its own stress test that guesses where things might bend or break, but it's only a rough estimate. For anything that bears weight or matters for safety, test the real thing.",
+        "It eats into your plan's usage limit. The company says each design uses a lot more than a normal chat, but I didn't see a number for how much."
+      ],
+      "signals": "@claudeai announcement: 220 likes · 14 reposts (so-so buzz)",
+      "links": [
+        {
+          "label": "Try 3D Builds",
+          "url": "https://t.co/Wk4ItJgoO3"
+        },
+        {
+          "label": "Official launch post",
+          "url": "https://x.com/claudeai/status/2135497814029594905"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Claude Opus 5.6 and Sonnet 5.6",
+      "update": "Simon Willison mentioned that subscribers get 2x usage over the holidays plus one free reset, so remember to use them. There's also an HN post complaining that Claude keeps bringing things to a halt (410 points). The source is just a headline, so it's unclear why."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "ChatGPT for financial services update",
+      "reason": "Added financial data and company screening tools. It's aimed at the finance industry and doesn't have much to do with compensation work."
+    },
+    {
+      "name": "Mistral Discovery (1514 points on HN)",
+      "reason": "Super hot, but it's for scientists doing research."
+    },
+    {
+      "name": "Google: Gemini is back in the top tier (442 points on HN)",
+      "reason": "The source is just a headline, so there's no telling what new thing you'd actually get to use."
+    },
+    {
+      "name": "Cloudflare page drops the line saying it won't train on your data (585 points on HN)",
+      "reason": "It's a data policy controversy, so it's excluded by the rules."
+    },
+    {
+      "name": "Google Labs Tabletop upgrade",
+      "reason": "A little tool for making plans in group chats. It added small things like recurring tasks, and there's still a waitlist."
+    }
+  ]
+}
