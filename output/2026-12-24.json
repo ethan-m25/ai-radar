@@ -1,0 +1,83 @@
+{
+  "headline": "节前清淡：Codex 会做声音了",
+  "summary": "Codex 可以生成声音，能给动画和视频配音效；Claude 手机小组件能按你描述的风格定制。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Codex 现在能生成声音了",
+      "what": "OpenAI 升级了 ChatGPT 和 Codex 的声音生成：你用文字描述，它就做出音效、环境声、纯音乐或合成语音（立体声），还能把几层声音叠在一起、指定各自何时开始。适合给动画、游戏、播客和视频配音配乐。",
+      "meaning": "你 vibe-code 的小游戏或视频，现在可以在同一个工具里配上声音，不必另找音效素材。",
+      "actions": [
+        "用付费版 ChatGPT（Go 及以上）的网页版或桌面版，打开 Codex 或 ChatGPT 的 Work 模式（处理复杂任务的模式），直接描述要什么声音",
+        "可以这样输入：给我的游戏做一个按钮点击声，短、清脆、像气泡破掉；不满意就用大白话让它改"
+      ],
+      "deep_dive": [
+        "Anthropic 的 Thariq 建议给 Codex 一段录音当参考，但 OpenAI 帮助中心写明：声音生成只接受文字，不支持用音频做参考。以官方说明为准。",
+        "音乐只有纯器乐，不能做带歌词的歌，也不能模仿特定歌手；语音是合成声音，不支持克隆真人嗓音。",
+        "免费版和手机 App 目前用不了。生成会占用额度，单次消耗多少没查到；拿去商用前请先看 OpenAI 的条款。"
+      ],
+      "signals": "Thibault Sottiaux（OpenAI）帖子 9121 赞 · Thariq 转发推荐 791 赞",
+      "links": [
+        {
+          "label": "Thibault Sottiaux 的发布帖",
+          "url": "https://x.com/thsottiaux/status/2135894450614550969"
+        },
+        {
+          "label": "Thariq 的用法提示",
+          "url": "https://x.com/trq212/status/2135902019483480122"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Claude 手机小组件能定制风格了",
+      "what": "Claude 手机小组件（widget，桌面上的小卡片）是你用一句话描述、Claude 帮你做出来的，比如下次会议的笔记或比分牌。这次更新：可让 Opus 5.6 按你要的风格做外观，可改城市、°F/°C 等设置；iPhone 还能放到锁屏、控制中心或操作按钮（机身侧面的快捷键）。",
+      "meaning": "不写代码就能做自己的手机小工具。如果你有付费版 Claude，这个值得花几分钟玩一下。",
+      "actions": [
+        "把 Claude App 更新到最新版，在聊天里输入：帮我做一个主屏幕小组件，显示今天的待办，风格要极简深色",
+        "iPhone 上想放锁屏或操作按钮：做好后在系统的锁屏编辑或操作按钮设置里添加；没有对应版本就让 Claude 补一个"
+      ],
+      "deep_dive": [
+        "功能仍是测试版（beta），面向 Pro、Max 等付费套餐；需要 iOS 26.4 或 Android 12 以上，第一次不一定做对。",
+        "每次让它做或改小组件都算用量；接了你的应用或网站的组件，关掉 Claude 后也会调用它取数据。",
+        "锁屏、控制中心和操作按钮只限 iPhone/iPad。若要连公司邮箱或日历，先确认公司是否允许。"
+      ],
+      "signals": "@claudeai 官方帖 6736 赞 · 316 转发",
+      "links": [
+        {
+          "label": "Claude 官方帖",
+          "url": "https://x.com/claudeai/status/2135828725987987575"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 3,
+      "name": "Claude Opus 5.6 和 Sonnet 5.6",
+      "update": "提醒：Simon Willison 写到，订阅用户假期有 2 倍用量上限和一次免费额度重置。想试大任务，趁现在。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Boris Cherny：我们正进入软件奇点（HN 756 分）",
+      "reason": "很热，但主要是观点文章。他的一条实用建议值得记：大胆让 Claude 做你觉得太难的事。"
+    },
+    {
+      "name": "Neutrino-2（HN 427 分）",
+      "reason": "260 亿参数的推理模型压到 4.8 GB。适合爱在自己电脑上跑模型的人，对办公暂时没用。"
+    },
+    {
+      "name": "Sam Altman：AI 需要联邦政府关注（3.9 万赞）",
+      "reason": "属于政策和安全话题，按规则排除。"
+    },
+    {
+      "name": "Thinking Machines 的 Inkling 交互模型（HN 107 分）",
+      "reason": "来源只有标题，看不出能拿来做什么。"
+    },
+    {
+      "name": "黄仁勋称 Nvidia 要做前沿模型公司",
+      "reason": "只是表态，还没有能用的产品。"
+    }
+  ]
+}

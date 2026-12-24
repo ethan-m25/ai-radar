@@ -1,0 +1,83 @@
+{
+  "headline": "Quiet pre-holiday news: Codex can make sounds now",
+  "summary": "Codex can generate audio, so you can add sound effects to your animations and videos. Claude's phone widgets can be styled however you describe.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Codex can make sounds now",
+      "what": "OpenAI upgraded sound generation in ChatGPT and Codex. You describe what you want in text, and it makes sound effects, ambient noise, instrumental music or synthetic speech (in stereo). It can also stack several layers of sound and set when each one starts. Good for scoring and adding audio to animations, games, podcasts and videos.",
+      "meaning": "That little game or video you vibe-coded can now get sound in the same tool, no need to go hunting for sound effects elsewhere.",
+      "actions": [
+        "On paid ChatGPT (Go or higher), on web or desktop, open Codex or ChatGPT's Work mode (the mode for complex tasks) and just describe the sound you want",
+        "You could type something like: Make a button click sound for my game, short and crisp, like a bubble popping. If you don't like it, just tell it what to change in plain words"
+      ],
+      "deep_dive": [
+        "Thariq from Anthropic suggests giving Codex a recording as a reference, but OpenAI's help center clearly says sound generation only takes text and doesn't support audio as a reference. Go with the official docs.",
+        "Music is instrumental only. It can't make songs with lyrics or imitate specific singers. The speech is a synthetic voice, and cloning real people's voices isn't supported.",
+        "It's not available on the free plan or the phone app for now. Generating uses up your quota, though I couldn't find how much each one costs. Check OpenAI's terms before using it commercially."
+      ],
+      "signals": "Thibault Sottiaux (OpenAI) post, 9121 likes · Thariq's repost recommending it, 791 likes",
+      "links": [
+        {
+          "label": "Thibault Sottiaux's launch post",
+          "url": "https://x.com/thsottiaux/status/2135894450614550969"
+        },
+        {
+          "label": "Thariq's usage tip",
+          "url": "https://x.com/trq212/status/2135902019483480122"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "You can now style Claude's phone widgets",
+      "what": "With Claude's phone widgets (little cards on your home screen), you describe what you want in one sentence and Claude builds it for you, like notes for your next meeting or a scoreboard. What's new: you can have Opus 5.6 design the look in whatever style you like, and change settings like city or °F/°C. On iPhone, you can also put them on the lock screen, Control Center or the Action button (the shortcut button on the side).",
+      "meaning": "You can make your own little phone tools without writing code. If you've got paid Claude, it's worth a few minutes of playing around.",
+      "actions": [
+        "Update the Claude app to the latest version, then type in chat: Make me a home screen widget that shows today's to-dos, in a minimal dark style",
+        "Want it on your iPhone lock screen or Action button? Once it's made, add it through the system's lock screen editor or Action button settings. If there's no version that fits, ask Claude to make one"
+      ],
+      "deep_dive": [
+        "The feature is still in beta, for Pro, Max and other paid plans. You need iOS 26.4 or Android 12 or newer, and it might not get it right the first time.",
+        "Every time you have it make or change a widget, it counts toward your usage. Widgets connected to your apps or websites will still call them to fetch data even after you close Claude.",
+        "Lock screen, Control Center and Action button are iPhone/iPad only. If you want to connect your work email or calendar, check that your company allows it first."
+      ],
+      "signals": "@claudeai official post, 6736 likes · 316 reposts",
+      "links": [
+        {
+          "label": "Claude's official post",
+          "url": "https://x.com/claudeai/status/2135828725987987575"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 3,
+      "name": "Claude Opus 5.6 and Sonnet 5.6",
+      "update": "Reminder: Simon Willison wrote that subscribers get 2x usage limits over the holidays and one free limit reset. If you want to try a big task, now's the time."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Boris Cherny: We're entering the software singularity (HN 756 points)",
+      "reason": "Super hot, but mostly an opinion piece. One practical tip worth remembering: be bold and ask Claude to do things you think are too hard."
+    },
+    {
+      "name": "Neutrino-2 (HN 427 points)",
+      "reason": "A 26-billion-parameter reasoning model squeezed down to 4.8 GB. Great for people who like running models on their own computer, not much use for office work yet."
+    },
+    {
+      "name": "Sam Altman: AI needs federal government attention (39K likes)",
+      "reason": "It's a policy and safety topic, so it's excluded by the rules."
+    },
+    {
+      "name": "Thinking Machines' Inkling interaction model (HN 107 points)",
+      "reason": "The source only has a headline, so there's no telling what you could do with it."
+    },
+    {
+      "name": "Jensen Huang says Nvidia wants to be a frontier model company",
+      "reason": "Just a statement for now, no product you can actually use."
+    }
+  ]
+}
