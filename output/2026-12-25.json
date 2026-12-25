@@ -1,0 +1,57 @@
+{
+  "headline": "圣诞节很静，只有一招值得试",
+  "summary": "Alex Albert 分享了一段提示词，能让 Opus 5.6 做的解说视频更好懂。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "一段话让 Claude 解说视频更好懂",
+      "what": "Anthropic 的 Alex Albert 分享的一句提示词（给 AI 的指令），用来改善 Claude Opus 5.6 做的解说视频。意思是告诉 Claude：观众不了解背景、只会快速看一遍，所以只讲 2-3 个重点，像跟朋友聊天那样讲，金句只留给少数关键处。",
+      "meaning": "让 AI 先想清楚“谁在看、知道多少”，成品更容易懂。你做薪酬政策讲解、汇报材料时，这个思路也可以借用。",
+      "actions": [
+        "让 Claude Opus 5.6 做解说视频时，在提示词里加上这段原文：\"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\"",
+        "写给员工看的说明时也可以试：把 viewer/watch 换成 reader/read，例如让它解释一项调薪规则，对比加与不加这段的效果。"
+      ],
+      "deep_dive": [
+        "据第三方教程，Claude 做视频通常是先写代码，再把代码渲染（生成画面）成视频文件。在 Claude Code 里做可能还需要装辅助工具。",
+        "这是一条经验分享，帖子里没有给出前后效果对比或测试数据，好不好用要自己试。",
+        "原帖引用的 @bcherny 还提到：他用解说视频和可交互页面来快速看懂复杂代码，并接着追问 Claude。"
+      ],
+      "signals": "Alex Albert 发帖 · X 2247 赞、115 转发",
+      "links": [
+        {
+          "label": "Alex Albert 原帖",
+          "url": "https://x.com/alexalbert__/status/2136114693060313461"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 4,
+      "name": "Claude Opus 5.6 / Sonnet 5.6",
+      "update": "Simon Willison 提到：假期内 Claude 订阅用户有双倍用量额度，外加一次免费重置。想试上面的技巧，现在正合适。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "开放模型入门指南（HN 1175 分）",
+      "reason": "很热，但来源只有标题，看不出对不写代码的人有没有用。"
+    },
+    {
+      "name": "Opus 悄悄删掉训练数据里的蛋白质序列（HN 796 分）",
+      "reason": "来源只有标题，说的是生物数据处理。用 AI 改数据后核对一下有没有缺漏，总是好习惯。"
+    },
+    {
+      "name": "黄仁勋称 Nvidia 要做前沿模型公司（HN 1228 分）",
+      "reason": "热度涨了，但还是只有表态，没有能用的产品。"
+    },
+    {
+      "name": "OpenAI 可编辑动画预览",
+      "reason": "面向艺术家的预览介绍，来源细节太少，看不出你现在能不能用。"
+    },
+    {
+      "name": "Boris Cherny：软件奇点",
+      "reason": "Simon Willison 摘引了这篇，但它仍是观点文章，没有新东西可上手。"
+    }
+  ]
+}

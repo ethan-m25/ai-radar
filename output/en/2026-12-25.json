@@ -1,0 +1,57 @@
+{
+  "headline": "Quiet Christmas, just one trick worth trying",
+  "summary": "Alex Albert shared a prompt that can make Opus 5.6's explainer videos easier to follow.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "One paragraph that makes Claude's explainer videos easier to get",
+      "what": "A prompt (an instruction you give the AI) shared by Alex Albert from Anthropic, meant to improve the explainer videos Claude Opus 5.6 makes. The idea is to tell Claude: the viewer has no background and will only watch once, quickly, so stick to 2-3 key points, explain them like you're chatting with a friend, and save the punchy lines for just a few big spots.",
+      "meaning": "If you get the AI to first think about who's watching and what they already know, what it makes is easier to follow. You can borrow this idea when you're explaining pay policy or putting together report materials.",
+      "actions": [
+        "When you ask Claude Opus 5.6 to make an explainer video, add this exact text to your prompt: \"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\"",
+        "You can also try it on written explanations for employees: swap viewer/watch for reader/read, have it explain a pay adjustment rule, for example, and compare the results with and without this paragraph."
+      ],
+      "deep_dive": [
+        "According to third-party tutorials, Claude usually makes a video by writing code first, then rendering that code (generating the visuals) into a video file. If you do this in Claude Code, you might need to install some helper tools too.",
+        "This is just someone sharing a tip. The post doesn't show any before-and-after comparison or test numbers, so you'll have to try it yourself to see if it works.",
+        "@bcherny, quoted in the original post, also mentioned using explainer videos and interactive pages to quickly make sense of complex code, then asking Claude follow-up questions."
+      ],
+      "signals": "Posted by Alex Albert · 2247 likes, 115 reposts on X",
+      "links": [
+        {
+          "label": "Alex Albert's original post",
+          "url": "https://x.com/alexalbert__/status/2136114693060313461"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 4,
+      "name": "Claude Opus 5.6 / Sonnet 5.6",
+      "update": "Simon Willison mentioned that Claude subscribers get double usage limits over the holidays, plus one free reset. Good time to try the trick above."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Beginner's guide to open models (1175 points on HN)",
+      "reason": "It's hot, but the source only has a title, so I can't tell if it's any use to people who don't code."
+    },
+    {
+      "name": "Opus quietly removed protein sequences from training data (796 points on HN)",
+      "reason": "The source only has a title, and it's about processing biology data. It's always a good habit to check nothing's gone missing after AI edits your data."
+    },
+    {
+      "name": "Jensen Huang says Nvidia will be a frontier model company (1228 points on HN)",
+      "reason": "It's getting more buzz, but it's still just talk, with no product you can use."
+    },
+    {
+      "name": "OpenAI editable animation preview",
+      "reason": "It's a preview intro aimed at artists, and the source is too thin on details to tell if you can use it now."
+    },
+    {
+      "name": "Boris Cherny: the software singularity",
+      "reason": "Simon Willison quoted from it, but it's still an opinion piece with nothing new to try."
+    }
+  ]
+}
