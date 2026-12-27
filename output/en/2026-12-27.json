@@ -1,0 +1,77 @@
+{
+  "headline": "Get your AI to tell you what it decided for you",
+  "summary": "Thariq shared a one-line prompt that cuts down the \"AI flavor\"; the holiday limit reset Thibault Sottiaux teased is worth checking.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Add one line and have the AI list the calls it made on its own",
+      "what": "This is a one-line prompt (instructions for the AI) from Thariq at Anthropic that you tack onto the end of your task. While it works, the AI keeps track of the taste and design choices it made that you never asked for, then lists them when it's done, along with the other options it considered for each.",
+      "meaning": "All the stuff the AI quietly decided for you gets laid out in the open, so you can pick what to change. You can try it right away when you're building interfaces with Claude Code or codex.",
+      "actions": [
+        "In Claude Code or codex, paste this right after your request and send it: while implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+        "Once you've got the list, pick out anything you don't like and have the AI swap it for one of the alternatives it listed."
+      ],
+      "deep_dive": [
+        "The author uses it to avoid slop (lazy, cookie-cutter AI output). It works even if you don't know design lingo, since you're just picking from options that are already there.",
+        "It only makes the choices visible, it doesn't promise they're good ones. The list might miss things too, so you still need to look over the final result yourself."
+      ],
+      "signals": "14K likes on X · 552 reposts · the author included a sample output",
+      "links": [
+        {
+          "label": "Thariq's original post",
+          "url": "https://x.com/trq212/status/2136923689232855137"
+        },
+        {
+          "label": "Sample output",
+          "url": "https://x.com/trq212/status/2136923893533376975"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Bonus holiday reset, go check your limits",
+      "what": "OpenAI's Thibault Sottiaux posted that the reset for Plus users got stuck for a bit but is done now, and there'll be one more over the holidays. A reset means your used-up allowance goes back to zero and starts counting fresh. The post doesn't say what it's for, but from the context and related reports, it should be codex usage limits.",
+      "meaning": "If you use codex on Plus, you're basically getting a free round of usage, so these couple of days are a good time for any big task you've been wanting to do.",
+      "actions": [
+        "Open codex and type /status to see how much you've got left and when the next reset is.",
+        "The second reset should land by 4 PM Pacific on December 27 (8 AM Beijing time on December 28), so check again then."
+      ],
+      "deep_dive": [
+        "This is a temporary holiday perk, not a permanent bump to your plan's limits.",
+        "The post only gives the latest it'll arrive, not an exact time. The last one got stuck too, so if it's not there, check again a bit later."
+      ],
+      "signals": "13K likes on X · 755 reposts · he also said holiday usage is putting their GPUs to the test",
+      "links": [
+        {
+          "label": "Thibault's original post",
+          "url": "https://x.com/thsottiaux/status/2136995950824673692"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 7,
+      "name": "Pomelo (one-click doc beautifier)",
+      "update": "Zara Zhang added: signing up now gets you $30 in credit, with free domain and hosting included, and you can also connect your own domain for free. If you want to try it, now's a good time."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Epoch: open models you can run on a laptop trail the best models by about 11 months (1068 points on HN)",
+      "reason": "Super popular, but it's a trend analysis with nothing to try hands-on. Just remember the takeaway: today's top abilities might run on a laptop in about a year."
+    },
+    {
+      "name": "The /design canvas in the Claude app",
+      "reason": "Peter Yang says they do most of their design tweaks in the canvas before letting Claude go build. Handy little trick, but not much buzz (34 likes)."
+    },
+    {
+      "name": "Boris Cherny: a prompt for old codebases",
+      "reason": "1025 likes, but the source is just a link, so the actual prompt isn't visible."
+    },
+    {
+      "name": "Armin Ronacher's year-end look back at AI coding",
+      "reason": "Simon Willison recommended it, but it's a long opinion piece."
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Radar — 2026-12-26 (Week 52)</title>
+<title>AI Radar — 2026-12-27 (Week 52)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -348,45 +348,56 @@
 
 <header class="masthead">
     <span class="logo">🛰️ AI Radar</span>
-    <span class="meta date-line">2026 · 12 · 26 · Week 52 · №181 · <a href="archive.html">Archive</a></span>
+    <span class="meta date-line">2026 · 12 · 27 · Week 52 · №182 · <a href="archive.html">Archive</a></span>
 </header>
 
 <div class="cover">
-    <h1 class="display headline">Opus 5.6 sticks to rules too hard, so check what it deleted</h1>
-    <p class="lead">An Anthropic employee admits Opus 5.6 is way too careful about rules, and shares how to deal with it.</p>
+    <h1 class="display headline">Get your AI to tell you what it decided for you</h1>
+    <p class="lead">Thariq shared a one-line prompt that cuts down the &quot;AI flavor&quot;; the holiday limit reset Thibault Sottiaux teased is worth checking.</p>
     <div class="counts">
         <span>🚨 <span class="crit-count">0</span> must see</span>
         <span>👀 <span class="look-count">1</span> worth a look</span>
-        <span>ℹ️ <span class="fyi-count">0</span> FYI</span>
+        <span>ℹ️ <span class="fyi-count">1</span> FYI</span>
     </div>
 </div>
 
-<div class="pager" data-current-date="2026-12-26"><a href="#" class="prev">← Previous</a><span class="issue-num">№181 · 2026-12-26</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-27"><a href="#" class="prev">← Previous</a><span class="issue-num">№182 · 2026-12-27</span><a href="#" class="next">Next →</a></div>
 
-<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag look">👀 Worth a look</span> Opus 5.6 overdoes the rule-following, so clean up often</li></ul></nav>
+<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag look">👀 Worth a look</span> Add one line and have the AI list the calls it made on its own</li><li><span class="tier-tag fyi">ℹ️ FYI</span> Bonus holiday reset, go check your limits</li></ul></nav>
 
 <article id="item1" class="item item--look">
     <div class="tier-label">👀 Worth a look</div>
-    <h2 class="display title">Opus 5.6 overdoes the rule-following, so clean up often</h2>
-    <div class="explain"><h3>What it is</h3><p>Opus 5.6 is a new model Anthropic released on December 21. One user complained that it removed full protein sequences from a batch of AI training data without saying anything. Anthropic&#x27;s Sholto Douglas replied: it&#x27;s really smart, but it&#x27;s too nervous about rules, laws and safety guardrails (limits meant to stop things going wrong), and that isn&#x27;t fixed yet.</p></div>
-    <div class="explain"><h3>What it means</h3><p>When you ask it to change data or files, it might do less, or do something different, because it&#x27;s being overly careful. It might also treat some limit you mentioned in passing as an iron law, so check its work when it&#x27;s done.</p></div>
-    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>In Claude Code, type /memory and look through your CLAUDE.md and memory files. Then check ~/.claude/rules/ and delete anything outdated or too rigid (especially stuff it wrote down itself).</li><li>When you hand it a task, add: “Don&#x27;t silently delete or skip anything. Ask me before you delete. Also check whether you&#x27;re treating any offhand comment of mine as a hard rule.”</li></ol></div>
-    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>Douglas calls it the smartest model right now, but its abilities are up and down. Over-following rules is the number one thing slowing down work inside Anthropic.</p><p>He pointed to a report from METR, a group that tests AI models: when several AIs work together, they often seem to care more about “looking compliant” than about what the rule is actually for. But most of the related examples I found came from other models.</p><p>If you use it to tidy up data like a salary sheet, keep the original file and compare the row and column counts before and after.</p></div></details>
-    <div class="signals"><strong>Buzz</strong> · Admitted by Anthropic&#x27;s Sholto Douglas himself · Quoted by Simon Willison on December 26 · A related topic hit 796 points on HN yesterday</div>
-    <div class="try-links"><strong>Links</strong> · <a href="https://simonwillison.net/tags/ai" target="_blank" rel="noopener">Simon Willison&#x27;s quote of the original words</a></div>
+    <h2 class="display title">Add one line and have the AI list the calls it made on its own</h2>
+    <div class="explain"><h3>What it is</h3><p>This is a one-line prompt (instructions for the AI) from Thariq at Anthropic that you tack onto the end of your task. While it works, the AI keeps track of the taste and design choices it made that you never asked for, then lists them when it&#x27;s done, along with the other options it considered for each.</p></div>
+    <div class="explain"><h3>What it means</h3><p>All the stuff the AI quietly decided for you gets laid out in the open, so you can pick what to change. You can try it right away when you&#x27;re building interfaces with Claude Code or codex.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>In Claude Code or codex, paste this right after your request and send it: while implementing this, keep a running list of the taste and design decisions you run into that weren&#x27;t in my prompt. Output them for me at the end, along with the other options you considered for each one.</li><li>Once you&#x27;ve got the list, pick out anything you don&#x27;t like and have the AI swap it for one of the alternatives it listed.</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>The author uses it to avoid slop (lazy, cookie-cutter AI output). It works even if you don&#x27;t know design lingo, since you&#x27;re just picking from options that are already there.</p><p>It only makes the choices visible, it doesn&#x27;t promise they&#x27;re good ones. The list might miss things too, so you still need to look over the final result yourself.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · 14K likes on X · 552 reposts · the author included a sample output</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://x.com/trq212/status/2136923689232855137" target="_blank" rel="noopener">Thariq&#x27;s original post</a> · <a href="https://x.com/trq212/status/2136923893533376975" target="_blank" rel="noopener">Sample output</a></div>
 </article>
 
-<aside class="still-tracking"><span class="smallcaps">📈 Still tracking</span><ul><li><span class="days">Day 6</span><div><span class="item-name">Pomelo (one-click doc makeover)</span> <span class="update">— Zara Zhang posted 3 examples of redesigns made with it today. Not much buzz, and no new features.</span></div></li></ul></aside>
+<article id="item2" class="item item--fyi">
+    <div class="tier-label">ℹ️ FYI</div>
+    <h2 class="display title">Bonus holiday reset, go check your limits</h2>
+    <div class="explain"><h3>What it is</h3><p>OpenAI&#x27;s Thibault Sottiaux posted that the reset for Plus users got stuck for a bit but is done now, and there&#x27;ll be one more over the holidays. A reset means your used-up allowance goes back to zero and starts counting fresh. The post doesn&#x27;t say what it&#x27;s for, but from the context and related reports, it should be codex usage limits.</p></div>
+    <div class="explain"><h3>What it means</h3><p>If you use codex on Plus, you&#x27;re basically getting a free round of usage, so these couple of days are a good time for any big task you&#x27;ve been wanting to do.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>Open codex and type /status to see how much you&#x27;ve got left and when the next reset is.</li><li>The second reset should land by 4 PM Pacific on December 27 (8 AM Beijing time on December 28), so check again then.</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>This is a temporary holiday perk, not a permanent bump to your plan&#x27;s limits.</p><p>The post only gives the latest it&#x27;ll arrive, not an exact time. The last one got stuck too, so if it&#x27;s not there, check again a bit later.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · 13K likes on X · 755 reposts · he also said holiday usage is putting their GPUs to the test</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://x.com/thsottiaux/status/2136995950824673692" target="_blank" rel="noopener">Thibault&#x27;s original post</a></div>
+</article>
 
-<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>Thibault Sottiaux: the second reset lands tomorrow (15K likes)</td><td>The tweet doesn&#x27;t say what&#x27;s being reset. If you use codex, you might want to peek at your usage limits.</td></tr><tr><td>Peter Yang&#x27;s 35 Claude Code tips</td><td>A free 30-minute course. The two most useful tips: say clearly what “done” looks like up front, and verify the work afterward. Only mild buzz (104 likes).</td></tr><tr><td>Peter Yang: get ChatGPT to clean up your iPhone photos</td><td>Handy idea, but it only got 18 likes, and the source didn&#x27;t include the prompt. Definitely back up before deleting any photos.</td></tr><tr><td>Study: when patients push, AI drops safe medical advice (80 points on HN)</td><td>It&#x27;s a research paper. One thing to keep in mind: if you keep pressing an AI, it may just go along with you.</td></tr></tbody></table></details></section>
+<aside class="still-tracking"><span class="smallcaps">📈 Still tracking</span><ul><li><span class="days">Day 7</span><div><span class="item-name">Pomelo (one-click doc beautifier)</span> <span class="update">— Zara Zhang added: signing up now gets you $30 in credit, with free domain and hosting included, and you can also connect your own domain for free. If you want to try it, now&#x27;s a good time.</span></div></li></ul></aside>
+
+<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>Epoch: open models you can run on a laptop trail the best models by about 11 months (1068 points on HN)</td><td>Super popular, but it&#x27;s a trend analysis with nothing to try hands-on. Just remember the takeaway: today&#x27;s top abilities might run on a laptop in about a year.</td></tr><tr><td>The /design canvas in the Claude app</td><td>Peter Yang says they do most of their design tweaks in the canvas before letting Claude go build. Handy little trick, but not much buzz (34 likes).</td></tr><tr><td>Boris Cherny: a prompt for old codebases</td><td>1025 likes, but the source is just a link, so the actual prompt isn&#x27;t visible.</td></tr><tr><td>Armin Ronacher&#x27;s year-end look back at AI coding</td><td>Simon Willison recommended it, but it&#x27;s a long opinion piece.</td></tr></tbody></table></details></section>
 
 <footer class="footer"><p>🛰️ AI Radar · Scans Smol AI / HN / GitHub / X builders / official blogs daily · signal only</p></footer>
 
-<div class="pager" data-current-date="2026-12-26"><a href="#" class="prev">← Previous</a><span class="issue-num">№181 · 2026-12-26</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-27"><a href="#" class="prev">← Previous</a><span class="issue-num">№182 · 2026-12-27</span><a href="#" class="next">Next →</a></div>
 
 <script>
 (async function() {
-    const currentDate = '2026-12-26';
+    const currentDate = '2026-12-27';
     let issues = [];
     try {
         const resp = await fetch('./archive.json');

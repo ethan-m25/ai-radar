@@ -1,0 +1,77 @@
+{
+  "headline": "让 AI 交代它替你做了哪些决定",
+  "summary": "Thariq 分享了一句减少“AI 味”的提示词；Thibault Sottiaux 预告的节日额度重置值得查一下。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "加一句话，让 AI 列出它的自作主张",
+      "what": "这是 Anthropic 的 Thariq 分享的一句提示词（给 AI 的指令），加在任务要求后面。AI 会边做边记下你没交代、它自己决定的审美和设计选择，做完列给你，并附上每项考虑过的其他方案。",
+      "meaning": "AI 默默替你做的决定会摆到明面上，方便你挑着改。你用 Claude Code 或 codex 做界面时可以直接试。",
+      "actions": [
+        "在 Claude Code 或 codex 里，把这段英文接在你的需求后面发出去：while implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+        "拿到清单后，挑出不喜欢的项，让 AI 换成它列出的某个备选方案。"
+      ],
+      "deep_dive": [
+        "作者用它来避免 slop（敷衍、千篇一律的 AI 产出）。不懂设计术语也能用，因为是从现成方案里挑。",
+        "它只是让选择看得见，不保证选得好；清单也可能有遗漏，成品仍要自己看一遍。"
+      ],
+      "signals": "X 上 1.4 万赞 · 552 转发 · 作者附了一个输出示例",
+      "links": [
+        {
+          "label": "Thariq 的原帖",
+          "url": "https://x.com/trq212/status/2136923689232855137"
+        },
+        {
+          "label": "输出示例",
+          "url": "https://x.com/trq212/status/2136923893533376975"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "节日加送一次重置，查查你的额度",
+      "what": "OpenAI 的 Thibault Sottiaux 发帖说，Plus 用户的重置之前卡了一下，现已完成；节日期间还会再重置一次。重置就是把已用掉的额度清零、重新算。帖子没写明对象，按上下文和相关报道，应是 codex 的用量额度。",
+      "meaning": "如果你用 Plus 版 codex，等于白得一轮额度，想做的大任务可以趁这两天做。",
+      "actions": [
+        "打开 codex，输入 /status 查看剩余额度和下次重置时间。",
+        "第二次重置预计在美西时间 12 月 27 日下午 4 点前到账（北京时间 12 月 28 日早 8 点前），到时再查一次。"
+      ],
+      "deep_dive": [
+        "这是节日期间的临时福利，不代表套餐额度永久增加。",
+        "帖子只给了最晚到账时间，没说具体几点；之前那次还卡过，没到账可以晚点再看。"
+      ],
+      "signals": "X 上 1.3 万赞 · 755 转发 · 他还说假期用量正在考验他们的 GPU",
+      "links": [
+        {
+          "label": "Thibault 的原帖",
+          "url": "https://x.com/thsottiaux/status/2136995950824673692"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 7,
+      "name": "Pomelo（一键美化文档）",
+      "update": "Zara Zhang 补充：现在注册送 30 美元额度，含免费域名和托管，也能免费绑定自己的域名。想试可以趁现在。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Epoch：笔记本能跑的开放模型约晚 11 个月追上最强模型（HN 1068 分）",
+      "reason": "很热，但是趋势分析，没有可上手的东西。记住结论就够了：今天最强的能力，大约一年后可能在笔记本上跑。"
+    },
+    {
+      "name": "Claude 应用里的 /design 画布",
+      "reason": "Peter Yang 说他大部分改稿都在画布里做完再让 Claude 动手。好用的小技巧，但热度很低（34 赞）。"
+    },
+    {
+      "name": "Boris Cherny：给老代码库的一个提示词",
+      "reason": "1025 赞，但来源只有链接，看不到提示词内容。"
+    },
+    {
+      "name": "Armin Ronacher 的 AI 编程年终回顾",
+      "reason": "Simon Willison 推荐了，但属于观点长文。"
+    }
+  ]
+}
