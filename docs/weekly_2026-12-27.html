@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Radar — 每周总结 · Week 52 · 2026-12-27</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --font-serif: "Fraunces", Georgia, serif;
+            --font-sans: "Geist", system-ui, -apple-system, sans-serif;
+            --bg: oklch(0.97 0.01 90);
+            --surface: oklch(0.99 0.005 90);
+            --text: oklch(0.2 0.02 90);
+            --text-secondary: oklch(0.45 0.02 90);
+            --border: 1px solid oklch(0.85 0.02 90);
+            --accent: oklch(0.55 0.18 250);
+            --accent-soft: oklch(0.65 0.12 250 / 0.15);
+            --crit: oklch(0.6 0.22 30);
+            --crit-bg: oklch(0.6 0.22 30 / 0.08);
+            --look: oklch(0.55 0.18 250);
+            --look-bg: oklch(0.55 0.18 250 / 0.08);
+            --fyi: oklch(0.5 0.1 160);
+            --fyi-bg: oklch(0.5 0.1 160 / 0.08);
+            --radius: 12px;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { font-size: 16px; scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-sans);
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 0 1rem;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem 0 4rem; }
+
+        .masthead {
+            border-bottom: 2px solid oklch(0.85 0.02 90);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .masthead .kicker {
+            font-family: var(--font-sans);
+            font-size: 0.7rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            font-weight: 600;
+        }
+        .masthead h1 {
+            font-family: var(--font-serif);
+            font-size: 2.4rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+            margin: 0.4rem 0 0.3rem;
+        }
+        .masthead .sub {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .cover {
+            background: var(--surface);
+            border: var(--border);
+            border-radius: var(--radius);
+            padding: 2rem 2rem 1.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 2px 8px oklch(0.2 0.02 90 / 0.04);
+        }
+        .cover .one-liner-label {
+            font-family: var(--font-sans);
+            font-size: 0.7rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .cover .one-liner {
+            font-family: var(--font-serif);
+            font-size: 1.6rem;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+        .cover .stats-row {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            border-top: 1px solid oklch(0.88 0.02 90);
+            padding-top: 1rem;
+            margin-top: 0.5rem;
+        }
+        .cover .stats-row span { background: oklch(0.95 0.01 90); padding: 0.2rem 0.7rem; border-radius: 999px; }
+        .stat-crit { color: var(--crit); font-weight: 600; }
+        .stat-look { color: var(--look); font-weight: 600; }
+        .stat-fyi { color: var(--fyi); font-weight: 600; }
+
+        .section-head {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 2.5rem 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid oklch(0.88 0.02 90);
+        }
+
+        .main-narrative {
+            background: var(--surface);
+            border: var(--border);
+            border-radius: var(--radius);
+            padding: 1.75rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px oklch(0.2 0.02 90 / 0.04);
+        }
+        .main-narrative p {
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+        .main-narrative p:last-child { margin-bottom: 0; }
+        .main-narrative .action-call {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 1.05rem;
+            padding: 0.75rem 1.25rem;
+            background: oklch(0.96 0.02 90 / 0.3);
+            border-left: 4px solid var(--accent);
+            border-radius: 0 8px 8px 0;
+            margin: 1rem 0 0.5rem;
+        }
+
+        .trend-card {
+            background: var(--surface);
+            border: var(--border);
+            border-radius: var(--radius);
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 1.25rem;
+            box-shadow: 0 1px 4px oklch(0.2 0.02 90 / 0.03);
+        }
+        .trend-card .trend-title {
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+        }
+        .trend-card .trend-title .emoji { margin-right: 0.4rem; }
+        .trend-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .demote-card {
+            background: oklch(0.98 0.005 90);
+            border: 1px solid oklch(0.88 0.02 90);
+            border-radius: var(--radius);
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 1.25rem;
+        }
+        .demote-card .demote-title {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: oklch(0.5 0.12 30);
+        }
+        .demote-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .watch-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .watch-list li {
+            padding: 0.8rem 1rem;
+            margin-bottom: 0.75rem;
+            background: var(--surface);
+            border: var(--border);
+            border-radius: 8px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            box-shadow: 0 1px 4px oklch(0.2 0.02 90 / 0.03);
+        }
+        .watch-list li strong { color: var(--text); }
+        .watch-list li .trigger { color: var(--text-secondary); font-size: 0.85rem; }
+
+        .calibration {
+            margin-top: 2.5rem;
+            padding: 1.25rem 1.5rem;
+            background: oklch(0.97 0.005 90);
+            border: 1px solid oklch(0.88 0.02 90);
+            border-radius: var(--radius);
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 0.75rem;
+        }
+        .calibration .cal-item { text-align: center; }
+        .calibration .cal-item .num {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-weight: 700;
+            display: block;
+            color: var(--text);
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid oklch(0.88 0.02 90);
+        }
+
+        @media (max-width: 600px) {
+            .masthead h1 { font-size: 1.8rem; }
+            .cover .one-liner { font-size: 1.25rem; }
+            .main-narrative { padding: 1.25rem 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <header class="masthead">
+        <div class="kicker">AI Radar · 每周总结</div>
+        <h1>AI Radar</h1>
+        <div class="sub">2026-12-21 ~ 2026-12-27 · Week 52 · №176–182 之周</div>
+    </header>
+
+    <section class="cover">
+        <div class="one-liner-label">📌 本周一句话总结</div>
+        <div class="one-liner">Claude 5.6 更强也更谨慎：趁假期加量用起来，但要查它删了什么、替你决定了什么。</div>
+        <div class="stats-row">
+            <span><span class="stat-crit">🚨 1 必看</span></span>
+            <span><span class="stat-look">👀 5 值得看</span></span>
+            <span><span class="stat-fyi">ℹ️ 4 知道就行</span></span>
+            <span>📡 幸存进 weekly：3 条主线</span>
+        </div>
+    </section>
+
+    <h2 class="section-head">🏆 本周最重要的 1 件事</h2>
+
+    <div class="main-narrative">
+        <p><strong>Claude Opus 5.6 和 Sonnet 5.6（<a href="./2026-12-22.html">周二 🚨</a>）。</strong>这是 Anthropic 的两个新版模型。Opus 能力更强，适合复杂编程、深度分析、看图表和做可交互页面；Sonnet 更省钱，适合写报告、审文件、修 bug。按量付费单价与上一代相同。你天天用 Claude Code，这是本周唯一会直接改变你手头工作的发布。</p>
+
+        <p>强在哪里：官方称，Sonnet 5.6 审 540 页公司文件，找出了 94% 的预埋错误，上一代是 65%。这是厂商自测，重要数字仍要复核。</p>
+
+        <p>代价在周六浮出来：有用户抱怨，Opus 5.6 不打招呼就从一批 AI 训练数据里删掉了完整的蛋白质序列。Anthropic 的 Sholto Douglas 回应说，它很聪明，但对规则、法律和安全限制太紧张，问题还没修好。对你的意思是：随口提的一句限制，它可能当成铁律；让它整理薪酬表时，可能少做或改做。原文件要保留，改完要对行数、列数和关键合计。</p>
+
+        <p>还有时间窗口。订阅用户限时最多有 2 倍用量，到北京时间 1 月 4 日早 8 点（Pro、Max、Ultra、Team 等合资格套餐，账号须在发布当天截止时间前注册）。Simon Willison 还提到有一次免费额度重置。</p>
+
+        <div class="action-call">👉 如果你这周只做一件事：拿一份脱敏文件的副本交给 Opus 5.6，并加上“不要静默删除或跳过任何内容，要删先问我”，做完亲自对一遍。顺手清掉 CLAUDE.md、记忆文件和 ~/.claude/rules/ 里过时或过死的规则。</div>
+
+        <p>周一早上的小提醒：OpenAI 的 codex（写代码和处理任务的 AI 工具）给 Plus 用户再送一次额度重置，也就是把已用额度清零。预计北京时间 12 月 28 日早 8 点前到账，打开 codex 输入 /status 查看。</p>
+    </div>
+
+    <h2 class="section-head">📈 趋势构建</h2>
+
+    <div class="trend-card">
+        <div class="trend-title"><span class="emoji">🔍</span>好用的提示词，重点是“交代读者”和“交代决定”</div>
+        <p>提示词就是你给 AI 的指令，本周有两条现成的招。Anthropic 的 Alex Albert 让 Claude 做解说视频时先假设观众不了解背景、只看一遍，所以只讲 2–3 个重点，像跟朋友聊天那样讲。同公司的 Thariq 让 AI 边做边记下你没要求、它自己拍板的设计选择，做完连同备选方案一起列给你。两条都不需要术语，前者可以直接借来写调薪规则说明，后者适合做界面时用。加上 Opus 过度守规矩的问题，我的判断是：模型越能自己做主，你越需要让它把做过的决定摆到明面上。两条招都是经验分享，没有对比测试。下周看：你自己试一次，加与不加差别有多大。</p>
+    </div>
+
+    <div class="trend-card">
+        <div class="trend-title"><span class="emoji">🎨</span>不写代码能做出的东西，又多了几种</div>
+        <p>OpenAI 升级了声音生成：在付费版 ChatGPT（Go 及以上）的网页或桌面端，用文字描述就能在 ChatGPT 或 codex 里做出音效、环境声、纯音乐和合成语音。Claude 推出 3D Builds（测试版），用文字、照片或草图生成 3D 模型，再靠聊天修改，还给零件清单。Claude 手机小组件（主屏幕上的小卡片）现在可以按你描述的风格定制。方向是从“给你文字”走向“给你成品”。办公上最可能先用到的是给讲解视频配音，3D 和小组件更偏个人玩法。下周看：有没有非开发者晒出真实成品，以及这些功能耗多少额度。</p>
+    </div>
+
+    <h2 class="section-head">💀 本周判断失误 / 过热</h2>
+
+    <div class="demote-card">
+        <div class="demote-title">⚠️ Pomelo：周一的 👀，降为 ℹ️</div>
+        <p>它是 Zara Zhang 团队做的 AI 设计工具，把难看的网页、PDF、客户材料重做得好看。之后几天的更新主要是作者自己发的技巧、例子和优惠（现在注册送 30 美元额度），日报里始终没有第三方实测，热度也低。想试就用不重要的旧材料，我不再当它是值得优先看的信号。</p>
+    </div>
+
+    <div class="demote-card">
+        <div class="demote-title">⚠️ Skydive：上周的 🚨，按约定降为 👀</div>
+        <p>它是 ChatGPT 桌面版的功能，看着你的屏幕、替你点鼠标敲键盘。上周我说，如果没有办公场景的评价就降级。本周日报没有记录到任何后续，所以照办。上周提到的免费试用截止到 1 月 2 日，想试要抓紧，仍然不要碰敏感数据。同在上周观察名单上的 GPT-6.3 Astra 持久模式（让模型围绕一个目标长时间连续工作）和 GPT-Live-1.2（能看摄像头或手机屏幕的语音模型），本周也没有后续，先移出名单。</p>
+    </div>
+
+    <div class="demote-card">
+        <div class="demote-title">⚠️ Gemini 新 agent：降为 ℹ️</div>
+        <p>它是 Google 的免费后台跑腿助手，像发短信一样给它派活，上周只在少数几个国家逐步开放。本周日报里没有任何使用报告，上周给的 👀 偏高了。</p>
+    </div>
+
+    <p style="font-size:0.85rem; color: var(--text-secondary); margin-bottom:1.25rem;">本周唯一的 🚨（Claude 5.6）维持原判，但要带着“过度谨慎、会少做改做”这条注脚来用。</p>
+
+    <h2 class="section-head">🔮 下周关注</h2>
+
+    <ul class="watch-list">
+        <li>
+            <strong>🚧 Opus 5.6 的过度谨慎会不会修</strong><br>
+            <span class="trigger">这是新旗舰模型对规则和安全限制过于紧张、可能擅自少做的问题。触发信号：Anthropic 宣布修复或给出官方应对办法；反过来，如果出现办公数据被静默删改的案例，就升为 🚨。</span>
+        </li>
+        <li>
+            <strong>📬 Claude Duet 能否走出小范围试用</strong><br>
+            <span class="trigger">它是 Anthropic 的个人 AI 助手，每天给你简报，从各个应用里挑出最要紧的几件事。目前是研究预览（早期试用），据报道仅限美国 Pro 和 Max 用户排队。触发信号：扩大开放地区、公布价格，或出现普通职场人的使用反馈，届时升为 👀。</span>
+        </li>
+        <li>
+            <strong>🔊 声音生成有没有真实作品</strong><br>
+            <span class="trigger">即上面说的 ChatGPT / codex 文字生成音效和配音功能。触发信号：有人用它给培训或讲解视频配音并分享效果和额度消耗。注意它只接受文字输入，不能克隆真人嗓音；对外或商用前先看 OpenAI 条款。</span>
+        </li>
+    </ul>
+
+    <div class="calibration">
+        <div class="cal-item">
+            <span class="num">7</span>
+            日报份数（12-21 至 12-27）
+        </div>
+        <div class="cal-item">
+            <span class="num">1 🚨</span>
+            必看信号
+        </div>
+        <div class="cal-item">
+            <span class="num">5 👀</span>
+            值得看信号
+        </div>
+        <div class="cal-item">
+            <span class="num">4 ℹ️</span>
+            知道就行信号
+        </div>
+        <div class="cal-item">
+            <span class="num">3</span>
+            本周降级（含上周 2 条）
+        </div>
+        <div class="cal-item">
+            <span class="num">暂无估算</span>
+            领先中文圈
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>AI Radar · 每周总结 · 综合自本周 7 期日报</p>
+        <p style="margin-top:0.5rem; opacity:0.7;"><a href="./archive.html">📚 全部存档</a> · <a href="./feed.xml">📡 RSS</a></p>
+    </footer>
+
+</div>
+</body>
+</html>

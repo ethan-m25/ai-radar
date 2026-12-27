@@ -6,6 +6,20 @@
       "date": "2026-12-27",
       "weekday": "Sun",
       "week": 52,
+      "kind": "weekly",
+      "headline": "Claude 5.6 is stronger, and more cautious.",
+      "summary": "Use the extra holiday usage, but check what it deleted and what it decided for you.",
+      "counts": {
+        "crit": 1,
+        "look": 5,
+        "fyi": 4
+      },
+      "url": "weekly_2026-12-27.html"
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "Sun",
+      "week": 52,
       "issue": 181,
       "kind": "daily",
       "headline": "Get your AI to tell you what it decided for you",

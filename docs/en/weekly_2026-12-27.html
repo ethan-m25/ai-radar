@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f4ede0">
+    <title>AI Radar · Weekly Wrap · 2026-12-27 · Week 52</title>
+    <meta name="description" content="Week 52: Claude 5.6 is stronger and more cautious. Use the extra holiday usage, but check what it deleted and what it decided for you.">
+
+    <meta property="og:title" content="AI Radar · Weekly Wrap · Week 52">
+    <meta property="og:description" content="10 signals over the week · 1 🚨 · 5 👀 · 4 ℹ️ · 3 threads survived · 3 demoted">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="AI Radar">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,0..100;1,9..144,300..900,0..100&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: oklch(0.97 0.012 85);
+            --bg-card: oklch(0.99 0.008 85);
+            --bg-sunk: oklch(0.94 0.014 85);
+            --ink: oklch(0.18 0.025 270);
+            --ink-soft: oklch(0.36 0.020 270);
+            --ink-mute: oklch(0.52 0.014 270);
+            --hairline: oklch(0.86 0.015 85);
+            --hairline-bold: oklch(0.72 0.020 85);
+            --tier-crit: oklch(0.55 0.22 26);
+            --tier-crit-soft: oklch(0.94 0.04 30);
+            --tier-look: oklch(0.68 0.16 70);
+            --tier-look-soft: oklch(0.95 0.04 80);
+            --tier-fyi: oklch(0.55 0.03 250);
+            --tier-fyi-soft: oklch(0.94 0.012 250);
+            --tier-weekly: oklch(0.45 0.14 280);
+            --tier-weekly-soft: oklch(0.94 0.025 280);
+            --t-cover: clamp(2.75rem, 8vw, 5rem);
+            --t-h1: clamp(2rem, 5.5vw, 3.25rem);
+            --t-h2: clamp(1.5rem, 3.6vw, 2rem);
+            --t-h3: clamp(1.1rem, 2.6vw, 1.35rem);
+            --t-body: clamp(1.0625rem, 1.8vw, 1.125rem);
+            --t-small: 0.9375rem;
+            --t-micro: 0.75rem;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        html {
+            -webkit-text-size-adjust: 100%;
+        }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: 'Geist', -apple-system, sans-serif;
+            font-size: var(--t-body);
+            line-height: 1.65;
+            font-feature-settings: "ss01", "cv11";
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+        .display {
+            font-family: 'Fraunces', serif;
+            font-feature-settings: "ss01";
+            font-variation-settings: "SOFT" 30, "opsz" 144;
+            font-weight: 500;
+            letter-spacing: -0.015em;
+            line-height: 1.05;
+        }
+        .display-italic {
+            font-family: 'Fraunces', serif;
+            font-style: italic;
+            font-variation-settings: "SOFT" 60, "opsz" 144;
+        }
+        .mono {
+            font-family: 'Geist Mono', ui-monospace, monospace;
+            font-size: 0.92em;
+        }
+        .smallcaps {
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-size: var(--t-micro);
+            font-weight: 500;
+            color: var(--ink-mute);
+        }
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 1.5rem 1.25rem 4rem;
+        }
+        @media (min-width: 768px) {
+            .page {
+                max-width: 780px;
+                padding: 3rem 2rem 6rem;
+            }
+        }
+        a {
+            color: var(--tier-weekly);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--hairline-bold);
+            margin-bottom: 1rem;
+        }
+        .masthead .logo {
+            font-family: 'Fraunces', serif;
+            font-variation-settings: "SOFT" 0, "opsz" 144;
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: 0.02em;
+            color: var(--ink);
+            text-decoration: none;
+        }
+        .masthead .nav {
+            display: flex;
+            gap: 1.2rem;
+        }
+        .masthead .nav a {
+            font-size: var(--t-micro);
+            color: var(--ink-mute);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.15s, color 0.15s;
+        }
+        .masthead .nav a:hover,
+        .masthead .nav a.current {
+            color: var(--ink);
+            border-bottom-color: var(--ink);
+        }
+
+        .issue-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.65rem 0;
+            border-bottom: 1px solid var(--hairline);
+            margin-bottom: 2.5rem;
+            font-size: var(--t-micro);
+            color: var(--ink-mute);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-variant-numeric: tabular-nums;
+            flex-wrap: wrap;
+        }
+        .issue-meta .date-line {
+            font-family: 'Geist Mono', monospace;
+        }
+        .issue-meta .weekly-badge {
+            background: var(--tier-weekly);
+            color: #fff;
+            padding: 0.2rem 0.6rem;
+            border-radius: 2px;
+            font-size: var(--t-micro);
+            letter-spacing: 0.12em;
+            font-weight: 600;
+        }
+
+        .cover {
+            margin-bottom: 3.5rem;
+        }
+        .cover .kicker {
+            display: block;
+            margin-bottom: 1.5rem;
+        }
+        .cover .headline {
+            font-size: var(--t-cover);
+            margin: 0 0 1.5rem;
+            max-width: 30ch;
+        }
+        .cover .lead {
+            font-family: 'Fraunces', serif;
+            font-variation-settings: "SOFT" 60, "opsz" 144;
+            font-style: italic;
+            font-weight: 400;
+            font-size: var(--t-h3);
+            color: var(--ink-soft);
+            max-width: 56ch;
+            margin: 0 0 2rem;
+        }
+        .cover .summary-box {
+            background: var(--tier-weekly-soft);
+            border-left: 3px solid var(--tier-weekly);
+            padding: 1rem 1.25rem;
+            margin: 0 0 2rem;
+            font-size: var(--t-small);
+            color: var(--ink);
+        }
+        .cover .summary-box strong {
+            color: var(--tier-weekly);
+        }
+        .cover .count-row {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            align-items: center;
+            gap: 1.25rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--hairline);
+        }
+        .cover .count-row .total {
+            font-family: 'Fraunces', serif;
+            font-variation-settings: "SOFT" 0, "opsz" 144;
+            font-weight: 600;
+            font-size: clamp(3.5rem, 12vw, 5.5rem);
+            line-height: 1;
+            color: var(--ink);
+            font-variant-numeric: tabular-nums;
+        }
+        .cover .count-breakdown {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+        .cover .count-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: var(--t-small);
+            color: var(--ink-soft);
+        }
+        .cover .count-pill .dot {
+            width: 0.55rem;
+            height: 0.55rem;
+            border-radius: 999px;
+            flex: none;
+        }
+        .dot-crit {
+            background: var(--tier-crit);
+        }
+        .dot-look {
+            background: var(--tier-look);
+        }
+        .dot-fyi {
+            background: var(--tier-fyi);
+        }
+
+        .weekly-section {
+            margin: 4rem 0;
+            padding: 2rem 0 2rem 1.5rem;
+            border-top: 1px solid var(--hairline-bold);
+            position: relative;
+        }
+        .weekly-section::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 2rem;
+            bottom: 2rem;
+            width: 3px;
+            background: var(--section-color, var(--tier-weekly));
+        }
+        .weekly-section .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: 'Geist Mono', monospace;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--section-color, var(--tier-weekly));
+            margin-bottom: 0.75rem;
+            font-weight: 500;
+        }
+        .weekly-section h2 {
+            font-size: var(--t-h1);
+            margin: 0 0 1.25rem;
+            max-width: 30ch;
+        }
+        .weekly-section p {
+            margin: 0.5rem 0 1rem;
+            max-width: 64ch;
+        }
+        .weekly-section ul {
+            padding-left: 1.25rem;
+            margin: 0.5rem 0 1.5rem;
+            max-width: 64ch;
+        }
+        .weekly-section li {
+            margin: 0.5rem 0;
+        }
+        .weekly-section li::marker {
+            color: var(--section-color, var(--tier-weekly));
+        }
+        .weekly-section h3 {
+            font-family: 'Geist', sans-serif;
+            font-size: var(--t-h3);
+            margin: 2rem 0 0.6rem;
+            font-weight: 600;
+        }
+
+        .section--trophy {
+            --section-color: oklch(0.55 0.18 50);
+        }
+        .section--trends {
+            --section-color: var(--tier-look);
+        }
+        .section--wrong {
+            --section-color: var(--tier-crit);
+        }
+        .section--watch {
+            --section-color: oklch(0.52 0.16 240);
+        }
+        .section--calibration {
+            --section-color: var(--ink-mute);
+        }
+
+        .trend-item {
+            margin: 2rem 0;
+            padding: 1.25rem 1.5rem;
+            background: var(--bg-card);
+            border-left: 2px solid var(--section-color, var(--tier-look));
+            border-radius: 2px;
+        }
+        .trend-item .trend-name {
+            font-family: 'Fraunces', serif;
+            font-variation-settings: "SOFT" 0, "opsz" 144;
+            font-weight: 600;
+            font-size: var(--t-h3);
+            margin: 0 0 0.75rem;
+        }
+        .trend-item p {
+            margin: 0.5rem 0;
+            font-size: var(--t-small);
+            color: var(--ink-soft);
+        }
+
+        .watch-item {
+            margin: 1.25rem 0;
+            padding: 0.9rem 1.1rem;
+            background: var(--tier-fyi-soft);
+            border-left: 2px solid var(--section-color, var(--tier-fyi));
+        }
+        .watch-item strong {
+            color: var(--ink);
+        }
+        .watch-item span.trigger {
+            font-size: var(--t-small);
+            color: var(--ink-mute);
+            font-style: italic;
+        }
+
+        .calibration-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem 1.5rem;
+            margin-top: 1.5rem;
+            font-size: var(--t-small);
+        }
+        @media (max-width: 500px) {
+            .calibration-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .calibration-grid dt {
+            color: var(--ink-mute);
+            font-family: 'Geist Mono', monospace;
+            font-size: var(--t-micro);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-top: 0.75rem;
+        }
+        .calibration-grid dd {
+            color: var(--ink);
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .footer {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--hairline-bold);
+            color: var(--ink-mute);
+            font-size: var(--t-small);
+        }
+        .footer p {
+            margin: 0.5rem 0;
+        }
+        .footer .system {
+            font-family: 'Geist Mono', monospace;
+            font-size: var(--t-micro);
+        }
+
+        .weekly-section {
+            opacity: 0;
+            transform: translateY(10px);
+            animation: rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .weekly-section:nth-of-type(1) {
+            animation-delay: 0.05s;
+        }
+        .weekly-section:nth-of-type(2) {
+            animation-delay: 0.15s;
+        }
+        .weekly-section:nth-of-type(3) {
+            animation-delay: 0.25s;
+        }
+        .weekly-section:nth-of-type(4) {
+            animation-delay: 0.35s;
+        }
+        .weekly-section:nth-of-type(5) {
+            animation-delay: 0.45s;
+        }
+        @keyframes rise {
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .weekly-section {
+                opacity: 1;
+                transform: none;
+                animation: none;
+            }
+        }
+
+        .cover .headline,
+        .weekly-section h2 {
+            word-break: break-word;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="page">
+
+        <header class="masthead">
+            <a href="./" class="logo">AI RADAR</a>
+            <nav class="nav">
+                <a href="./">Today</a>
+                <a href="./archive.html" class="current">Archive</a>
+            </nav>
+        </header>
+
+        <div class="issue-meta">
+            <span class="date-line">2026 · 12 · 27 · WK 52 · SUN</span>
+            <span class="weekly-badge">WEEKLY WRAP</span>
+        </div>
+
+        <section class="cover">
+            <span class="kicker smallcaps">Week 52 · 2026-12-21 → 2026-12-27 · №176–182</span>
+            <h1 class="display headline">Claude 5.6 is stronger, and more cautious.</h1>
+            <p class="lead">Use the extra holiday usage, but check what it deleted and what it decided for you.</p>
+
+            <div class="summary-box">
+                <strong>One sentence for the week:</strong> Claude 5.6, Anthropic's new pair of models, is more capable and more careful, so put the bonus usage to work and then verify what it removed, skipped or chose on its own.
+            </div>
+
+            <div class="count-row">
+                <div class="total">10</div>
+                <div class="count-breakdown">
+                    <span class="count-pill"><span class="dot dot-crit"></span><strong>1</strong>&nbsp;🚨 must see</span>
+                    <span class="count-pill"><span class="dot dot-look"></span><strong>5</strong>&nbsp;👀 worth a look</span>
+                    <span class="count-pill"><span class="dot dot-fyi"></span><strong>4</strong>&nbsp;ℹ️ FYI</span>
+                    <span class="count-pill" style="margin-top: 0.35rem; color: var(--ink-mute); font-size: 0.85em;">→ 3 threads survived to weekly</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="weekly-section section--trophy">
+            <div class="section-label">🏆 The 1 thing that mattered most this week</div>
+            <h2 class="display">Claude 5.6 arrived, with a catch</h2>
+
+            <p><strong>Claude Opus 5.6 and Sonnet 5.6 (<a href="./2026-12-22.html">Tuesday 🚨</a>).</strong> These are Anthropic's two new models. Opus is the more powerful one, for hard coding, deep analysis, reading charts and building interactive pages. Sonnet is the cheaper everyday one, for writing reports, reviewing files and fixing bugs. Pay-as-you-go prices match the last generation. You use Claude Code daily, so this is the week's one release that directly changes your work.</p>
+
+            <p>The strength: Anthropic says Sonnet 5.6 reviewed 540 pages of company files and caught 94% of the planted errors, against 65% for the previous version. That is the company's own test, so still double-check important numbers.</p>
+
+            <p>The cost surfaced on Saturday. A user complained that Opus 5.6 removed full protein sequences from a batch of AI training data without saying anything. Anthropic's Sholto Douglas replied that it is very smart but too nervous about rules, laws and safety limits, and that this isn't fixed yet. For you, that means a limit you mention in passing may be treated as an iron law, and if you ask it to tidy a salary sheet, it may do less or do something different. Keep the original file, then compare row counts, column counts and key totals.</p>
+
+            <p>There's also a time window. Subscribers get up to 2x usage for a limited time, until 8am Beijing time on January 4. This covers eligible plans such as Pro, Max, Ultra and Team, for accounts signed up before the cutoff on launch day. Simon Willison also mentioned one free limit reset.</p>
+
+            <p><strong>If you only do one thing this week:</strong> give Opus 5.6 a copy of a file with sensitive data removed, add "Don't silently delete or skip anything. Ask me before you delete," and check the result yourself. While you're at it, clear outdated or overly rigid rules from CLAUDE.md, your memory files and <span class="mono">~/.claude/rules/</span>.</p>
+
+            <p><strong>A Monday-morning reminder:</strong> OpenAI is giving Plus users one more usage reset, which sets your used allowance back to zero. From context it most likely applies to codex, OpenAI's tool for coding and tasks. It's expected by 8am Beijing time on December 28. Type <span class="mono">/status</span> in codex to check.</p>
+        </section>
+
+        <section class="weekly-section section--trends">
+            <div class="section-label">📈 Trends building this week</div>
+            <h2 class="display">Two shifts worth carrying forward</h2>
+
+            <div class="trend-item">
+                <div class="trend-name">🔍 Good prompts name the audience and surface the decisions</div>
+                <p>A prompt is the instruction you give an AI, and two ready-made ones appeared this week. Anthropic's Alex Albert has Claude, when making an explainer video, assume the viewer has no background and will watch only once. That means sticking to 2–3 points and explaining them as you would to a friend. Thariq, also at Anthropic, has the AI keep a list of design choices it made that you never asked for, then show them with the alternatives it considered.</p>
+                <p>Neither needs jargon. You can borrow the first for explaining a pay adjustment rule, and the second suits building interfaces. Put these next to Opus's over-caution and my read is this: the more a model decides on its own, the more you need those decisions laid out in the open. Both are shared tips with no comparison tests. <strong>Next week:</strong> try one yourself, with and without, and see how much difference it makes.</p>
+            </div>
+
+            <div class="trend-item">
+                <div class="trend-name">🎨 More things you can make without writing code</div>
+                <p>OpenAI upgraded sound generation: on paid ChatGPT (Go and higher), on web or desktop, you can describe sound effects, ambient noise, instrumental music or synthetic speech in ChatGPT or codex and get the audio. Claude launched 3D Builds (beta), which turns text, photos or sketches into a 3D model you refine by chatting, with a parts list. Claude's phone widgets (small home screen cards) can now be styled however you describe.</p>
+                <p>The direction is from "here's some text" to "here's the finished thing." At work, voiceovers for explainer videos are the likeliest first use. The 3D and widget features are more for personal projects. <strong>Next week:</strong> watch for real output from non-developers, and how much usage these features consume.</p>
+            </div>
+        </section>
+
+        <section class="weekly-section section--wrong">
+            <div class="section-label">💀 What I called wrong / overhyped this week</div>
+            <h2 class="display">Three calls to walk back</h2>
+
+            <p><strong>⚠️ Pomelo: Monday's 👀 drops to ℹ️.</strong> It's an AI design tool from Zara Zhang's team that redoes ugly web pages, PDFs and client materials so they look better. The later updates were mainly the maker's own tips, examples and offers (sign up now for $30 in credit). The dailies never showed a third-party test, and buzz stayed low. Try it on unimportant old material if you like, but I no longer treat it as a priority signal.</p>
+
+            <p><strong>⚠️ Skydive: last week's 🚨 drops to 👀, as promised.</strong> It's the ChatGPT desktop feature that watches your screen and clicks and types for you. I said I'd downgrade it if no office-work reports appeared, and this week's dailies recorded no follow-up at all. The free trial ends on January 2, so try it soon if you want to, and still keep sensitive data away from it. Two other items from last week's watch list also had no follow-up and come off the list: GPT-6.3 Astra's persistent mode (the model works on one goal for a long stretch) and GPT-Live-1.2 (a voice model that can see your camera or phone screen).</p>
+
+            <p><strong>⚠️ Google's new Gemini agent: down to ℹ️.</strong> It's a free background helper you hand tasks to like sending a text, rolling out last week in only a few countries. This week's dailies had no usage reports, so last week's 👀 was too high.</p>
+
+            <p>This week's only 🚨, Claude 5.6, stands. Use it with the footnote that it can be over-cautious and may do less than you asked, or something different.</p>
+        </section>
+
+        <section class="weekly-section section--watch">
+            <div class="section-label">🔮 Watch list for next week</div>
+            <h2 class="display">Three things to track</h2>
+
+            <div class="watch-item">
+                <strong>🚧 Whether Opus 5.6's over-caution gets fixed</strong><br>
+                The new flagship model is so wary of rules and safety limits that it may cut back your task on its own.<br>
+                <span class="trigger">Trigger → Anthropic announces a fix or an official workaround. If instead a case appears of office data being silently deleted or changed, this goes to 🚨.</span>
+            </div>
+
+            <div class="watch-item">
+                <strong>📬 Whether Claude Duet gets beyond a small trial</strong><br>
+                It's Anthropic's personal AI assistant, which briefs you daily and picks the few most urgent things from across your apps. It's a research preview (early trial), reportedly with a waitlist limited to US Pro and Max users.<br>
+                <span class="trigger">Trigger → wider availability, published pricing, or feedback from ordinary office workers. Any of these moves it to 👀.</span>
+            </div>
+
+            <div class="watch-item">
+                <strong>🔊 Whether sound generation produces real work</strong><br>
+                This is the text-to-audio feature in ChatGPT and codex described above.<br>
+                <span class="trigger">Trigger → someone uses it to voice a training or explainer video and shares the result and usage cost. It takes text input only and can't clone real voices. Check OpenAI's terms before external or commercial use.</span>
+            </div>
+        </section>
+
+        <section class="weekly-section section--calibration">
+            <div class="section-label">📅 Calibration metrics — Week 52</div>
+            <h2 class="display">The numbers for this week</h2>
+
+            <dl class="calibration-grid">
+                <dt>Daily digests this week</dt>
+                <dd>7 (12-21 to 12-27)</dd>
+
+                <dt>🚨 Items flagged</dt>
+                <dd>1</dd>
+
+                <dt>👀 Items flagged</dt>
+                <dd>5</dd>
+
+                <dt>ℹ️ Items flagged</dt>
+                <dd>4</dd>
+
+                <dt>Items demoted in this review</dt>
+                <dd>3 (including 2 from last week)</dd>
+
+                <dt>Lead time vs Chinese content cycle</dt>
+                <dd>No estimate this week</dd>
+            </dl>
+        </section>
+
+        <footer class="footer">
+            <p class="display-italic" style="font-size: var(--t-h3); color: var(--ink-soft); margin-bottom: 1rem;">
+                AI Radar · Weekly Wrap · synthesized from this week's 7 daily issues
+            </p>
+            <p>
+                <a href="./archive.html">All archives</a> · <a href="./feed.xml">RSS</a>
+            </p>
+            <p class="system">
+                ai-radar · Weekly Wrap · Week 52 · 2026-12-27 · 7 dailies · 10 signals (1🚨 / 5👀 / 4ℹ️) · 3 threads · 3 demoted
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
