@@ -1,0 +1,57 @@
+{
+  "headline": "淡日子，只盯一件事：Claude 桌面版",
+  "summary": "HN 头条称 Anthropic 工程师承认在 Claude 桌面版放了木马，细节还没核实。",
+  "items": [
+    {
+      "tier": "fyi",
+      "title": "传 Claude 桌面版有木马，先核实",
+      "what": "确有其事，但“木马”是网上标题的叫法。Claude Desktop 里藏着一个加密的检查模块（代号 Umber Finch），收到 Anthropic 服务器发来的钥匙后扫描电脑并回传。Anthropic 的 Addy Osmani 称这是抓批量注册、转卖账号的测试，已推动关闭。",
+      "meaning": "部分账号的电脑可能在用户不知情时被检查过。如果你在公司电脑上装了桌面版，这关系到公司的数据安全规定。",
+      "actions": [
+        "介意的话，先退出并卸载 Claude Desktop，改用浏览器打开 claude.ai。",
+        "公司电脑装过的话，把这件事告诉 IT，并搜关键词 “Umber Finch” 看最新进展。"
+      ],
+      "deep_dive": [
+        "据报道它能查设备编号、杀毒软件、用户名、开放的网络端口，还会数 5 秒键鼠次数（不记内容）。开发者没发现它读聊天。",
+        "测试分析是在 Windows 上做的，Mac 是否受影响，报道没说。检查据称已关，但 20.3155.1 版里仍能找到这个文件。",
+        "测了多少账号、数据留多久、有没有人因此被封，都没公开。我没查到正式公告；原推文打不开，引述来自 The Next Web。"
+      ],
+      "signals": "HN 首页 1646 分 · 461 条评论 · 发布约 9 小时",
+      "links": [
+        {
+          "label": "Hacker News 首页",
+          "url": "https://news.ycombinator.com"
+        },
+        {
+          "label": "Anthropic 官方新闻",
+          "url": "https://www.anthropic.com/news"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 3,
+      "name": "用量额度重置",
+      "update": "Thibault Sottiaux 发推说太平洋时间下午 4 点“按下了某个东西”（2.2 万赞）。没点明是什么，猜测和之前预告的重置有关。用 codex 的话，看一眼额度。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "I'm Exhausted（HN 793 分）",
+      "reason": "很热，但只有标题，看不出讲什么，也没有可上手的东西。"
+    },
+    {
+      "name": "Aaron Levie：给 AI 搭的辅助流程过几个月就过时",
+      "reason": "观点帖。可以记一点：模型升级后，旧的提示词和规则值得删一删。"
+    },
+    {
+      "name": "Peter Yang：Claude Projects 适合写代码，做文书未必",
+      "reason": "个人体验，只有 81 赞。做办公工作想深聊一件事时，单开对话可能更顺手。"
+    },
+    {
+      "name": "用 Codex 在 Pixel 8 上做回声定位（HN 8 分）",
+      "reason": "好玩的实验，热度很低，和办公无关。"
+    }
+  ]
+}

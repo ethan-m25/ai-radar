@@ -1,0 +1,57 @@
+{
+  "headline": "Quiet day, just one thing to watch: Claude Desktop",
+  "summary": "Top HN story says an Anthropic engineer admitted to putting a trojan in Claude Desktop. The details aren't verified yet.",
+  "items": [
+    {
+      "tier": "fyi",
+      "title": "Claude Desktop trojan rumor: check the facts first",
+      "what": "Something real did happen, but \"trojan\" is just what the online headline called it. Claude Desktop had a hidden, encrypted checker module (codename Umber Finch) that, once it got a key from Anthropic's servers, scanned your computer and sent the results back. Anthropic's Addy Osmani says it was a test to catch bulk sign-ups and account reselling, and that they pushed to shut it off.",
+      "meaning": "Some users' computers may have been checked without them knowing. If you have the desktop app on a work computer, this could matter for your company's data security rules.",
+      "actions": [
+        "If it bugs you, quit and uninstall Claude Desktop, and use claude.ai in your browser instead.",
+        "If it was on a work computer, tell IT, and search \"Umber Finch\" for the latest news."
+      ],
+      "deep_dive": [
+        "Reportedly it can check your device ID, antivirus software, username and open network ports, and it also counts keystrokes and mouse clicks for 5 seconds (not what you typed). Developers haven't found it reading chats.",
+        "The testing analysis was done on Windows, and the reports don't say if Macs are affected. The check has supposedly been turned off, but the file is still there in version 20.3155.1.",
+        "Nobody's said how many accounts were tested, how long the data is kept, or whether anyone got banned because of it. I didn't find an official announcement. The original tweet won't open, so the quote comes from The Next Web."
+      ],
+      "signals": "HN front page, 1646 points · 461 comments · posted about 9 hours ago",
+      "links": [
+        {
+          "label": "Hacker News front page",
+          "url": "https://news.ycombinator.com"
+        },
+        {
+          "label": "Anthropic official news",
+          "url": "https://www.anthropic.com/news"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 3,
+      "name": "Usage limit reset",
+      "update": "Thibault Sottiaux tweeted that they \"pressed something\" at 4 PM Pacific (22K likes). They didn't say what, but people are guessing it's the reset that was teased earlier. If you use codex, go check your limits."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "I'm Exhausted (HN, 793 points)",
+      "reason": "It's hot, but there's only a title, so you can't tell what it's about, and there's nothing to try."
+    },
+    {
+      "name": "Aaron Levie: the helper setups you build around AI go stale in a few months",
+      "reason": "Opinion post. One takeaway worth keeping: after a model upgrade, old prompts and rules are worth clearing out."
+    },
+    {
+      "name": "Peter Yang: Claude Projects is good for coding, maybe not for writing and paperwork",
+      "reason": "Just one person's experience, only 81 likes. For office work, if you want to dig deep into one thing, a standalone chat might work better."
+    },
+    {
+      "name": "Doing echolocation on a Pixel 8 with Codex (HN, 8 points)",
+      "reason": "Fun experiment, but barely any buzz and nothing to do with office work."
+    }
+  ]
+}

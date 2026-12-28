@@ -3,6 +3,21 @@
   "description": "AI Radar — chronological list of all published digests. Maintained by the daily/weekly run scripts. Most recent first.",
   "issues": [
     {
+      "date": "2026-12-28",
+      "weekday": "Mon",
+      "week": 53,
+      "issue": 182,
+      "kind": "daily",
+      "headline": "Quiet day, just one thing to watch: Claude Desktop",
+      "summary": "Top HN story says an Anthropic engineer admitted to putting a trojan in Claude Desktop. The details aren't verified yet.",
+      "counts": {
+        "crit": 0,
+        "look": 0,
+        "fyi": 1
+      },
+      "url": "2026-12-28.html"
+    },
+    {
       "date": "2026-12-27",
       "weekday": "Sun",
       "week": 52,
