@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Radar — 2026-12-28 (Week 53)</title>
+<title>AI Radar — 2026-12-29 (Week 53)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -348,45 +348,45 @@
 
 <header class="masthead">
     <span class="logo">🛰️ AI Radar</span>
-    <span class="meta date-line">2026 · 12 · 28 · Week 53 · №183 · <a href="archive.html">Archive</a></span>
+    <span class="meta date-line">2026 · 12 · 29 · Week 53 · №184 · <a href="archive.html">Archive</a></span>
 </header>
 
 <div class="cover">
-    <h1 class="display headline">Quiet day, just one thing to watch: Claude Desktop</h1>
-    <p class="lead">Top HN story says an Anthropic engineer admitted to putting a trojan in Claude Desktop. The details aren&#x27;t verified yet.</p>
+    <h1 class="display headline">Update on yesterday&#x27;s rumor: the scanning feature is gone</h1>
+    <p class="lead">The Claude desktop app was accused of quietly checking people&#x27;s devices, and Anthropic has now pulled the feature.</p>
     <div class="counts">
         <span>🚨 <span class="crit-count">0</span> must see</span>
-        <span>👀 <span class="look-count">0</span> worth a look</span>
-        <span>ℹ️ <span class="fyi-count">1</span> FYI</span>
+        <span>👀 <span class="look-count">1</span> worth a look</span>
+        <span>ℹ️ <span class="fyi-count">0</span> FYI</span>
     </div>
 </div>
 
-<div class="pager" data-current-date="2026-12-28"><a href="#" class="prev">← Previous</a><span class="issue-num">№183 · 2026-12-28</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-29"><a href="#" class="prev">← Previous</a><span class="issue-num">№184 · 2026-12-29</span><a href="#" class="next">Next →</a></div>
 
-<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag fyi">ℹ️ FYI</span> Claude Desktop trojan rumor: check the facts first</li></ul></nav>
+<nav class="toc"><span class="smallcaps">📋 Today</span><ul><li><span class="tier-tag look">👀 Worth a look</span> Claude&#x27;s silent device check has been pulled</li></ul></nav>
 
-<article id="item1" class="item item--fyi">
-    <div class="tier-label">ℹ️ FYI</div>
-    <h2 class="display title">Claude Desktop trojan rumor: check the facts first</h2>
-    <div class="explain"><h3>What it is</h3><p>Something real did happen, but &quot;trojan&quot; is just what the online headline called it. Claude Desktop had a hidden, encrypted checker module (codename Umber Finch) that, once it got a key from Anthropic&#x27;s servers, scanned your computer and sent the results back. Anthropic&#x27;s Addy Osmani says it was a test to catch bulk sign-ups and account reselling, and that they pushed to shut it off.</p></div>
-    <div class="explain"><h3>What it means</h3><p>Some users&#x27; computers may have been checked without them knowing. If you have the desktop app on a work computer, this could matter for your company&#x27;s data security rules.</p></div>
-    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>If it bugs you, quit and uninstall Claude Desktop, and use claude.ai in your browser instead.</li><li>If it was on a work computer, tell IT, and search &quot;Umber Finch&quot; for the latest news.</li></ol></div>
-    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>Reportedly it can check your device ID, antivirus software, username and open network ports, and it also counts keystrokes and mouse clicks for 5 seconds (not what you typed). Developers haven&#x27;t found it reading chats.</p><p>The testing analysis was done on Windows, and the reports don&#x27;t say if Macs are affected. The check has supposedly been turned off, but the file is still there in version 20.3155.1.</p><p>Nobody&#x27;s said how many accounts were tested, how long the data is kept, or whether anyone got banned because of it. I didn&#x27;t find an official announcement. The original tweet won&#x27;t open, so the quote comes from The Next Web.</p></div></details>
-    <div class="signals"><strong>Buzz</strong> · HN front page, 1646 points · 461 comments · posted about 9 hours ago</div>
-    <div class="try-links"><strong>Links</strong> · <a href="https://news.ycombinator.com" target="_blank" rel="noopener">Hacker News front page</a> · <a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic official news</a></div>
+<article id="item1" class="item item--look">
+    <div class="tier-label">👀 Worth a look</div>
+    <h2 class="display title">Claude&#x27;s silent device check has been pulled</h2>
+    <div class="explain"><h3>What it is</h3><p>From December 15–27, Claude Desktop (the computer app) quietly checked some people&#x27;s computers. It collected hardware IDs (scrambled first), system security settings, whether you were on a VPN, whether a company managed the machine, and so on. Anthropic says it was meant to catch bulk fake accounts and reselling, and it&#x27;s now turned off.</p></div>
+    <div class="explain"><h3>What it means</h3><p>Anthropic says it didn&#x27;t read your chats or files, but admits the code could access more than it needed to. If you use the desktop app on a personal plan, it&#x27;s a good idea to update. Claude Code in the terminal isn&#x27;t affected.</p></div>
+    <div class="action-block"><h3>🎯 How to use it</h3><ol><li>Update Claude Desktop (you can also download it from claude.ai/download). The default stable version had already dropped the feature as of 20.3155.2.</li><li>Read Anthropic&#x27;s explanation: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</li></ol></div>
+    <details class="deep-dive"><summary>🔬 Deep dive (tap to open)</summary><div class="dd-content"><p>Who was hit: less than 10% of Free, Pro, Max and Ultra accounts. Team, Enterprise and API weren&#x27;t affected. If you signed in to a work computer with a personal account, that machine may have been checked too.</p><p>Anthropic says it&#x27;s deleting the collected data (except what it&#x27;s legally required to keep). You don&#x27;t need to do anything, but they didn&#x27;t say when it&#x27;ll be done. Having an Umber Finch file on your computer doesn&#x27;t mean your data was actually collected.</p><p>The iOS and Android apps also had code for a similar test. Anthropic says it&#x27;s turned off and the related data is being deleted, but there&#x27;s no date yet for the update that removes the code.</p></div></details>
+    <div class="signals"><strong>Buzz</strong> · HN: Anthropic&#x27;s removal notice got 770 points / 565 comments, the self-check tool got 1000 points / 338 comments · The Verge reported the feature has been removed</div>
+    <div class="try-links"><strong>Links</strong> · <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">Hacker News front page (official notice and self-check tool)</a> · <a href="https://x.com/petergyang/status/2137716606306504907" target="_blank" rel="noopener">Peter Yang: this hurt developers&#x27; trust</a> · <a href="https://github.com/layoutxml" target="_blank" rel="noopener">GitHub profile of the self-check tool&#x27;s author</a></div>
 </article>
 
-<aside class="still-tracking"><span class="smallcaps">📈 Still tracking</span><ul><li><span class="days">Day 3</span><div><span class="item-name">Usage limit reset</span> <span class="update">— Thibault Sottiaux tweeted that they &quot;pressed something&quot; at 4 PM Pacific (22K likes). They didn&#x27;t say what, but people are guessing it&#x27;s the reset that was teased earlier. If you use codex, go check your limits.</span></div></li></ul></aside>
 
-<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>I&#x27;m Exhausted (HN, 793 points)</td><td>It&#x27;s hot, but there&#x27;s only a title, so you can&#x27;t tell what it&#x27;s about, and there&#x27;s nothing to try.</td></tr><tr><td>Aaron Levie: the helper setups you build around AI go stale in a few months</td><td>Opinion post. One takeaway worth keeping: after a model upgrade, old prompts and rules are worth clearing out.</td></tr><tr><td>Peter Yang: Claude Projects is good for coding, maybe not for writing and paperwork</td><td>Just one person&#x27;s experience, only 81 likes. For office work, if you want to dig deep into one thing, a standalone chat might work better.</td></tr><tr><td>Doing echolocation on a Pixel 8 with Codex (HN, 8 points)</td><td>Fun experiment, but barely any buzz and nothing to do with office work.</td></tr></tbody></table></details></section>
+
+<section class="killed"><details class="skipped"><summary class="smallcaps">📊 Didn't make the cut (tap to open)</summary><table><thead><tr><th>Candidate</th><th>Why not</th></tr></thead><tbody><tr><td>Skydive: lets ChatGPT watch and control your Mac</td><td>It came out on December 14, and today there&#x27;s just a bit of scattered praise. Nan Yu says it&#x27;s great for those computer chores you keep putting off, so give it a try if you&#x27;re on a Mac.</td></tr><tr><td>Thibault Sottiaux: reset before 4pm Pacific (52K likes)</td><td>The tweet doesn&#x27;t say what&#x27;s being reset. If you use codex, maybe check your usage limits.</td></tr><tr><td>Time to DeClaude (1797 points on HN)</td><td>It&#x27;s blowing up, but it&#x27;s part of the backlash against Anthropic, and the useful bits are already covered above.</td></tr><tr><td>Aaron Levie: the software bottleneck has flipped</td><td>An opinion post. The gist is that building stuff isn&#x27;t the slowest step anymore, and there&#x27;s nothing hands-on to try.</td></tr><tr><td>Armin Ronacher&#x27;s year-end look back at AI coding</td><td>Simon Willison recommends it and it&#x27;s worth reading when you have some downtime, but it&#x27;s still a long opinion piece.</td></tr></tbody></table></details></section>
 
 <footer class="footer"><p>🛰️ AI Radar · Scans Smol AI / HN / GitHub / X builders / official blogs daily · signal only</p></footer>
 
-<div class="pager" data-current-date="2026-12-28"><a href="#" class="prev">← Previous</a><span class="issue-num">№183 · 2026-12-28</span><a href="#" class="next">Next →</a></div>
+<div class="pager" data-current-date="2026-12-29"><a href="#" class="prev">← Previous</a><span class="issue-num">№184 · 2026-12-29</span><a href="#" class="next">Next →</a></div>
 
 <script>
 (async function() {
-    const currentDate = '2026-12-28';
+    const currentDate = '2026-12-29';
     let issues = [];
     try {
         const resp = await fetch('./archive.json');

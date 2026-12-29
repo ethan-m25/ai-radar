@@ -3,6 +3,21 @@
   "description": "AI Radar — chronological list of all published digests. Maintained by the daily/weekly run scripts. Most recent first.",
   "issues": [
     {
+      "date": "2026-12-29",
+      "weekday": "Tue",
+      "week": 53,
+      "issue": 183,
+      "kind": "daily",
+      "headline": "Update on yesterday's rumor: the scanning feature is gone",
+      "summary": "The Claude desktop app was accused of quietly checking people's devices, and Anthropic has now pulled the feature.",
+      "counts": {
+        "crit": 0,
+        "look": 1,
+        "fyi": 0
+      },
+      "url": "2026-12-29.html"
+    },
+    {
       "date": "2026-12-28",
       "weekday": "Mon",
       "week": 53,

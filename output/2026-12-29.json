@@ -1,0 +1,59 @@
+{
+  "headline": "昨天的传言有下文：扫描功能撤了",
+  "summary": "Claude 桌面版被指静默检查用户设备，Anthropic 已撤下这项功能。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Claude 静默检查设备的功能已撤下",
+      "what": "Claude Desktop（电脑版 App）曾在 12 月 15–27 日悄悄检查部分电脑，收集硬件编号（先打乱加密）、系统安全设置、是否用 VPN、是否被公司管理等。官方称是为了抓批量假账号和倒卖，现已关闭。",
+      "meaning": "官方称不读聊天和文件，但承认代码能访问的范围超过所需。你如果用个人套餐的桌面版，建议更新；终端里的 Claude Code 不受影响。",
+      "actions": [
+        "更新 Claude Desktop（也可从 claude.ai/download 下载）。默认的 stable 版到 20.3155.2 就已撤下该功能。",
+        "看官方说明：https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ],
+      "deep_dive": [
+        "范围：不到 10% 的 Free、Pro、Max、Ultra 账号；Team、Enterprise、API 不受影响。用个人账号登录公司电脑，也可能被查过。",
+        "官方说正在删除收集到的数据（法律要求保留的除外），你不用操作，但没给删除时间。电脑里有 Umber Finch 文件，不代表数据已被收走。",
+        "iOS、Android App 里也有类似测试的代码，官方说已关闭、相关数据正在删除，移除代码的更新还没给日期。"
+      ],
+      "signals": "HN：官方撤下说明 770 分 / 565 评论，自查工具 1000 分 / 338 评论 · The Verge 报道功能已移除",
+      "links": [
+        {
+          "label": "Hacker News 首页（官方说明和自查工具）",
+          "url": "https://news.ycombinator.com/"
+        },
+        {
+          "label": "Peter Yang：这件事伤了开发者信任",
+          "url": "https://x.com/petergyang/status/2137716606306504907"
+        },
+        {
+          "label": "自查工具作者的 GitHub 主页",
+          "url": "https://github.com/layoutxml"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [],
+  "skipped": [
+    {
+      "name": "Skydive：让 ChatGPT 看着并操作你的 Mac",
+      "reason": "12 月 14 日就发布了，今天只有零星好评。Nan Yu 说拿它处理拖着不想做的电脑杂事很好用，你用 Mac 的话可以试试。"
+    },
+    {
+      "name": "Thibault Sottiaux：太平洋时间下午 4 点前重置（5.2 万赞）",
+      "reason": "推文没写明重置什么。如果你用 codex，可以看一眼用量额度。"
+    },
+    {
+      "name": "Time to DeClaude（HN 1797 分）",
+      "reason": "很热，但属于对 Anthropic 不满的风波，有用的部分已写在上面。"
+    },
+    {
+      "name": "Aaron Levie：写软件的瓶颈反过来了",
+      "reason": "观点帖。大意是动手做不再是最慢的一步，没有可上手的东西。"
+    },
+    {
+      "name": "Armin Ronacher 的 AI 编程年终回顾",
+      "reason": "Simon Willison 推荐，值得闲时读，但仍是观点长文。"
+    }
+  ]
+}

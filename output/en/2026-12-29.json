@@ -1,0 +1,59 @@
+{
+  "headline": "Update on yesterday's rumor: the scanning feature is gone",
+  "summary": "The Claude desktop app was accused of quietly checking people's devices, and Anthropic has now pulled the feature.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Claude's silent device check has been pulled",
+      "what": "From December 15–27, Claude Desktop (the computer app) quietly checked some people's computers. It collected hardware IDs (scrambled first), system security settings, whether you were on a VPN, whether a company managed the machine, and so on. Anthropic says it was meant to catch bulk fake accounts and reselling, and it's now turned off.",
+      "meaning": "Anthropic says it didn't read your chats or files, but admits the code could access more than it needed to. If you use the desktop app on a personal plan, it's a good idea to update. Claude Code in the terminal isn't affected.",
+      "actions": [
+        "Update Claude Desktop (you can also download it from claude.ai/download). The default stable version had already dropped the feature as of 20.3155.2.",
+        "Read Anthropic's explanation: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ],
+      "deep_dive": [
+        "Who was hit: less than 10% of Free, Pro, Max and Ultra accounts. Team, Enterprise and API weren't affected. If you signed in to a work computer with a personal account, that machine may have been checked too.",
+        "Anthropic says it's deleting the collected data (except what it's legally required to keep). You don't need to do anything, but they didn't say when it'll be done. Having an Umber Finch file on your computer doesn't mean your data was actually collected.",
+        "The iOS and Android apps also had code for a similar test. Anthropic says it's turned off and the related data is being deleted, but there's no date yet for the update that removes the code."
+      ],
+      "signals": "HN: Anthropic's removal notice got 770 points / 565 comments, the self-check tool got 1000 points / 338 comments · The Verge reported the feature has been removed",
+      "links": [
+        {
+          "label": "Hacker News front page (official notice and self-check tool)",
+          "url": "https://news.ycombinator.com/"
+        },
+        {
+          "label": "Peter Yang: this hurt developers' trust",
+          "url": "https://x.com/petergyang/status/2137716606306504907"
+        },
+        {
+          "label": "GitHub profile of the self-check tool's author",
+          "url": "https://github.com/layoutxml"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [],
+  "skipped": [
+    {
+      "name": "Skydive: lets ChatGPT watch and control your Mac",
+      "reason": "It came out on December 14, and today there's just a bit of scattered praise. Nan Yu says it's great for those computer chores you keep putting off, so give it a try if you're on a Mac."
+    },
+    {
+      "name": "Thibault Sottiaux: reset before 4pm Pacific (52K likes)",
+      "reason": "The tweet doesn't say what's being reset. If you use codex, maybe check your usage limits."
+    },
+    {
+      "name": "Time to DeClaude (1797 points on HN)",
+      "reason": "It's blowing up, but it's part of the backlash against Anthropic, and the useful bits are already covered above."
+    },
+    {
+      "name": "Aaron Levie: the software bottleneck has flipped",
+      "reason": "An opinion post. The gist is that building stuff isn't the slowest step anymore, and there's nothing hands-on to try."
+    },
+    {
+      "name": "Armin Ronacher's year-end look back at AI coding",
+      "reason": "Simon Willison recommends it and it's worth reading when you have some downtime, but it's still a long opinion piece."
+    }
+  ]
+}
