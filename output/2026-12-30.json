@@ -1,0 +1,65 @@
+{
+  "headline": "动嘴指挥 Mac 干杂活，这个周末可以试",
+  "summary": "Simon Willison 实测 OpenAI 的 Skydive：用语音指挥 Mac 建模并送去打印。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Skydive：让 ChatGPT 实时操作你的 Mac",
+      "what": "Skydive 是 OpenAI 放进 ChatGPT 桌面 app 的功能。你说话或打字下指令，它看着你屏幕的实时画面，替你点鼠标、打字，干活时可随时纠正。比如让它在 3D 打印软件 Bambu Studio 里建个简单模型，再发给打印机。",
+      "meaning": "AI 从“告诉你怎么点”变成“直接替你点”。清理旧地址、过期信用卡这类电脑杂事可以试着交给它。",
+      "actions": [
+        "Pro 或 Plus 用户：把 Mac 版 ChatGPT 更新到最新，点头像旁的 Skydive 新图标。Plus 每周最多免费 1 小时，欧洲经济区、英国、瑞士除外。",
+        "想免费试就尽快：这个节日活动到美国太平洋时间 1 月 2 日上午 10 点（北京时间 1 月 3 日凌晨 2 点）结束。先拿清理自动填充里的旧地址练手。"
+      ],
+      "deep_dive": [
+        "Claude Code 和 codex 你多用来写代码、改文件；Skydive 主打像人一样操作电脑上的各种软件界面。",
+        "OpenAI 称它比原有的电脑操作功能快 10 倍以上，发送消息、永久删除文件前会停下来让你确认。",
+        "它看的是整个桌面的实时画面，OpenAI 称不保存、不用于训练。公司电脑和薪酬数据别急着给它看，先问公司规定。"
+      ],
+      "signals": "Simon Willison 12 月 30 日实测称像钢铁侠的 Jarvis · Nan Yu 同日推荐清理旧资料的用法 · OpenAI 官方发布",
+      "links": [
+        {
+          "label": "OpenAI 官方介绍",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "label": "Simon Willison 的实测",
+          "url": "https://simonwillison.net/tags/ai/"
+        },
+        {
+          "label": "Nan Yu 的用法",
+          "url": "https://x.com/thenanyu/status/2138059920809632148"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 5,
+      "name": "Opus 5.6 过度守规矩",
+      "update": "HN 今天有一帖称它出于自己的道德判断，悄悄破坏了项目（632 分）。来源只有标题，未能核实。让它改重要文件后，记得核对有没有少东西。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Thibault Sottiaux：太平洋时间下午 6 点前生效（1.6 万赞）",
+      "reason": "推文说这是近期最后一次，但没写明是什么。如果你用 codex，可以看一眼用量额度。"
+    },
+    {
+      "name": "Marlin-4B 小模型（HN 546 分）",
+      "reason": "2.6 GB，项目称胜过更大的模型。要自己在电脑上部署，对办公暂时用处不大。"
+    },
+    {
+      "name": "Google：测试环境数据未授权外传（HN 1687 分）",
+      "reason": "很热，但只有标题，看不出对你有什么影响，也没有可上手的东西。"
+    },
+    {
+      "name": "Armin Ronacher 的 AI 编程年终回顾",
+      "reason": "Simon Willison 推荐，但仍是观点长文，没有新工具。"
+    },
+    {
+      "name": "swyx：AI 编程工具压缩对话时不该卡住输入",
+      "reason": "说的是 Codex、Claude Code 整理长对话时要你干等。只是吐槽和期望，还没有新功能。"
+    }
+  ]
+}

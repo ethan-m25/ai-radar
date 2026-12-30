@@ -3,6 +3,21 @@
   "description": "AI Radar — chronological list of all published digests. Maintained by the daily/weekly run scripts. Most recent first.",
   "issues": [
     {
+      "date": "2026-12-30",
+      "weekday": "Wed",
+      "week": 53,
+      "issue": 185,
+      "kind": "daily",
+      "headline": "动嘴指挥 Mac 干杂活，这个周末可以试",
+      "summary": "Simon Willison 实测 OpenAI 的 Skydive：用语音指挥 Mac 建模并送去打印。",
+      "counts": {
+        "crit": 0,
+        "look": 1,
+        "fyi": 0
+      },
+      "url": "2026-12-30.html"
+    },
+    {
       "date": "2026-12-29",
       "weekday": "Tue",
       "week": 53,

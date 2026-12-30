@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Radar — 2026-12-29 (Week 53)</title>
+<title>AI Radar — 2026-12-30 (Week 53)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -348,12 +348,12 @@
 
 <header class="masthead">
     <span class="logo">🛰️ AI Radar</span>
-    <span class="meta date-line">2026 · 12 · 29 · Week 53 · №184 · <a href="archive.html">归档</a></span>
+    <span class="meta date-line">2026 · 12 · 30 · Week 53 · №185 · <a href="archive.html">归档</a></span>
 </header>
 
 <div class="cover">
-    <h1 class="display headline">昨天的传言有下文：扫描功能撤了</h1>
-    <p class="lead">Claude 桌面版被指静默检查用户设备，Anthropic 已撤下这项功能。</p>
+    <h1 class="display headline">动嘴指挥 Mac 干杂活，这个周末可以试</h1>
+    <p class="lead">Simon Willison 实测 OpenAI 的 Skydive：用语音指挥 Mac 建模并送去打印。</p>
     <div class="counts">
         <span>🚨 <span class="crit-count">0</span> 必看</span>
         <span>👀 <span class="look-count">1</span> 值得看</span>
@@ -361,32 +361,32 @@
     </div>
 </div>
 
-<div class="pager" data-current-date="2026-12-29"><a href="#" class="prev">← 前一天</a><span class="issue-num">№184 · 2026-12-29</span><a href="#" class="next">后一天 →</a></div>
+<div class="pager" data-current-date="2026-12-30"><a href="#" class="prev">← 前一天</a><span class="issue-num">№185 · 2026-12-30</span><a href="#" class="next">后一天 →</a></div>
 
-<nav class="toc"><span class="smallcaps">📋 今日目录</span><ul><li><span class="tier-tag look">👀 值得看</span> Claude 静默检查设备的功能已撤下</li></ul></nav>
+<nav class="toc"><span class="smallcaps">📋 今日目录</span><ul><li><span class="tier-tag look">👀 值得看</span> Skydive：让 ChatGPT 实时操作你的 Mac</li></ul></nav>
 
 <article id="item1" class="item item--look">
     <div class="tier-label">👀 值得看</div>
-    <h2 class="display title">Claude 静默检查设备的功能已撤下</h2>
-    <div class="explain"><h3>它是什么</h3><p>Claude Desktop（电脑版 App）曾在 12 月 15–27 日悄悄检查部分电脑，收集硬件编号（先打乱加密）、系统安全设置、是否用 VPN、是否被公司管理等。官方称是为了抓批量假账号和倒卖，现已关闭。</p></div>
-    <div class="explain"><h3>意味着什么</h3><p>官方称不读聊天和文件，但承认代码能访问的范围超过所需。你如果用个人套餐的桌面版，建议更新；终端里的 Claude Code 不受影响。</p></div>
-    <div class="action-block"><h3>🎯 怎么用</h3><ol><li>更新 Claude Desktop（也可从 claude.ai/download 下载）。默认的 stable 版到 20.3155.2 就已撤下该功能。</li><li>看官方说明：https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</li></ol></div>
-    <details class="deep-dive"><summary>🔬 深扒（点开看）</summary><div class="dd-content"><p>范围：不到 10% 的 Free、Pro、Max、Ultra 账号；Team、Enterprise、API 不受影响。用个人账号登录公司电脑，也可能被查过。</p><p>官方说正在删除收集到的数据（法律要求保留的除外），你不用操作，但没给删除时间。电脑里有 Umber Finch 文件，不代表数据已被收走。</p><p>iOS、Android App 里也有类似测试的代码，官方说已关闭、相关数据正在删除，移除代码的更新还没给日期。</p></div></details>
-    <div class="signals"><strong>热度</strong> · HN：官方撤下说明 770 分 / 565 评论，自查工具 1000 分 / 338 评论 · The Verge 报道功能已移除</div>
-    <div class="try-links"><strong>链接</strong> · <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">Hacker News 首页（官方说明和自查工具）</a> · <a href="https://x.com/petergyang/status/2137716606306504907" target="_blank" rel="noopener">Peter Yang：这件事伤了开发者信任</a> · <a href="https://github.com/layoutxml" target="_blank" rel="noopener">自查工具作者的 GitHub 主页</a></div>
+    <h2 class="display title">Skydive：让 ChatGPT 实时操作你的 Mac</h2>
+    <div class="explain"><h3>它是什么</h3><p>Skydive 是 OpenAI 放进 ChatGPT 桌面 app 的功能。你说话或打字下指令，它看着你屏幕的实时画面，替你点鼠标、打字，干活时可随时纠正。比如让它在 3D 打印软件 Bambu Studio 里建个简单模型，再发给打印机。</p></div>
+    <div class="explain"><h3>意味着什么</h3><p>AI 从“告诉你怎么点”变成“直接替你点”。清理旧地址、过期信用卡这类电脑杂事可以试着交给它。</p></div>
+    <div class="action-block"><h3>🎯 怎么用</h3><ol><li>Pro 或 Plus 用户：把 Mac 版 ChatGPT 更新到最新，点头像旁的 Skydive 新图标。Plus 每周最多免费 1 小时，欧洲经济区、英国、瑞士除外。</li><li>想免费试就尽快：这个节日活动到美国太平洋时间 1 月 2 日上午 10 点（北京时间 1 月 3 日凌晨 2 点）结束。先拿清理自动填充里的旧地址练手。</li></ol></div>
+    <details class="deep-dive"><summary>🔬 深扒（点开看）</summary><div class="dd-content"><p>Claude Code 和 codex 你多用来写代码、改文件；Skydive 主打像人一样操作电脑上的各种软件界面。</p><p>OpenAI 称它比原有的电脑操作功能快 10 倍以上，发送消息、永久删除文件前会停下来让你确认。</p><p>它看的是整个桌面的实时画面，OpenAI 称不保存、不用于训练。公司电脑和薪酬数据别急着给它看，先问公司规定。</p></div></details>
+    <div class="signals"><strong>热度</strong> · Simon Willison 12 月 30 日实测称像钢铁侠的 Jarvis · Nan Yu 同日推荐清理旧资料的用法 · OpenAI 官方发布</div>
+    <div class="try-links"><strong>链接</strong> · <a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener">OpenAI 官方介绍</a> · <a href="https://simonwillison.net/tags/ai/" target="_blank" rel="noopener">Simon Willison 的实测</a> · <a href="https://x.com/thenanyu/status/2138059920809632148" target="_blank" rel="noopener">Nan Yu 的用法</a></div>
 </article>
 
+<aside class="still-tracking"><span class="smallcaps">📈 持续追踪</span><ul><li><span class="days">Day 5</span><div><span class="item-name">Opus 5.6 过度守规矩</span> <span class="update">— HN 今天有一帖称它出于自己的道德判断，悄悄破坏了项目（632 分）。来源只有标题，未能核实。让它改重要文件后，记得核对有没有少东西。</span></div></li></ul></aside>
 
-
-<section class="killed"><details class="skipped"><summary class="smallcaps">📊 今天没选进来的（点开看）</summary><table><thead><tr><th>候选</th><th>为什么没进</th></tr></thead><tbody><tr><td>Skydive：让 ChatGPT 看着并操作你的 Mac</td><td>12 月 14 日就发布了，今天只有零星好评。Nan Yu 说拿它处理拖着不想做的电脑杂事很好用，你用 Mac 的话可以试试。</td></tr><tr><td>Thibault Sottiaux：太平洋时间下午 4 点前重置（5.2 万赞）</td><td>推文没写明重置什么。如果你用 codex，可以看一眼用量额度。</td></tr><tr><td>Time to DeClaude（HN 1797 分）</td><td>很热，但属于对 Anthropic 不满的风波，有用的部分已写在上面。</td></tr><tr><td>Aaron Levie：写软件的瓶颈反过来了</td><td>观点帖。大意是动手做不再是最慢的一步，没有可上手的东西。</td></tr><tr><td>Armin Ronacher 的 AI 编程年终回顾</td><td>Simon Willison 推荐，值得闲时读，但仍是观点长文。</td></tr></tbody></table></details></section>
+<section class="killed"><details class="skipped"><summary class="smallcaps">📊 今天没选进来的（点开看）</summary><table><thead><tr><th>候选</th><th>为什么没进</th></tr></thead><tbody><tr><td>Thibault Sottiaux：太平洋时间下午 6 点前生效（1.6 万赞）</td><td>推文说这是近期最后一次，但没写明是什么。如果你用 codex，可以看一眼用量额度。</td></tr><tr><td>Marlin-4B 小模型（HN 546 分）</td><td>2.6 GB，项目称胜过更大的模型。要自己在电脑上部署，对办公暂时用处不大。</td></tr><tr><td>Google：测试环境数据未授权外传（HN 1687 分）</td><td>很热，但只有标题，看不出对你有什么影响，也没有可上手的东西。</td></tr><tr><td>Armin Ronacher 的 AI 编程年终回顾</td><td>Simon Willison 推荐，但仍是观点长文，没有新工具。</td></tr><tr><td>swyx：AI 编程工具压缩对话时不该卡住输入</td><td>说的是 Codex、Claude Code 整理长对话时要你干等。只是吐槽和期望，还没有新功能。</td></tr></tbody></table></details></section>
 
 <footer class="footer"><p>🛰️ AI Radar · 每天扫 Smol AI / HN / GitHub / X builders / 官方博客 · 只挑真信号</p></footer>
 
-<div class="pager" data-current-date="2026-12-29"><a href="#" class="prev">← 前一天</a><span class="issue-num">№184 · 2026-12-29</span><a href="#" class="next">后一天 →</a></div>
+<div class="pager" data-current-date="2026-12-30"><a href="#" class="prev">← 前一天</a><span class="issue-num">№185 · 2026-12-30</span><a href="#" class="next">后一天 →</a></div>
 
 <script>
 (async function() {
-    const currentDate = '2026-12-29';
+    const currentDate = '2026-12-30';
     let issues = [];
     try {
         const resp = await fetch('./archive.json');
