@@ -1,0 +1,57 @@
+{
+  "headline": "年末很清淡，没有必须马上试的新东西",
+  "summary": "今天没看到够分量的新发布，只挑了一篇 Hacker News 上很热的大模型原理图解。",
+  "items": [
+    {
+      "tier": "fyi",
+      "title": "一篇图解：大模型到底怎么工作",
+      "what": "Jonathan Huang 写的一篇英文长文 How LLMs work，讲大模型（ChatGPT、Claude 背后的技术）怎么一步步猜出下一个词。从最简单的“数哪个词常跟在哪个词后面”讲起，再到现在主流的 Transformer 结构，配了很多概率表格。",
+      "meaning": "不会改变你手上的工具，但能帮你理解 AI 为什么会一本正经地说错、为什么数不对单词里的字母。想补原理可以看。",
+      "actions": [
+        "手机打开 https://www.jonathanlhuang.com/llms/ ，只想懂大概就跳过 Attention 和 MLP 两节（作者说可以跳），直接看开头和最后的 Summary。",
+        "读不动英文时，把链接或正文发给 Claude，说：“用中文、不用数学，给我讲一遍。”"
+      ],
+      "deep_dive": [
+        "它不算纯小白读物：中间会用到矩阵乘法、三角函数和类似 Python 的代码。全文估计要读 20 分钟左右。",
+        "Summary 里有个实用点：长提示词（给 AI 的指令）可以在结尾把要求再重复一遍。你用 Claude Code 和 codex 时可以试试。",
+        "文中示意图的数字是作者为方便理解编的；模型怎么训练出来的（反向传播）没有展开讲。"
+      ],
+      "signals": "Hacker News 1052 分 · 226 条评论",
+      "links": [
+        {
+          "label": "作者网站（文章需在站内找）",
+          "url": "https://jonathanlhuang.com"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Skydive（让 ChatGPT 实时操作你的 Mac）",
+      "update": "Simon Willison 说用它语音操控 Mac 上的 3D 打印软件 Bambu Studio，像钢铁侠的 AI 管家。昨天已推荐，今天不重复展开。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Thibault Sottiaux 为 12 月发布太多「道歉」（2.9 万赞）",
+      "reason": "回顾了 GPT-6.3 Astra、Skydive 等一串发布。推文内容在提到用量时被截断，看不出有没有新变化。用 codex 的话可以看一眼额度。"
+    },
+    {
+      "name": "阿里 Qwen Image 3.5 和 Qwen Audio 4",
+      "reason": "画图和语音模型，AINews 称排名靠前，但这次不再开放下载。只看到标题，中文媒体大概率也会报。"
+    },
+    {
+      "name": "Claude Sift Beacon Evidence（HN 426 分）",
+      "reason": "很热，但只有标题和仓库名，看不出它能做什么。"
+    },
+    {
+      "name": "Shrooms.md（HN 605 分）",
+      "reason": "自称给 AI 助手用的「消遣药物」，看标题像玩笑项目，看不出办公用途。"
+    },
+    {
+      "name": "Peter Yang：普通人更在乎 AI 的性格",
+      "reason": "个人观点，只有 80 赞，没有可上手的东西。"
+    }
+  ]
+}

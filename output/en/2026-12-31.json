@@ -1,0 +1,57 @@
+{
+  "headline": "Quiet year-end, nothing new you need to try right away",
+  "summary": "Didn't see any launches big enough to matter today, so I just picked one illustrated explainer on how LLMs work that's blowing up on Hacker News.",
+  "items": [
+    {
+      "tier": "fyi",
+      "title": "Illustrated explainer: how do LLMs actually work?",
+      "what": "A long English post by Jonathan Huang called How LLMs work. It explains how large language models (the tech behind ChatGPT and Claude) guess the next word, step by step. It starts with the simplest idea, \"count which word usually follows which,\" and builds up to the Transformer setup everyone uses now, with lots of probability tables along the way.",
+      "meaning": "It won't change any of the tools you use, but it helps you get why AI can be totally wrong while sounding sure of itself, and why it can't count the letters in a word properly. Worth a read if you want to brush up on the basics.",
+      "actions": [
+        "Open https://www.jonathanlhuang.com/llms/ on your phone. If you just want the rough idea, skip the Attention and MLP sections (the author says that's fine) and go straight to the beginning and the Summary at the end.",
+        "If the English is hard going, send Claude the link or the text and say: \"Explain this to me in Chinese, without any math.\""
+      ],
+      "deep_dive": [
+        "It's not really for total beginners: you'll run into matrix multiplication, trig functions and some Python-like code. The whole thing is probably about a 20-minute read.",
+        "There's one handy tip in the Summary: with long prompts (your instructions to the AI), you can repeat what you want at the end. Give it a try when you're using Claude Code and codex.",
+        "The numbers in the diagrams are made up by the author to make things easier to follow, and it doesn't really get into how models are trained (backpropagation)."
+      ],
+      "signals": "Hacker News 1052 points · 226 comments",
+      "links": [
+        {
+          "label": "Author's website (you'll need to find the article on the site)",
+          "url": "https://jonathanlhuang.com"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Skydive (lets ChatGPT control your Mac in real time)",
+      "update": "Simon Willison says using it to voice-control Bambu Studio, a 3D printing app, on a Mac feels like having Iron Man's AI butler. I recommended it yesterday, so I won't go over it again today."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Thibault Sottiaux \"apologizes\" for shipping so much in December (29K likes)",
+      "reason": "It looks back at GPT-6.3 Astra, Skydive and a bunch of other launches. The tweet text cuts off right when it gets to usage, so I can't tell if anything changed. If you use codex, maybe check your quota."
+    },
+    {
+      "name": "Alibaba's Qwen Image 3.5 and Qwen Audio 4",
+      "reason": "Image and voice models. AINews says they rank near the top, but they're not open for download this time. I only saw the headline, and Chinese media will most likely cover it too."
+    },
+    {
+      "name": "Claude Sift Beacon Evidence (426 points on HN)",
+      "reason": "It's getting lots of buzz, but there's only a title and a repo name, so I can't tell what it does."
+    },
+    {
+      "name": "Shrooms.md (605 points on HN)",
+      "reason": "Calls itself \"recreational drugs\" for AI assistants. From the title it looks like a joke project, and I can't see any work use for it."
+    },
+    {
+      "name": "Peter Yang: regular people care more about an AI's personality",
+      "reason": "Just a personal opinion with only 80 likes, and nothing you can actually try."
+    }
+  ]
+}
