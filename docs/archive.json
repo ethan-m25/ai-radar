@@ -3,6 +3,21 @@
   "description": "AI Radar — chronological list of all published digests. Maintained by the daily/weekly run scripts. Most recent first.",
   "issues": [
     {
+      "date": "2027-01-01",
+      "weekday": "Fri",
+      "week": 53,
+      "issue": 187,
+      "kind": "daily",
+      "headline": "用 codex 处理敏感文件的，先停一下",
+      "summary": "Codex 桌面版被发现关了统计仍上传代码改动，OpenAI 的人出面认了是 bug；Grok 5 发布。",
+      "counts": {
+        "crit": 1,
+        "look": 1,
+        "fyi": 1
+      },
+      "url": "2027-01-01.html"
+    },
+    {
       "date": "2026-12-31",
       "weekday": "Thu",
       "week": 53,

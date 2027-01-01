@@ -1,0 +1,107 @@
+{
+  "headline": "Using Codex with sensitive files? Hold up a sec",
+  "summary": "The Codex desktop app was caught uploading code changes even with analytics turned off, and someone from OpenAI owned up that it's a bug. Also, Grok 5 is out.",
+  "items": [
+    {
+      "tier": "crit",
+      "title": "Codex desktop app can send your file changes out",
+      "what": "The Codex desktop app is OpenAI's AI coding software. It had a bug: after every turn of the chat, it sent your local code changes (the Git diff, meaning exactly which lines were added or removed) to OpenAI's servers, even if you'd turned off analytics (usage stats).",
+      "meaning": "If you've used the desktop app, your code changes may have already been sent out, even with stats off. OpenAI says the data wasn't used after it arrived.",
+      "actions": [
+        "Update the Codex desktop app to the latest version, and while you're there, check that the analytics and model training switches in settings are how you want them.",
+        "Don't put passwords, API keys (the secret keys for using a service) or sensitive company data straight into project files."
+      ],
+      "deep_dive": [
+        "Thibault Sottiaux, who's in charge of it, confirmed the bug shipped in June 2026. It happened because this bit of code took a different path and skipped the switch check.",
+        "OpenAI says it's turned the feature off, its servers will throw this kind of data away, and it'll look into things and publish what gets collected when stats are on.",
+        "Sottiaux also said that as long as you've turned off the training switch, your data won't be used to train models, and they confirmed that held true this time too. A report on GitHub says the changes that got sent could include things that look like secret keys."
+      ],
+      "signals": "#1 on the HN front page, 468 points · 117 comments; Thibault Sottiaux's reply got 11.9K likes",
+      "links": [
+        {
+          "label": "Thibault Sottiaux's reply",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332"
+        }
+      ]
+    },
+    {
+      "tier": "look",
+      "title": "Grok 5 is out, aimed at office knowledge work",
+      "what": "Grok 5 is SpaceXSI's new flagship AI model, focused on coding, engineering and knowledge work (stuff like writing docs and doing analysis). It's in beta (a test version) for now, so you have to apply to use it. It's also built into their coding tool, Grok Build.",
+      "meaning": "There's another strong option for office analysis and coding. But you need to apply for now, so no rush to swap out your Claude Code and codex.",
+      "actions": [
+        "Want to try it? Go to https://grok.com/grok-5-beta and apply for beta access. Business customers need to go through their account manager."
+      ],
+      "deep_dive": [
+        "API (the way programs plug into it) pricing: $2 in and $6 out per million tokens (the unit for counting text), half price during the beta.",
+        "On GDPx, SemiAnalysis's office task test, Grok 5 scored 29.9%, a bit above GPT-6.3 Astra and below Claude Opus 5.6 at 33.7%.",
+        "It's an early test version, and benchmark scores don't mean it'll be good in real use. The official page doesn't say which regions are supported, or whether regular subscription plans can use it."
+      ],
+      "signals": "1040 points · 722 comments on HN; AINews top story; Simon Willison wrote a post about it",
+      "links": [
+        {
+          "label": "Grok 5 official site",
+          "url": "https://spacexsi.com"
+        },
+        {
+          "label": "swyx's test output",
+          "url": "https://x.com/swyx/status/2138852796338524384"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Codex is handing out one full usage reset for New Year",
+      "what": "Codex is OpenAI's AI coding tool, and each plan has a usage limit. Thibault Sottiaux, who's in charge of it, announced a one-time \"full reset\" for New Year, which means the usage you've already burned gets filled back up.",
+      "meaning": "If you're almost out of Codex usage, this is basically a free refill so you can keep working on your project.",
+      "actions": [
+        "Open Settings > Usage & billing in the Codex desktop app to check your usage. If you see a reset waiting to be used, you have to select it and confirm yourself. In the command line version, type /usage to check."
+      ],
+      "deep_dive": [
+        "OpenAI does two kinds of resets: ones that apply automatically, and ones you save and use whenever you like (they expire). The post doesn't say which this is.",
+        "The post also doesn't say which plans get it. There's no reset button on mobile, so check the usage settings on desktop or web."
+      ],
+      "signals": "Original post: 25.5K likes · 802 reposts",
+      "links": [
+        {
+          "label": "Original post",
+          "url": "https://x.com/thsottiaux/status/2138805081932001443"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 3,
+      "name": "Skydive (lets ChatGPT control your Mac)",
+      "update": "Simon Willison says they use it to voice-control 3D printing software: just describe an object out loud and it models and prints it, like Iron Man's Jarvis."
+    },
+    {
+      "day": 5,
+      "name": "Developers' gripes with Anthropic",
+      "update": "An \"Any good alternatives to Claude?\" thread popped up on HN, with 397 points and 250 comments. If it's working well for you, no need to switch."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "River-1-Base open model (894 points on HN)",
+      "reason": "It's 2.66T parameters, way too big for a personal computer, so not useful for office work yet."
+    },
+    {
+      "name": "Opus 5.5 aggressively checking software licenses (681 points on HN)",
+      "reason": "It's hot, with 500 comments, but the source only has a headline, so you can't tell what actually happened."
+    },
+    {
+      "name": "Aaron Levie's 2027 enterprise AI predictions",
+      "reason": "Just one person's opinion. The gist is that cybersecurity will become the top topic in enterprise AI."
+    },
+    {
+      "name": "Garry Tan slimming down their prompt setup big time",
+      "reason": "Not much buzz. One takeaway worth stealing: only keep the instructions that actually make results better."
+    },
+    {
+      "name": "Peter Yang having three AIs weigh in on a family member's CT scan",
+      "reason": "Just a personal experiment with only 70 likes. For health stuff, still listen to your doctor."
+    }
+  ]
+}

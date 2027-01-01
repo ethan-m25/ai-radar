@@ -1,0 +1,107 @@
+{
+  "headline": "用 codex 处理敏感文件的，先停一下",
+  "summary": "Codex 桌面版被发现关了统计仍上传代码改动，OpenAI 的人出面认了是 bug；Grok 5 发布。",
+  "items": [
+    {
+      "tier": "crit",
+      "title": "Codex 桌面版会把文件改动传出去",
+      "what": "Codex 桌面版是 OpenAI 的 AI 编程软件。它有个 bug：每轮对话后，会把你本地代码的改动（Git diff，即具体增删了哪些行）传到 OpenAI 服务器，关掉了 analytics（使用数据统计）也照传。",
+      "meaning": "用过桌面版的话，代码改动可能已经传出去过，即使你关了统计。OpenAI 称这些数据传到后没被使用。",
+      "actions": [
+        "把 Codex 桌面版更新到最新版，顺手检查设置里的 analytics 和模型训练两个开关是否符合你的意愿。",
+        "别把密码、API key（调用服务的密钥）或公司敏感数据直接写进项目文件。"
+      ],
+      "deep_dive": [
+        "负责人 Thibault Sottiaux 确认：bug 是 2026 年 6 月上线的。原因是这段代码走了另一条路，漏掉了开关检查。",
+        "OpenAI 说已停用该功能，服务器会丢弃这类数据，还会做排查，并公布开启统计时会收集哪些内容。",
+        "他还表示，只要你关了训练开关，数据就不会用于训练模型，这次也确认做到了。GitHub 上的报告称，传出的改动里可能含有类似密钥的内容。"
+      ],
+      "signals": "HN 首页第 1，468 分 · 117 评论；Thibault Sottiaux 回应帖 1.19 万赞",
+      "links": [
+        {
+          "label": "Thibault Sottiaux 的回应",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332"
+        }
+      ]
+    },
+    {
+      "tier": "look",
+      "title": "Grok 5 发布，主打办公知识工作",
+      "what": "Grok 5 是 SpaceXSI 的新旗舰 AI 模型，主攻写代码、工程和知识工作（写材料、做分析这类活）。目前是 beta（测试版），要申请才能用，也接入了它的编程工具 Grok Build。",
+      "meaning": "做办公分析和写代码多了一个强选手。但现在要申请，你手上的 Claude Code 和 codex 不必急着换。",
+      "actions": [
+        "想试就打开 https://grok.com/grok-5-beta 申请 beta 资格；企业客户需找自己的客户经理。"
+      ],
+      "deep_dive": [
+        "API（给程序调用的接口）价格：每百万 token（文字计量单位）输入 $2、输出 $6，beta 期间半价。",
+        "在 SemiAnalysis 的办公任务测试 GDPx 上，Grok 5 得 29.9%，略高于 GPT-6.3 Astra，低于 Claude Opus 5.6 的 33.7%。",
+        "这是早期测试版，跑分不等于实际好用。官方页面没写支持哪些地区，普通订阅套餐能否使用也没说明。"
+      ],
+      "signals": "HN 1040 分 · 722 评论；AINews 头条；Simon Willison 发文介绍",
+      "links": [
+        {
+          "label": "Grok 5 官网",
+          "url": "https://spacexsi.com"
+        },
+        {
+          "label": "swyx 的试用输出",
+          "url": "https://x.com/swyx/status/2138852796338524384"
+        }
+      ]
+    },
+    {
+      "tier": "fyi",
+      "title": "Codex 新年送一次用量全额重置",
+      "what": "Codex 是 OpenAI 的 AI 编程工具，套餐里的用量有上限。负责人 Thibault Sottiaux 宣布新年送一次“全额重置”，也就是把已经用掉的额度恢复成满的。",
+      "meaning": "如果你的 Codex 额度快用完了，这次等于白送一轮，可以接着做你的项目。",
+      "actions": [
+        "打开 Codex 桌面版 Settings > Usage & billing 查看额度；如果看到一个待使用的重置，需要自己点选并确认。命令行版可输入 /usage 查看。"
+      ],
+      "deep_dive": [
+        "OpenAI 的重置分两种：自动到账的，和存起来自己决定何时用的（有有效期）。帖子没说这次是哪一种。",
+        "帖子也没列明哪些套餐能拿到。手机端没有重置按钮，要在电脑或网页的用量设置里看。"
+      ],
+      "signals": "原帖 2.55 万赞 · 802 转发",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/thsottiaux/status/2138805081932001443"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 3,
+      "name": "Skydive（让 ChatGPT 操作你的 Mac）",
+      "update": "Simon Willison 说用它语音控制 3D 打印软件，口述一个物件就能建模并打印，像钢铁侠的 Jarvis。"
+    },
+    {
+      "day": 5,
+      "name": "开发者对 Anthropic 的不满",
+      "update": "HN 出现「Claude 有什么好替代品」的提问帖，397 分、250 评论。你用着顺手就不用换。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "River-1-Base 开放模型（HN 894 分）",
+      "reason": "2.66T 参数，个人电脑跑不动，对办公暂时没用。"
+    },
+    {
+      "name": "Opus 5.5 猛查软件许可证（HN 681 分）",
+      "reason": "很热、评论 500 条，但来源只有标题，看不出具体情况。"
+    },
+    {
+      "name": "Aaron Levie 的 2027 企业 AI 预测",
+      "reason": "个人观点。要点是网络安全会成为企业 AI 的头号话题。"
+    },
+    {
+      "name": "Garry Tan 大幅精简自己的提示配置",
+      "reason": "热度低。可借鉴一点：只保留确实让结果变好的指令。"
+    },
+    {
+      "name": "Peter Yang 让三个 AI 会诊家人的 CT",
+      "reason": "只有 70 赞的个人尝试。看病还是要听医生的。"
+    }
+  ]
+}

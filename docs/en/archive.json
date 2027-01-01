@@ -3,6 +3,21 @@
   "description": "AI Radar — chronological list of all published digests. Maintained by the daily/weekly run scripts. Most recent first.",
   "issues": [
     {
+      "date": "2027-01-01",
+      "weekday": "Fri",
+      "week": 53,
+      "issue": 186,
+      "kind": "daily",
+      "headline": "Using Codex with sensitive files? Hold up a sec",
+      "summary": "The Codex desktop app was caught uploading code changes even with analytics turned off, and someone from OpenAI owned up that it's a bug. Also, Grok 5 is out.",
+      "counts": {
+        "crit": 1,
+        "look": 1,
+        "fyi": 1
+      },
+      "url": "2027-01-01.html"
+    },
+    {
       "date": "2026-12-31",
       "weekday": "Thu",
       "week": 53,
