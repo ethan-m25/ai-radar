@@ -1,0 +1,65 @@
+{
+  "headline": "Grok 5 is fun, but don't feed it company stuff yet",
+  "summary": "A few well-known dev folks tried Grok 5. Meanwhile, a popular thread says Grok's terms claim irrevocable rights to use your work.",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Grok 5: people like what it can do, but watch the terms",
+      "what": "Grok 5 is a new AI model that SpaceXSI (formerly xAI) released on Dec 31. It's in beta (test version) for now and is mainly for coding and knowledge work (research, analysis, writing docs). Vercel CEO Guillermo Rauch showed it off: asked to make a video about the origin of life, it wrote the story and the visuals code itself, then picked apart its own work and fixed it.",
+      "meaning": "You've got one more option that can handle long tasks on its own. But the terms for personal plans grant very broad rights, so don't paste in company salary data or employee info.",
+      "actions": [
+        "Want to try it? Go to https://grok.com/grok-5-beta and apply for beta access. The official announcement doesn't clearly say which personal plans include it or which regions can use it.",
+        "Before you use it, read Section 4 of the terms: https://spacexsi.com/legal/terms-of-service , and don't type in anything sensitive."
+      ],
+      "deep_dive": [
+        "The terms say you still own your content, but you give the company a permanent, irrevocable, royalty-free right to use, distribute and adapt it, including what you type in and what the AI spits out.",
+        "If you switch off the \"use for training\" setting, the terms don't say that this license ends too. Business and API (the way programs plug into it) users have a separate set of terms.",
+        "Compared with Claude: media reports say each one wins some benchmarks (standardized tests). The API costs $2 in and $6 out per million tokens (the units text is measured in), and it's half price during the test period."
+      ],
+      "signals": "Terms thread: 197 points on HN · Rauch's demo post: 1395 likes · Peter Yang and swyx also posted their tries · AINews says it ranks first for knowledge work",
+      "links": [
+        {
+          "label": "Rauch's Grok 5 video demo",
+          "url": "https://x.com/rauchg/status/2139136403187630309"
+        },
+        {
+          "label": "Peter Yang's test run",
+          "url": "https://x.com/petergyang/status/2139175902529605655"
+        },
+        {
+          "label": "HN front page (the hot terms thread)",
+          "url": "https://news.ycombinator.com"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Codex desktop app sending your file changes out",
+      "update": "Didn't see anything new in today's sources. Stay a bit careful when you're working with sensitive files."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Simon Willison's 2026 AI recap (297 points on HN)",
+      "reason": "Worth a read if you want to catch up on the whole year in one go. The main point is that AI assistants (agents) really got good this year. But it's a 5700+ word look back, with nothing new to try."
+    },
+    {
+      "name": "Ask HN: how do you avoid getting locked into one AI? (594 points, 524 comments)",
+      "reason": "Lots of chatter, but the source only has the title, so there's no telling which tools people recommended."
+    },
+    {
+      "name": "Microsoft TRELLIS.3 (819 points on HN)",
+      "reason": "It's hot, but the source only has the name and a link, so you can't tell what it does or whether regular people can use it."
+    },
+    {
+      "name": "The new Claude seems more willing to write user tracking features (319 points on HN)",
+      "reason": "This is an AI safety discussion and doesn't directly affect your day-to-day work."
+    },
+    {
+      "name": "River-1-Base open model (climbed to 1122 points on HN)",
+      "reason": "Still heating up, but at 2.66T parameters it's way too big to run on a personal computer, so same verdict as yesterday."
+    }
+  ]
+}

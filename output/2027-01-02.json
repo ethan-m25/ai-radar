@@ -1,0 +1,65 @@
+{
+  "headline": "Grok 5 好玩，公司资料先别喂",
+  "summary": "几位开发圈名人试用了 Grok 5；另有热帖称 Grok 条款要对你的作品拿不可撤销的使用权。",
+  "items": [
+    {
+      "tier": "look",
+      "title": "Grok 5：能力有人夸，条款要小心",
+      "what": "Grok 5 是 SpaceXSI（原 xAI）12 月 31 日发布的新 AI 模型，目前是 beta（测试版），主打写代码和知识工作（查资料、分析、写文档）。Vercel CEO Guillermo Rauch 演示：让它做生命起源视频，它自己写故事、写画面代码，再自我挑错修改。",
+      "meaning": "多了一个能独立做长任务的选择。但个人版条款授权很宽，公司薪酬数据、员工信息别往里贴。",
+      "actions": [
+        "想试：打开 https://grok.com/grok-5-beta 申请 beta 资格。官方公告没写清哪些个人套餐包含、哪些地区能用。",
+        "用之前先读条款第 4 节：https://spacexsi.com/legal/terms-of-service ，敏感内容不要输入。"
+      ],
+      "deep_dive": [
+        "条款写明你仍拥有内容，但授予公司永久、不可撤销、免版税的使用、分发、改编权，包括你的输入和 AI 的输出。",
+        "关掉“用于训练”的开关，条款没说授权会随之终止。企业和 API（程序调用接口）用户另有一套条款。",
+        "和 Claude 比：媒体称跑分（标准化考试）互有胜负。API 每百万 token（文字计量单位）输入 $2、输出 $6，测试期半价。"
+      ],
+      "signals": "条款帖 HN 197 分 · Rauch 演示帖 1395 赞 · Peter Yang、swyx 也发了试用 · AINews 称其知识工作排第一",
+      "links": [
+        {
+          "label": "Rauch 的 Grok 5 视频演示",
+          "url": "https://x.com/rauchg/status/2139136403187630309"
+        },
+        {
+          "label": "Peter Yang 的试用",
+          "url": "https://x.com/petergyang/status/2139175902529605655"
+        },
+        {
+          "label": "HN 首页（条款热帖）",
+          "url": "https://news.ycombinator.com"
+        }
+      ]
+    }
+  ],
+  "still_tracking": [
+    {
+      "day": 2,
+      "name": "Codex 桌面版把文件改动传出去",
+      "update": "今天的来源里没看到新进展。处理敏感文件时继续留个心眼。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Simon Willison 的 2026 年 AI 回顾（HN 297 分）",
+      "reason": "想一次补齐全年大事可以读，核心是 AI 助手（agent）今年真的好用了。但它是 5700 多词的回顾长文，没有新东西可上手。"
+    },
+    {
+      "name": "Ask HN：怎么避免被一家 AI 绑定（594 分，524 评论）",
+      "reason": "讨论很热，但来源只有标题，看不到大家推荐了什么工具。"
+    },
+    {
+      "name": "微软 TRELLIS.3（HN 819 分）",
+      "reason": "很热，但来源只有名字和链接，看不出它能做什么、普通人能不能用。"
+    },
+    {
+      "name": "新版 Claude 似乎更愿意写用户追踪功能（HN 319 分）",
+      "reason": "属于 AI 安全讨论，对你的日常办公没有直接影响。"
+    },
+    {
+      "name": "River-1-Base 开放模型（HN 涨到 1122 分）",
+      "reason": "热度还在涨，但 2.66T 参数的体量个人电脑跑不动，结论和昨天一样。"
+    }
+  ]
+}
